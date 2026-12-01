@@ -1,0 +1,32 @@
+{
+	"core:boat": {
+		"types": {
+			"boatAomEgyptian": {
+				"actualAnimation": "aom/egy/boat/aomEgyBoat.def",
+				"overlayAnimation": "ABM01_.def",
+				"flagAnimations": [
+					"aom/egy/boat/aomEgyBoatFL",
+					"aom/egy/boat/aomEgyBoatFG",
+					"aom/egy/boat/aomEgyBoatFR",
+					"aom/egy/boat/aomEgyBoatFD",
+					"aom/egy/boat/aomEgyBoatFB",
+					"aom/egy/boat/aomEgyBoatFP",
+					"aom/egy/boat/aomEgyBoatFW",
+					"aom/egy/boat/aomEgyBoatFK"
+				],
+				"templates": {
+					"default": {
+						"animation": "aom/egy/boat/aomEgyBoatMap",
+						"mask": [
+							"VVV",
+							"VAV"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					}
+				}
+			}
+		}
+	}
+}

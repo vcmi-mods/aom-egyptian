@@ -1,0 +1,2641 @@
+{
+	"aomEgyRa": {
+		"class": "aomEgyRaClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Ra",
+			"biography": "The sun god, father of the gods. Each day he sails the sky in his barque, passes through the underworld at night and rises again in the east.",
+			"specialty": {
+				"name": "Lord of the Sun",
+				"tooltip": "Lord of the Sun",
+				"description": "Camel Riders, Chariot Archers, War Elephants, Scarabs and Ra-Horus (with upgrades) +20% health.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyRa_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyRa_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyRa_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyRa_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"hp_aomEgyCamelRider": {
+					"type": "STACK_HEALTH",
+					"val": 20,
+					"valueType": "PERCENT_TO_BASE",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomEgyCamelRider",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"hp_aomEgyChariotArcher": {
+					"type": "STACK_HEALTH",
+					"val": 20,
+					"valueType": "PERCENT_TO_BASE",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomEgyChariotArcher",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"hp_aomEgyWarElephant": {
+					"type": "STACK_HEALTH",
+					"val": 20,
+					"valueType": "PERCENT_TO_BASE",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomEgyWarElephant",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"hp_aomEgyScarab": {
+					"type": "STACK_HEALTH",
+					"val": 20,
+					"valueType": "PERCENT_TO_BASE",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomEgyScarab",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"hp_aomEgyRaHorus": {
+					"type": "STACK_HEALTH",
+					"val": 20,
+					"valueType": "PERCENT_TO_BASE",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomEgyRaHorus",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_RA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgyRain": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyRain",
+					"val": 25
+				},
+				"affinity_aomEgyLocust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyLocust",
+					"val": 25
+				},
+				"affinity_aomEgyDemigod": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyDemigod",
+					"val": 25
+				},
+				"affinity_aomEgyTornado": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyTornado",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomEgyPtah": {
+		"class": "aomEgyRaClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Ptah",
+			"biography": "The creator god of Memphis, patron of craftsmen and builders. He spoke the names of the world with heart and tongue, and all things took shape.",
+			"specialty": {
+				"name": "Siege Towers",
+				"tooltip": "Creature bonus: Siege Towers",
+				"description": "Increases the Attack and Defense of Siege Towers by 5% for every 3 levels, and their Speed by 1.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyPtah_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyPtah_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyPtah_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyPtah_small.png"
+		},
+		"skills": [
+			{
+				"skill": "ballistics",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_RA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgyRain": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyRain",
+					"val": 25
+				},
+				"affinity_aomEgyLocust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyLocust",
+					"val": 25
+				},
+				"affinity_aomEgyDemigod": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyDemigod",
+					"val": 25
+				},
+				"affinity_aomEgyTornado": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyTornado",
+					"val": 25
+				}
+			},
+			"creature": "aomEgySiegeTower",
+			"creatureLevel": 3
+		},
+		"spellbook": [
+			"slow"
+		]
+	},
+	"aomEgySobek": {
+		"class": "aomEgyRaClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Sobek",
+			"biography": "The crocodile-headed god of the Nile, source of the pharaoh's might. The harvest of the flood is his gift too.",
+			"specialty": {
+				"name": "Rocs",
+				"tooltip": "Creature bonus: Rocs",
+				"description": "Increases the Attack and Defense of Rocs and their upgrades by 20% for every 5 levels, and their Speed by 1.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgySobek_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgySobek_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgySobek_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgySobek_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "navigation",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomEgyRoc",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_RA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgyRain": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyRain",
+					"val": 25
+				},
+				"affinity_aomEgyLocust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyLocust",
+					"val": 25
+				},
+				"affinity_aomEgyDemigod": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyDemigod",
+					"val": 25
+				},
+				"affinity_aomEgyTornado": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyTornado",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomEgyHorus": {
+		"class": "aomEgyRaClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Horus",
+			"biography": "The falcon-headed sky god, son of Isis and Osiris. Avenging his father on Set, he lost an eye and won back the throne.",
+			"specialty": {
+				"name": "Avengers",
+				"tooltip": "Creature bonus: Avengers",
+				"description": "Increases the Attack and Defense of Avengers and their upgrades by 20% for every 6 levels, and their Speed by 1.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyHorus_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyHorus_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyHorus_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyHorus_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "tactics",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomEgyAvenger",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_RA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgyRain": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyRain",
+					"val": 25
+				},
+				"affinity_aomEgyLocust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyLocust",
+					"val": 25
+				},
+				"affinity_aomEgyDemigod": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyDemigod",
+					"val": 25
+				},
+				"affinity_aomEgyTornado": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyTornado",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomEgyRamesses": {
+		"class": "aomEgyRaClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Ramesses",
+			"biography": "A pharaoh who reigned over sixty years, the hero of Kadesh. His colossi stand all along the Nile.",
+			"specialty": {
+				"name": "Spearmen",
+				"tooltip": "Creature bonus: Spearmen",
+				"description": "Increases the Attack and Defense of Spearmen (and the ennobled Pharaoh's Guards) and their upgrades by 20% for every level, and their Speed by 1.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyRamesses_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyRamesses_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyRamesses_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyRamesses_small.png"
+		},
+		"skills": [
+			{
+				"skill": "leadership",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomEgySpearman",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_RA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgyRain": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyRain",
+					"val": 25
+				},
+				"affinity_aomEgyLocust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyLocust",
+					"val": 25
+				},
+				"affinity_aomEgyDemigod": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyDemigod",
+					"val": 25
+				},
+				"affinity_aomEgyTornado": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyTornado",
+					"val": 25
+				},
+				"spd_aomEgyPharaoh": {
+					"type": "STACKS_SPEED",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomEgyPharaoh",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"att_aomEgyPharaoh": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack",
+					"val": 5,
+					"valueType": "PERCENT_TO_TARGET_TYPE",
+					"targetSourceType": "CREATURE_ABILITY",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomEgyPharaoh",
+							"includeUpgrades": true
+						}
+					],
+					"updater": {
+						"type": "TIMES_HERO_LEVEL",
+						"stepSize": 1
+					}
+				},
+				"def_aomEgyPharaoh": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence",
+					"val": 5,
+					"valueType": "PERCENT_TO_TARGET_TYPE",
+					"targetSourceType": "CREATURE_ABILITY",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomEgyPharaoh",
+							"includeUpgrades": true
+						}
+					],
+					"updater": {
+						"type": "TIMES_HERO_LEVEL",
+						"stepSize": 1
+					}
+				}
+			}
+		}
+	},
+	"aomEgyThutmose": {
+		"class": "aomEgyRaClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Thutmose",
+			"biography": "Egypt's greatest warrior pharaoh, who led seventeen campaigns and pushed the border to the Euphrates.",
+			"specialty": {
+				"name": "Offense",
+				"tooltip": "Secondary skill bonus: Offense",
+				"description": "Receives a 5% per level bonus to Offense skill percentage.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyThutmose_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyThutmose_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyThutmose_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyThutmose_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "armorer",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "offence",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_RA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgyRain": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyRain",
+					"val": 25
+				},
+				"affinity_aomEgyLocust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyLocust",
+					"val": 25
+				},
+				"affinity_aomEgyDemigod": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyDemigod",
+					"val": 25
+				},
+				"affinity_aomEgyTornado": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyTornado",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomEgyKhufu": {
+		"class": "aomEgyRaClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Khufu",
+			"biography": "Owner of the Great Pyramid of Giza. For twenty years the whole land's craftsmen and stone went into his tomb.",
+			"specialty": {
+				"name": "+350 Gold",
+				"tooltip": "Resource: +350 gold per day",
+				"description": "Provides 350 extra gold per day.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyKhufu_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyKhufu_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyKhufu_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyKhufu_small.png"
+		},
+		"skills": [
+			{
+				"skill": "estates",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"gold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "gold",
+					"val": 350,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_RA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgyRain": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyRain",
+					"val": 25
+				},
+				"affinity_aomEgyLocust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyLocust",
+					"val": 25
+				},
+				"affinity_aomEgyDemigod": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyDemigod",
+					"val": 25
+				},
+				"affinity_aomEgyTornado": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyTornado",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomEgyAhmose": {
+		"class": "aomEgyRaClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Ahmose",
+			"biography": "The pharaoh who drove out the Hyksos and founded the New Kingdom; his chariots and slingers swept the Delta.",
+			"specialty": {
+				"name": "Slingers",
+				"tooltip": "Creature bonus: Slingers",
+				"description": "Increases the Attack and Defense of Slingers (and the ennobled Temple Priests) and their upgrades by 20% for every 2 levels, and their Speed by 1.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyAhmose_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyAhmose_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyAhmose_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyAhmose_small.png"
+		},
+		"skills": [
+			{
+				"skill": "archery",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomEgySlinger",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_RA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgyRain": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyRain",
+					"val": 25
+				},
+				"affinity_aomEgyLocust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyLocust",
+					"val": 25
+				},
+				"affinity_aomEgyDemigod": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyDemigod",
+					"val": 25
+				},
+				"affinity_aomEgyTornado": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyTornado",
+					"val": 25
+				},
+				"spd_aomEgyPriest": {
+					"type": "STACKS_SPEED",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomEgyPriest",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"att_aomEgyPriest": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack",
+					"val": 5,
+					"valueType": "PERCENT_TO_TARGET_TYPE",
+					"targetSourceType": "CREATURE_ABILITY",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomEgyPriest",
+							"includeUpgrades": true
+						}
+					],
+					"updater": {
+						"type": "TIMES_HERO_LEVEL",
+						"stepSize": 2
+					}
+				},
+				"def_aomEgyPriest": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence",
+					"val": 5,
+					"valueType": "PERCENT_TO_TARGET_TYPE",
+					"targetSourceType": "CREATURE_ABILITY",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomEgyPriest",
+							"includeUpgrades": true
+						}
+					],
+					"updater": {
+						"type": "TIMES_HERO_LEVEL",
+						"stepSize": 2
+					}
+				}
+			}
+		}
+	},
+	"aomEgySet": {
+		"class": "aomEgySetClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Set",
+			"biography": "God of the desert, storms and chaos. He killed his brother Osiris; beasts and foreigners obey his command.",
+			"specialty": {
+				"name": "Lord of Beasts",
+				"tooltip": "Lord of Beasts",
+				"description": "Round 1: summons Beasts of Set - crocodiles by the water, hyenas elsewhere; from hero level 10 hippos, rhinos or elephants instead. Their number grows with hero level.\n\n{Affinity}: Set's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgySet_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgySet_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgySet_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgySet_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "pathfinding",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"setlord": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgySetLord",
+					"val": 40,
+					"valueType": "BASE_NUMBER",
+					"icon": "aom/egy/abicons/setLord.png",
+					"description": "{Lord of Beasts}\nRound 1: summons Beasts of Set"
+				},
+				"herolv": {
+					"type": "AOM_EGY_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"terr0": {
+					"type": "AOM_EGY_TERRAIN_HERO",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TERRAIN_LIMITER",
+							"terrain": "swamp"
+						}
+					]
+				},
+				"terr1": {
+					"type": "AOM_EGY_TERRAIN_HERO",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TERRAIN_LIMITER",
+							"terrain": "water"
+						}
+					]
+				},
+				"terr2": {
+					"type": "AOM_EGY_TERRAIN_HERO",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TERRAIN_LIMITER",
+							"terrain": "grass"
+						}
+					]
+				},
+				"terr3": {
+					"type": "AOM_EGY_TERRAIN_HERO",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TERRAIN_LIMITER",
+							"terrain": "dirt"
+						}
+					]
+				},
+				"terr4": {
+					"type": "AOM_EGY_TERRAIN_HERO",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TERRAIN_LIMITER",
+							"terrain": "snow"
+						}
+					]
+				},
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_SET",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgySerpents": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgySerpents",
+					"val": 25
+				},
+				"affinity_aomEgyAncestors": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyAncestors",
+					"val": 25
+				},
+				"affinity_aomEgyTornado": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyTornado",
+					"val": 25
+				},
+				"affinity_aomEgyMeteor": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyMeteor",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomEgyAnubis": {
+		"class": "aomEgySetClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Anubis",
+			"biography": "The jackal-headed god of the dead. He presides over mummification and weighs the hearts of the dead in the Hall of Judgement.",
+			"specialty": {
+				"name": "Anubites",
+				"tooltip": "Creature bonus: Anubites",
+				"description": "Increases the Attack and Defense of Anubites and their upgrades by 20% for every 3 levels, and their Speed by 1.\n\n{Affinity}: Set's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyAnubis_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyAnubis_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyAnubis_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyAnubis_small.png"
+		},
+		"skills": [
+			{
+				"skill": "necromancy",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomEgyAnubite",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_SET",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgySerpents": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgySerpents",
+					"val": 25
+				},
+				"affinity_aomEgyAncestors": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyAncestors",
+					"val": 25
+				},
+				"affinity_aomEgyTornado": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyTornado",
+					"val": 25
+				},
+				"affinity_aomEgyMeteor": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyMeteor",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomEgySekhmet": {
+		"class": "aomEgySetClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Sekhmet",
+			"biography": "The lion-headed goddess of war and plague, the wrath of Ra. Once she strikes, she does not stop until the world runs with blood.",
+			"specialty": {
+				"name": "Scarabs",
+				"tooltip": "Creature bonus: Scarabs",
+				"description": "Increases the Attack and Defense of Scarabs and their upgrades by 20% for every 5 levels, and their Speed by 1.\n\n{Affinity}: Set's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgySekhmet_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgySekhmet_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgySekhmet_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgySekhmet_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "archery",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomEgyScarab",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_SET",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgySerpents": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgySerpents",
+					"val": 25
+				},
+				"affinity_aomEgyAncestors": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyAncestors",
+					"val": 25
+				},
+				"affinity_aomEgyTornado": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyTornado",
+					"val": 25
+				},
+				"affinity_aomEgyMeteor": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyMeteor",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomEgyThoth": {
+		"class": "aomEgySetClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Thoth",
+			"biography": "The ibis-headed god of wisdom, inventor of writing and the calendar. In the Hall of Judgement he records the weighing of the heart.",
+			"specialty": {
+				"name": "Chain Lightning Master",
+				"tooltip": "Chain Lightning Master",
+				"description": "Chain Lightning grows with hero level, more so on lower-level creatures.\n\n{Affinity}: Set's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyThoth_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyThoth_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyThoth_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyThoth_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "airMagic",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "chainLightning",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_SET",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgySerpents": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgySerpents",
+					"val": 25
+				},
+				"affinity_aomEgyAncestors": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyAncestors",
+					"val": 25
+				},
+				"affinity_aomEgyTornado": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyTornado",
+					"val": 25
+				},
+				"affinity_aomEgyMeteor": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyMeteor",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"chainLightning"
+		]
+	},
+	"aomEgyKemsyt": {
+		"class": "aomEgySetClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Kemsyt",
+			"biography": "A traitor general in the service of Set. He sought the throne through the god of chaos and dragged Egypt into war.",
+			"specialty": {
+				"name": "Armorer",
+				"tooltip": "Secondary skill bonus: Armorer",
+				"description": "Receives a 5% per level bonus to Armorer skill percentage.\n\n{Affinity}: Set's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyKemsyt_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyKemsyt_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyKemsyt_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyKemsyt_small.png"
+		},
+		"skills": [
+			{
+				"skill": "armorer",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "armorer",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_SET",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgySerpents": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgySerpents",
+					"val": 25
+				},
+				"affinity_aomEgyAncestors": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyAncestors",
+					"val": 25
+				},
+				"affinity_aomEgyTornado": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyTornado",
+					"val": 25
+				},
+				"affinity_aomEgyMeteor": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyMeteor",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomEgyNarmer": {
+		"class": "aomEgySetClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Narmer",
+			"biography": "The first pharaoh to unite Upper and Lower Egypt; his victory is carved on a stone palette that survives to this day.",
+			"specialty": {
+				"name": "Logistics",
+				"tooltip": "Secondary skill bonus: Logistics",
+				"description": "Receives a 5% per level bonus to Logistics skill percentage.\n\n{Affinity}: Set's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyNarmer_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyNarmer_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyNarmer_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyNarmer_small.png"
+		},
+		"skills": [
+			{
+				"skill": "logistics",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "logistics",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_SET",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgySerpents": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgySerpents",
+					"val": 25
+				},
+				"affinity_aomEgyAncestors": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyAncestors",
+					"val": 25
+				},
+				"affinity_aomEgyTornado": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyTornado",
+					"val": 25
+				},
+				"affinity_aomEgyMeteor": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyMeteor",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomEgySobekneferu": {
+		"class": "aomEgySetClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Sobekneferu",
+			"biography": "The last ruler of the Middle Kingdom and the first woman known to take the throne as pharaoh. Her name honors the crocodile god Sobek.",
+			"specialty": {
+				"name": "Farsight",
+				"tooltip": "Sight grows with level",
+				"description": "Sight grows with hero level (+6 at level 20).\n\n{Affinity}: Set's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgySobekneferu_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgySobekneferu_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgySobekneferu_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgySobekneferu_small.png"
+		},
+		"skills": [
+			{
+				"skill": "scouting",
+				"level": "basic"
+			},
+			{
+				"skill": "pathfinding",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_SET",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgySerpents": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgySerpents",
+					"val": 25
+				},
+				"affinity_aomEgyAncestors": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyAncestors",
+					"val": 25
+				},
+				"affinity_aomEgyTornado": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyTornado",
+					"val": 25
+				},
+				"affinity_aomEgyMeteor": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyMeteor",
+					"val": 25
+				},
+				"sight": {
+					"type": "SIGHT_RADIUS",
+					"valueType": "BASE_NUMBER",
+					"val": 0,
+					"updater": {
+						"type": "GROWS_WITH_LEVEL",
+						"valPer20": 6,
+						"stepSize": 2
+					}
+				}
+			}
+		}
+	},
+	"aomEgyPeribsen": {
+		"class": "aomEgySetClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Peribsen",
+			"biography": "An Early Dynastic pharaoh, the only king to place Set rather than Horus above his royal name.",
+			"specialty": {
+				"name": "Archery",
+				"tooltip": "Secondary skill bonus: Archery",
+				"description": "Receives a 5% per level bonus to Archery skill percentage.\n\n{Affinity}: Set's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyPeribsen_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyPeribsen_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyPeribsen_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyPeribsen_small.png"
+		},
+		"skills": [
+			{
+				"skill": "archery",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "archery",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_SET",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgySerpents": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgySerpents",
+					"val": 25
+				},
+				"affinity_aomEgyAncestors": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyAncestors",
+					"val": 25
+				},
+				"affinity_aomEgyTornado": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyTornado",
+					"val": 25
+				},
+				"affinity_aomEgyMeteor": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyMeteor",
+					"val": 25
+				}
+			}
+		}
+	},
+	"aomEgyIsis": {
+		"class": "aomEgyIsisClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Isis",
+			"biography": "The goddess of magic, wife of Osiris and mother of Horus. She gathered her husband's body and brought him back to life in the underworld.",
+			"specialty": {
+				"name": "Divine Shield",
+				"tooltip": "Divine Shield",
+				"description": "All troops take 25% less spell damage.\n\n{Affinity}: Isis's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyIsis_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyIsis_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyIsis_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyIsis_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "mysticism",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"barrier": {
+					"type": "SPELL_DAMAGE_REDUCTION",
+					"subtype": "any",
+					"val": 25,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_ISIS",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgySerpents": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgySerpents",
+					"val": 25
+				},
+				"affinity_aomEgyLocust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyLocust",
+					"val": 25
+				},
+				"affinity_aomEgyAncestors": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyAncestors",
+					"val": 25
+				},
+				"affinity_aomEgyDemigod": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyDemigod",
+					"val": 25
+				},
+				"affinity_aomEgyMeteor": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyMeteor",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"cure"
+		]
+	},
+	"aomEgyNephthys": {
+		"class": "aomEgyIsisClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Nephthys",
+			"biography": "Sister of Isis and wife of Set, a goddess who protects the dead. She wept for Osiris with her sister.",
+			"specialty": {
+				"name": "Scorpion Men",
+				"tooltip": "Creature bonus: Scorpion Men",
+				"description": "Increases the Attack and Defense of Scorpion Men and their upgrades by 20% for every 4 levels, and their Speed by 1.\n\n{Affinity}: Isis's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyNephthys_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyNephthys_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyNephthys_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyNephthys_small.png"
+		},
+		"skills": [
+			{
+				"skill": "necromancy",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomEgyScorpionMan",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_ISIS",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgySerpents": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgySerpents",
+					"val": 25
+				},
+				"affinity_aomEgyLocust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyLocust",
+					"val": 25
+				},
+				"affinity_aomEgyAncestors": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyAncestors",
+					"val": 25
+				},
+				"affinity_aomEgyDemigod": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyDemigod",
+					"val": 25
+				},
+				"affinity_aomEgyMeteor": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyMeteor",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"weakness"
+		]
+	},
+	"aomEgyOsiris": {
+		"class": "aomEgyIsisClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Osiris",
+			"biography": "King of the underworld. Murdered by his brother Set, he was brought back and has ruled the land of the dead ever since.",
+			"specialty": {
+				"name": "Necromancy",
+				"tooltip": "Secondary skill bonus: Necromancy",
+				"description": "Receives a 5% per level bonus to Necromancy skill percentage.\n\n{Affinity}: Isis's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyOsiris_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyOsiris_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyOsiris_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyOsiris_small.png"
+		},
+		"skills": [
+			{
+				"skill": "necromancy",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "necromancy",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_ISIS",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgySerpents": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgySerpents",
+					"val": 25
+				},
+				"affinity_aomEgyLocust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyLocust",
+					"val": 25
+				},
+				"affinity_aomEgyAncestors": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyAncestors",
+					"val": 25
+				},
+				"affinity_aomEgyDemigod": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyDemigod",
+					"val": 25
+				},
+				"affinity_aomEgyMeteor": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyMeteor",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"curse"
+		]
+	},
+	"aomEgyHatshepsut": {
+		"class": "aomEgyIsisClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Hatshepsut",
+			"biography": "A queen who ruled as pharaoh and sent a fleet to Punt, bringing back incense, gold and foreign trees.",
+			"specialty": {
+				"name": "Diplomacy",
+				"tooltip": "Secondary skill bonus: Diplomacy",
+				"description": "Receives a 5% per level bonus to Diplomacy skill percentage.\n\n{Affinity}: Isis's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyHatshepsut_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyHatshepsut_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyHatshepsut_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyHatshepsut_small.png"
+		},
+		"skills": [
+			{
+				"skill": "diplomacy",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "diplomacy",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_ISIS",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgySerpents": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgySerpents",
+					"val": 25
+				},
+				"affinity_aomEgyLocust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyLocust",
+					"val": 25
+				},
+				"affinity_aomEgyAncestors": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyAncestors",
+					"val": 25
+				},
+				"affinity_aomEgyDemigod": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyDemigod",
+					"val": 25
+				},
+				"affinity_aomEgyMeteor": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyMeteor",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"bless"
+		]
+	},
+	"aomEgyNefertiti": {
+		"class": "aomEgyIsisClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Nefertiti",
+			"biography": "Queen of Amenhotep IV, \"the beautiful one has come\". With her husband she worshipped only the sun disk, the Aten.",
+			"specialty": {
+				"name": "Prayer Master",
+				"tooltip": "Prayer Master",
+				"description": "Prayer grows with hero level, more so on lower-level creatures.\n\n{Affinity}: Isis's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyNefertiti_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyNefertiti_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyNefertiti_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyNefertiti_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "prayer",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_ISIS",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgySerpents": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgySerpents",
+					"val": 25
+				},
+				"affinity_aomEgyLocust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyLocust",
+					"val": 25
+				},
+				"affinity_aomEgyAncestors": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyAncestors",
+					"val": 25
+				},
+				"affinity_aomEgyDemigod": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyDemigod",
+					"val": 25
+				},
+				"affinity_aomEgyMeteor": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyMeteor",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"prayer"
+		]
+	},
+	"aomEgyImhotep": {
+		"class": "aomEgyIsisClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Imhotep",
+			"biography": "King Djoser's vizier and architect, builder of the first step pyramid, later worshipped as a god of medicine.",
+			"specialty": {
+				"name": "First Aid",
+				"tooltip": "Secondary skill bonus: First Aid",
+				"description": "Receives a 5% per level bonus to First Aid skill percentage.\n\n{Affinity}: Isis's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyImhotep_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyImhotep_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyImhotep_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyImhotep_small.png"
+		},
+		"skills": [
+			{
+				"skill": "firstAid",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "firstAidTent",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"secondary": "firstAid",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_ISIS",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgySerpents": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgySerpents",
+					"val": 25
+				},
+				"affinity_aomEgyLocust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyLocust",
+					"val": 25
+				},
+				"affinity_aomEgyAncestors": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyAncestors",
+					"val": 25
+				},
+				"affinity_aomEgyDemigod": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyDemigod",
+					"val": 25
+				},
+				"affinity_aomEgyMeteor": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyMeteor",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"stoneSkin"
+		]
+	},
+	"aomEgyCleopatra": {
+		"class": "aomEgyIsisClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Cleopatra",
+			"biography": "The last queen of the Ptolemies, who spoke nine languages and played two Roman generals against each other.",
+			"specialty": {
+				"name": "Mysticism",
+				"tooltip": "Secondary skill bonus: Mysticism",
+				"description": "Receives a 5% per level bonus to Mysticism skill percentage.\n\n{Affinity}: Isis's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyCleopatra_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyCleopatra_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyCleopatra_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyCleopatra_small.png"
+		},
+		"skills": [
+			{
+				"skill": "mysticism",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomEgyAnubite",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "mysticism",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_ISIS",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgySerpents": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgySerpents",
+					"val": 25
+				},
+				"affinity_aomEgyLocust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyLocust",
+					"val": 25
+				},
+				"affinity_aomEgyAncestors": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyAncestors",
+					"val": 25
+				},
+				"affinity_aomEgyDemigod": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyDemigod",
+					"val": 25
+				},
+				"affinity_aomEgyMeteor": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyMeteor",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"haste"
+		]
+	},
+	"aomEgyNefertari": {
+		"class": "aomEgyIsisClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Nefertari",
+			"biography": "The favorite queen of Ramesses II, for whom the smaller temple of Abu Simbel was built.",
+			"specialty": {
+				"name": "Cure Master",
+				"tooltip": "Cure Master",
+				"description": "Cure grows with hero level, more so on lower-level creatures.\n\n{Affinity}: Isis's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/egy/heroes/portrait/aomEgyNefertari_large.png",
+			"small": "aom/egy/heroes/portrait/aomEgyNefertari_small.png",
+			"specialtyLarge": "aom/egy/heroes/specialty/aomEgyNefertari_large.png",
+			"specialtySmall": "aom/egy/heroes/specialty/aomEgyNefertari_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "firstAid",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomEgySpearman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomEgySlinger",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "firstAidTent",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "cure",
+			"bonuses": {
+				"aomEgyGod": {
+					"type": "AOM_EGY_GOD_ISIS",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomEgyGodN": {
+					"type": "AOM_EGY_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyPharaoh": {
+					"type": "AOM_EGY_PHARAOH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomEgyEmpower": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyEmpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyEmpower"
+				},
+				"affinity_aomEgySerpents": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgySerpents",
+					"val": 25
+				},
+				"affinity_aomEgyLocust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyLocust",
+					"val": 25
+				},
+				"affinity_aomEgyAncestors": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyAncestors",
+					"val": 25
+				},
+				"affinity_aomEgyDemigod": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyDemigod",
+					"val": 25
+				},
+				"affinity_aomEgyMeteor": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomEgyMeteor",
+					"val": 25
+				}
+			}
+		},
+		"spellbook": [
+			"cure"
+		]
+	}
+}

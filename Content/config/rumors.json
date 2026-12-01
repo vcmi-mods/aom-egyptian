@@ -1,0 +1,54 @@
+{
+	"aomEgyptianRumor0": {
+		"text": "Ra-Horus, Noon Ra-Horus and Dusk Ra-Horus are the mightiest creatures of Egypt.",
+		"faction": "aomEgyptian"
+	},
+	"aomEgyptianRumor1": {
+		"text": "They say the Egyptians have built the Great Pyramid of Giza with a Gate of Eternity at the top; Egyptian heroes who go there learn the words that open the Gate of the Afterlife, and fallen troops can return from the afterlife.",
+		"faction": "aomEgyptian"
+	},
+	"aomEgyptianRumor2": {
+		"text": "When Egyptian veterans reach rank 5 they can be ennobled at the Soldier Monument: Spearmen become Pharaoh's Guards and Slingers become Temple Priests.",
+		"faction": "aomEgyptian"
+	},
+	"aomEgyptianRumor3": {
+		"text": "An Egyptian town has five monuments, each taller than the last: Villager, Soldier, Priest, Pharaoh, and finally the Monument to the Gods.",
+		"faction": "aomEgyptian"
+	},
+	"aomEgyptianRumor4": {
+		"text": "Once the Pharaoh Monument is built, an Egyptian hero visiting once a week can lead away Spearmen, Slingers, Anubites and Scorpion Men.",
+		"faction": "aomEgyptian"
+	},
+	"aomEgyptianRumor5": {
+		"text": "A phoenix lives in the Temple of the Benu. Each week an Egyptian hero can take a Phoenix Egg from it, and in round three of a battle the egg hatches.",
+		"faction": "aomEgyptian"
+	},
+	"aomEgyptianRumor6": {
+		"text": "The Siege Works builds two Siege Towers a week, each for nine hundred gold. In the field they shoot arrows; in sieges they also ram the walls.",
+		"faction": "aomEgyptian"
+	},
+	"aomEgyptianRumor7": {
+		"text": "On the battlefield Pharaoh's Guards call the beasts of Set: crocodiles and hippos by the water, hyenas and rhinos on grassland, hyenas and elephants in the desert.",
+		"faction": "aomEgyptian"
+	},
+	"aomEgyptianRumor8": {
+		"text": "Once the Pharaoh Monument is built, a fallen stack of Pharaoh's Guards comes back once as Sons of Osiris.",
+		"faction": "aomEgyptian"
+	},
+	"aomEgyptianRumor9": {
+		"text": "Once the Monument to the Gods is built, Egyptian heroes' god powers grow stronger, and the lasting ones hold one round longer.",
+		"faction": "aomEgyptian"
+	},
+	"aomEgyptianRumor10": {
+		"text": "The Villager Monument takes four tokens: the Scale of Apep, the Heart of the Sandstorm, the Mask of Sokar and the Feather of Maat. Offer all four and Egyptian heroes can call the sacred serpent of the Pharaoh's crown.",
+		"faction": "aomEgyptian"
+	},
+	"aomEgyptianRumor11": {
+		"text": "An Obelisk lets a town see far, and heroes setting out from it travel further that day.",
+		"faction": "aomEgyptian"
+	},
+	"aomEgyptianRumor12": {
+		"text": "They say that whoever builds the Lighthouse of Pharos, all of that lord's heroes sail much further.",
+		"faction": "aomEgyptian"
+	}
+}

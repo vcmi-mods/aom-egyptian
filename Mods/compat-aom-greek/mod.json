@@ -1,0 +1,21 @@
+{
+	"language": "english",
+	"name": "Egyptian: Greek myth units",
+	"description": "The Greek myth units count as myth units for the Egyptian checks (God-King of the pharaoh guard and the Son of Osiris, Judgement of the Dead and so on). Loads only when the Greek town is enabled.",
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"aom-greek"
+	],
+	"creatures": [
+		"config/creatures.json"
+	],
+	"chinese": {
+		"name": "埃及：希腊的神话单位",
+		"description": "希腊的神话兵也算“神话单位”：法老卫队和奥西里斯之子的神王、来世审判等对它们生效。希腊启用时才加载。"
+	},
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}

@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/egy/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomEgyAnkhOfRa_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomEgyAnkhOfRa_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomEgyAnkhOfRa_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomEgyAnkhOfRa_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomEgyAnkhOfRa_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomEgyAnkhOfRa_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomEgyAnkhOfRa_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomEgyAnkhOfRa_7.png"
+		}
+	]
+}

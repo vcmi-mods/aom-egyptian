@@ -1,0 +1,1557 @@
+{
+	"aomEgyVenom": {
+		"targetType": "NO_TARGET",
+		"type": "ability",
+		"name": "Venom",
+		"school": {},
+		"level": 1,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"animation": {
+			"affect": [
+				"SP11_"
+			]
+		},
+		"sounds": {
+			"cast": "POISON"
+		},
+		"flags": {
+			"negative": true,
+			"special": true
+		},
+		"graphics": {
+			"iconEffect": "aom/egy/abicons/sting.png"
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.NON_LIVING": "absolute",
+				"bonus.MECHANICAL": "absolute",
+				"bonus.SIEGE_WEAPON": "absolute",
+				"bonus.UNDEAD": "absolute",
+				"bonus.GARGOYLE": "absolute"
+			}
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"description": "{Venom}\n\nThe Scorpion Man's sting: -20% maximum health each round, at most -60%.",
+				"battleEffects": {
+					"poisoning": {
+						"type": "timed",
+						"bonus": {
+							"poison": {
+								"val": 60,
+								"type": "POISON",
+								"valueType": "AT_LEAST",
+								"duration": "N_TURNS"
+							},
+							"stackHealth": {
+								"val": -20,
+								"type": "STACK_HEALTH",
+								"valueType": "PERCENT_TO_ALL",
+								"duration": "N_TURNS"
+							}
+						}
+					}
+				},
+				"power": 0,
+				"cost": 0
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomEgyRamStrike": {
+		"targetType": "NO_TARGET",
+		"type": "ability",
+		"name": "Wall Breaker",
+		"school": {},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {},
+		"targetCondition": {},
+		"gainChance": {},
+		"graphics": {
+			"iconEffect": "aom/egy/abicons/ram.png"
+		},
+		"levels": {
+			"base": {
+				"description": "{Wall Breaker}\n\nIn sieges, next to the walls, rams the wall beside it.",
+				"battleEffects": {
+					"ram": {
+						"type": "aomEgyRam"
+					}
+				},
+				"power": 0,
+				"cost": 0,
+				"range": "X"
+			},
+			"none": {},
+			"basic": {
+				"description": "{Wall Breaker}\n\nIn sieges, next to the walls, rams the gate or wall beside it (the gate first).",
+				"battleEffects": {
+					"ram": {
+						"type": "aomEgyRam",
+						"canAttackGate": true
+					}
+				}
+			},
+			"advanced": {
+				"description": "{Wall Breaker}\n\nIn sieges, next to the walls, rams the gate, wall or tower beside it (the gate first).",
+				"battleEffects": {
+					"ram": {
+						"type": "aomEgyRam",
+						"canAttackGate": true,
+						"canAttackTowers": true
+					}
+				}
+			},
+			"expert": {
+				"description": "{Wall Breaker}\n\nIn sieges, next to the walls, rams the gate, wall, tower or keep beside it (the gate first).",
+				"battleEffects": {
+					"ram": {
+						"type": "aomEgyRam",
+						"canAttackGate": true,
+						"canAttackTowers": true,
+						"canAttackKeep": true
+					}
+				}
+			}
+		},
+		"flags": {
+			"indifferent": true,
+			"special": true,
+			"nonMagical": true
+		}
+	},
+	"aomEgyCarry": {
+		"targetType": "CREATURE",
+		"type": "ability",
+		"name": "Carry",
+		"school": {},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {},
+		"gainChance": {},
+		"flags": {
+			"positive": true,
+			"special": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"graphics": {
+			"iconEffect": "aom/egy/abicons/carry.png"
+		},
+		"levels": {
+			"base": {
+				"description": "{Carry}\n\nThe Roc carries an allied stack to its side.",
+				"battleEffects": {
+					"carry": {
+						"type": "aomEgyCarry"
+					}
+				},
+				"power": 0,
+				"cost": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				}
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomEgyCarryShield": {
+		"targetType": "CREATURE",
+		"type": "ability",
+		"name": "Carry",
+		"school": {},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {},
+		"gainChance": {},
+		"flags": {
+			"positive": true,
+			"special": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"graphics": {
+			"iconEffect": "aom/egy/abicons/carry.png"
+		},
+		"levels": {
+			"base": {
+				"description": "{Carry}\n\nThe Roc carries an allied stack to its side and casts Air Shield on it.",
+				"battleEffects": {
+					"shield": {
+						"type": "timed",
+						"bonus": {
+							"airShield": {
+								"type": "GENERAL_DAMAGE_REDUCTION",
+								"subtype": "damageTypeRanged",
+								"val": 50,
+								"duration": "N_TURNS",
+								"turns": 3
+							}
+						}
+					},
+					"carry": {
+						"type": "aomEgyCarry"
+					}
+				},
+				"power": 0,
+				"cost": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				}
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomEgyRain": {
+		"type": "combat",
+		"name": "Rain of the Nile",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true
+		},
+		"level": 2,
+		"power": 3,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {},
+		"animation": {
+			"affect": [
+				"aom/egy/fx/spRain"
+			]
+		},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgyRain.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgyRain_book",
+			"iconScroll": "aom/egy/spells/aomEgyRain_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgyRain_bonus",
+			"iconEffect": "aom/egy/spells/aomEgyRain_effect",
+			"iconImmune": "aom/egy/spells/aomEgyRain_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"rain": {
+						"type": "aomEgyRain",
+						"turns": 3,
+						"gods": [
+							1
+						],
+						"animation": "aom/egy/fx/spRainHeal.json"
+					},
+					"wet": {
+						"type": "aomEgyTimed",
+						"bonus": {
+							"wet": {
+								"type": "SPELL_DAMAGE_REDUCTION",
+								"val": 25,
+								"duration": "N_TURNS",
+								"subtype": "fire",
+								"turns": 3
+							}
+						},
+						"gods": [
+							1
+						],
+						"mass": "own",
+						"noScale": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Rain of the Nile}\n\nRa sends the rain of the Nile for 3 rounds: each of your stacks recovers (Power x 3 + 15) health at once and again at the start of each round; in the rain your troops take 25% less fire spell damage.\n{Affinity}: when cast by a hero of Ra, +25% healing and one round longer.",
+				"cost": 10,
+				"power": 15
+			},
+			"basic": {
+				"description": "{Basic Rain of the Nile}\n\nRa sends the rain of the Nile for 3 rounds: each of your stacks recovers (Power x 3 + 15) health at once and again at the start of each round; in the rain your troops take 25% less fire spell damage.\n{Affinity}: when cast by a hero of Ra, +25% healing and one round longer.",
+				"cost": 8,
+				"power": 15
+			},
+			"advanced": {
+				"description": "{Advanced Rain of the Nile}\n\nRa sends the rain of the Nile for 3 rounds: each of your stacks recovers (Power x 3 + 25) health at once and again at the start of each round; in the rain your troops take 25% less fire spell damage.\n{Affinity}: when cast by a hero of Ra, +25% healing and one round longer.",
+				"cost": 8,
+				"power": 25
+			},
+			"expert": {
+				"battleEffects": {
+					"rain": {
+						"type": "aomEgyRain",
+						"turns": 4,
+						"gods": [
+							1
+						],
+						"animation": "aom/egy/fx/spRainHeal.json"
+					},
+					"wet": {
+						"type": "aomEgyTimed",
+						"bonus": {
+							"wet": {
+								"type": "SPELL_DAMAGE_REDUCTION",
+								"val": 25,
+								"duration": "N_TURNS",
+								"subtype": "fire",
+								"turns": 4
+							}
+						},
+						"gods": [
+							1
+						],
+						"mass": "own",
+						"noScale": true
+					}
+				},
+				"description": "{Expert Rain of the Nile}\n\nRa sends the rain of the Nile for 4 rounds: each of your stacks recovers (Power x 3 + 35) health at once and again at the start of each round; in the rain your troops take 25% less fire spell damage.\n{Affinity}: when cast by a hero of Ra, +25% healing and one round longer.",
+				"cost": 8,
+				"power": 35
+			}
+		}
+	},
+	"aomEgyProsper": {
+		"type": "adventure",
+		"name": "Golden Prosperity",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 2,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true
+		},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgyProsper.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgyProsper_book",
+			"iconScroll": "aom/egy/spells/aomEgyProsper_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgyProsper_bonus",
+			"iconEffect": "aom/egy/spells/aomEgyProsper_effect",
+			"iconImmune": "aom/egy/spells/aomEgyProsper_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"adventureEffect": {
+					"type": "generic",
+					"castsPerDay": 1,
+					"bonuses": {
+						"prosper": {
+							"type": "GENERATE_RESOURCE",
+							"subtype": "gold",
+							"val": 350,
+							"duration": "ONE_WEEK",
+							"valueType": "BASE_NUMBER"
+						},
+						"mark": {
+							"type": "AOM_EGY_PROSPER",
+							"val": 1,
+							"duration": "ONE_WEEK",
+							"propagator": "PLAYER",
+							"hidden": true,
+							"stacking": "aomEgyProsper"
+						}
+					}
+				}
+			},
+			"none": {
+				"adventureEffect": {
+					"type": "generic",
+					"castsPerDay": 1,
+					"bonuses": {
+						"prosper": {
+							"type": "GENERATE_RESOURCE",
+							"subtype": "gold",
+							"val": 350,
+							"duration": "ONE_WEEK",
+							"valueType": "BASE_NUMBER"
+						},
+						"mark": {
+							"type": "AOM_EGY_PROSPER",
+							"val": 1,
+							"duration": "ONE_WEEK",
+							"propagator": "PLAYER",
+							"hidden": true,
+							"stacking": "aomEgyProsper"
+						}
+					}
+				},
+				"description": "{Golden Prosperity}\n\nIsis makes trade roads and gold mines prosper: +350 gold on each remaining day of this week. Only one hero per kingdom a week (a higher-level cast adds one more).",
+				"cost": 10,
+				"power": 0
+			},
+			"basic": {
+				"adventureEffect": {
+					"type": "generic",
+					"castsPerDay": 1,
+					"bonuses": {
+						"prosper": {
+							"type": "GENERATE_RESOURCE",
+							"subtype": "gold",
+							"val": 350,
+							"duration": "ONE_WEEK",
+							"valueType": "BASE_NUMBER"
+						},
+						"mark": {
+							"type": "AOM_EGY_PROSPER",
+							"val": 1,
+							"duration": "ONE_WEEK",
+							"propagator": "PLAYER",
+							"hidden": true,
+							"stacking": "aomEgyProsper"
+						}
+					}
+				},
+				"description": "{Basic Golden Prosperity}\n\nIsis makes trade roads and gold mines prosper: +350 gold on each remaining day of this week. Only one hero per kingdom a week (a higher-level cast adds one more).",
+				"cost": 8,
+				"power": 0
+			},
+			"advanced": {
+				"adventureEffect": {
+					"type": "generic",
+					"castsPerDay": 1,
+					"bonuses": {
+						"prosper": {
+							"type": "GENERATE_RESOURCE",
+							"subtype": "gold",
+							"val": 500,
+							"duration": "ONE_WEEK",
+							"valueType": "BASE_NUMBER"
+						},
+						"mark": {
+							"type": "AOM_EGY_PROSPER",
+							"val": 1,
+							"duration": "ONE_WEEK",
+							"propagator": "PLAYER",
+							"hidden": true,
+							"stacking": "aomEgyProsper"
+						}
+					}
+				},
+				"description": "{Advanced Golden Prosperity}\n\nIsis makes trade roads and gold mines prosper: +500 gold on each remaining day of this week. Only one hero per kingdom a week (a higher-level cast adds one more).",
+				"cost": 8,
+				"power": 0
+			},
+			"expert": {
+				"adventureEffect": {
+					"type": "generic",
+					"castsPerDay": 1,
+					"bonuses": {
+						"prosper": {
+							"type": "GENERATE_RESOURCE",
+							"subtype": "gold",
+							"val": 650,
+							"duration": "ONE_WEEK",
+							"valueType": "BASE_NUMBER"
+						},
+						"mark": {
+							"type": "AOM_EGY_PROSPER",
+							"val": 1,
+							"duration": "ONE_WEEK",
+							"propagator": "PLAYER",
+							"hidden": true,
+							"stacking": "aomEgyProsper"
+						}
+					}
+				},
+				"description": "{Expert Golden Prosperity}\n\nIsis makes trade roads and gold mines prosper: +650 gold on each remaining day of this week. Only one hero per kingdom a week (a higher-level cast adds one more).",
+				"cost": 8,
+				"power": 0
+			}
+		}
+	},
+	"aomEgyVision": {
+		"type": "adventure",
+		"name": "Eye of the Desert",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 2,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true
+		},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgyVision.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgyVision_book",
+			"iconScroll": "aom/egy/spells/aomEgyVision_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgyVision_bonus",
+			"iconEffect": "aom/egy/spells/aomEgyVision_effect",
+			"iconImmune": "aom/egy/spells/aomEgyVision_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"adventureEffect": {
+					"type": "viewWorld",
+					"castsPerDay": 0,
+					"showTerrain": true,
+					"objects": {
+						"resource": true,
+						"mine": true,
+						"abandonedMine": true,
+						"town": true
+					}
+				}
+			},
+			"none": {
+				"adventureEffect": {
+					"type": "viewWorld",
+					"castsPerDay": 0,
+					"showTerrain": true,
+					"objects": {
+						"resource": true,
+						"mine": true,
+						"abandonedMine": true,
+						"town": true
+					}
+				},
+				"description": "{Eye of the Desert}\n\nSet's eye looks down on the land: briefly reveals the terrain, resources, mines and towns of the whole map.",
+				"cost": 10,
+				"power": 0
+			},
+			"basic": {
+				"adventureEffect": {
+					"type": "viewWorld",
+					"castsPerDay": 0,
+					"showTerrain": true,
+					"objects": {
+						"resource": true,
+						"mine": true,
+						"abandonedMine": true,
+						"town": true
+					}
+				},
+				"description": "{Basic Eye of the Desert}\n\nSet's eye looks down on the land: briefly reveals the terrain, resources, mines and towns of the whole map.",
+				"cost": 8,
+				"power": 0
+			},
+			"advanced": {
+				"adventureEffect": {
+					"type": "viewWorld",
+					"castsPerDay": 0,
+					"showTerrain": true,
+					"objects": {
+						"resource": true,
+						"mine": true,
+						"abandonedMine": true,
+						"town": true,
+						"hero": true
+					}
+				},
+				"description": "{Advanced Eye of the Desert}\n\nSet's eye looks down on the land: briefly reveals the terrain, resources, mines, towns and heroes of the whole map.",
+				"cost": 8,
+				"power": 0
+			},
+			"expert": {
+				"adventureEffect": {
+					"type": "viewWorld",
+					"castsPerDay": 0,
+					"showTerrain": true,
+					"objects": {
+						"resource": true,
+						"mine": true,
+						"abandonedMine": true,
+						"town": true,
+						"hero": true,
+						"artifact": true
+					}
+				},
+				"description": "{Expert Eye of the Desert}\n\nSet's eye looks down on the land: briefly reveals the terrain, resources, mines, towns, heroes and artifacts of the whole map.",
+				"cost": 8,
+				"power": 0
+			}
+		}
+	},
+	"aomEgyEclipse": {
+		"type": "combat",
+		"name": "Night of the Eclipse",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 3,
+		"power": 1,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {},
+		"animation": {
+			"affect": [
+				"aom/egy/fx/spEclipse"
+			]
+		},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgyEclipse.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgyEclipse_book",
+			"iconScroll": "aom/egy/spells/aomEgyEclipse_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgyEclipse_bonus",
+			"iconEffect": "aom/egy/spells/aomEgyEclipse_effect",
+			"iconImmune": "aom/egy/spells/aomEgyEclipse_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"night": {
+						"type": "aomEgyTimed",
+						"bonus": {
+							"atk": {
+								"type": "PRIMARY_SKILL",
+								"val": 1,
+								"duration": "N_TURNS",
+								"subtype": "attack",
+								"turns": 3
+							},
+							"def": {
+								"type": "PRIMARY_SKILL",
+								"val": 1,
+								"duration": "N_TURNS",
+								"subtype": "defence",
+								"turns": 3
+							}
+						},
+						"gods": [
+							1,
+							2
+						],
+						"mass": "own",
+						"filter": "big",
+						"powerVal": {
+							"atk": 0.1,
+							"def": 0.1
+						}
+					},
+					"chance": {
+						"type": "aomEgyChance",
+						"pct": 20,
+						"turns": 3,
+						"gods": [
+							1,
+							2
+						],
+						"filter": "big"
+					},
+					"pharaoh": {
+						"type": "aomEgyTimed",
+						"bonus": {
+							"mark": {
+								"type": "AOM_EGY_ECLIPSE",
+								"val": 1,
+								"duration": "N_TURNS",
+								"turns": 3
+							}
+						},
+						"gods": [
+							1,
+							2
+						],
+						"mass": "own",
+						"noScale": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Night of the Eclipse}\n\nBast turns day into night for 3 rounds: your troops of level 3 and up +(Power / 10) Attack and Defense, +20% chance to cast or trigger abilities when attacking; Empowerment empowers one more stack each round.\n{Affinity}: when cast by a hero of Ra or Isis, lasts one round longer.",
+				"cost": 15,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Night of the Eclipse}\n\nBast turns day into night for 3 rounds: your troops of level 3 and up +(Power / 10) Attack and Defense, +20% chance to cast or trigger abilities when attacking; Empowerment empowers one more stack each round.\n{Affinity}: when cast by a hero of Ra or Isis, lasts one round longer.",
+				"cost": 12,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Night of the Eclipse}\n\nBast turns day into night for 3 rounds: your troops of level 3 and up +(Power / 10 + 1) Attack and Defense, +20% chance to cast or trigger abilities when attacking; Empowerment empowers one more stack each round.\n{Affinity}: when cast by a hero of Ra or Isis, lasts one round longer.",
+				"cost": 12,
+				"power": 10
+			},
+			"expert": {
+				"battleEffects": {
+					"night": {
+						"type": "aomEgyTimed",
+						"bonus": {
+							"atk": {
+								"type": "PRIMARY_SKILL",
+								"val": 1,
+								"duration": "N_TURNS",
+								"subtype": "attack",
+								"turns": 4
+							},
+							"def": {
+								"type": "PRIMARY_SKILL",
+								"val": 1,
+								"duration": "N_TURNS",
+								"subtype": "defence",
+								"turns": 4
+							}
+						},
+						"gods": [
+							1,
+							2
+						],
+						"mass": "own",
+						"filter": "big",
+						"powerVal": {
+							"atk": 0.1,
+							"def": 0.1
+						}
+					},
+					"chance": {
+						"type": "aomEgyChance",
+						"pct": 20,
+						"turns": 4,
+						"gods": [
+							1,
+							2
+						],
+						"filter": "big"
+					},
+					"pharaoh": {
+						"type": "aomEgyTimed",
+						"bonus": {
+							"mark": {
+								"type": "AOM_EGY_ECLIPSE",
+								"val": 1,
+								"duration": "N_TURNS",
+								"turns": 4
+							}
+						},
+						"gods": [
+							1,
+							2
+						],
+						"mass": "own",
+						"noScale": true
+					}
+				},
+				"description": "{Expert Night of the Eclipse}\n\nBast turns day into night for 4 rounds: your troops of level 3 and up +(Power / 10 + 2) Attack and Defense, +20% chance to cast or trigger abilities when attacking; Empowerment empowers one more stack each round.\n{Affinity}: when cast by a hero of Ra or Isis, lasts one round longer.",
+				"cost": 12,
+				"power": 20
+			}
+		}
+	},
+	"aomEgySands": {
+		"type": "combat",
+		"name": "Shifting Sands",
+		"targetType": "CREATURE",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/egy/fx/spSands"
+			]
+		},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgySands.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgySands_book",
+			"iconScroll": "aom/egy/spells/aomEgySands_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgySands_bonus",
+			"iconEffect": "aom/egy/spells/aomEgySands_effect",
+			"iconImmune": "aom/egy/spells/aomEgySands_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"teleport": {
+						"type": "teleport"
+					}
+				}
+			},
+			"none": {
+				"description": "{Shifting Sands}\n\nAn allied stack sinks into quicksand and comes up on any free hex.",
+				"cost": 15,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Shifting Sands}\n\nAn allied stack sinks into quicksand and comes up on any free hex.",
+				"cost": 12,
+				"power": 0
+			},
+			"advanced": {
+				"battleEffects": {
+					"teleport": {
+						"isMoatPassable": true
+					}
+				},
+				"description": "{Advanced Shifting Sands}\n\nAn allied stack sinks into quicksand and comes up on any free hex, even across the moat.",
+				"cost": 12,
+				"power": 0
+			},
+			"expert": {
+				"battleEffects": {
+					"teleport": {
+						"isMoatPassable": true,
+						"isWallPassable": true
+					}
+				},
+				"description": "{Expert Shifting Sands}\n\nAn allied stack sinks into quicksand and comes up on any free hex, even across the moat and walls.",
+				"cost": 12,
+				"power": 0
+			}
+		}
+	},
+	"aomEgySerpents": {
+		"type": "combat",
+		"name": "Plague of Serpents",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 3,
+		"power": 2,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgySerpents.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgySerpents_book",
+			"iconScroll": "aom/egy/spells/aomEgySerpents_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgySerpents_bonus",
+			"iconEffect": "aom/egy/spells/aomEgySerpents_effect",
+			"iconImmune": "aom/egy/spells/aomEgySerpents_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"snakes": {
+						"type": "aomEgySummon",
+						"id": "aom-egyptian:aomEgySerpent",
+						"leave": 3,
+						"gods": [
+							2,
+							3
+						],
+						"permanent": false,
+						"exclusive": false,
+						"summonByHealth": false,
+						"animation": "aom/egy/fx/spSerpents.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Plague of Serpents}\n\nAnubis brings venomous snakes out of the sand: summons (Power x 2 + 4) Serpents to fight for you, whose bites may poison; after 3 rounds they burrow back.\n{Affinity}: when cast by a hero of Isis or Set, +25% summoned and one round longer.",
+				"cost": 15,
+				"power": 4
+			},
+			"basic": {
+				"description": "{Basic Plague of Serpents}\n\nAnubis brings venomous snakes out of the sand: summons (Power x 2 + 4) Serpents to fight for you, whose bites may poison; after 3 rounds they burrow back.\n{Affinity}: when cast by a hero of Isis or Set, +25% summoned and one round longer.",
+				"cost": 12,
+				"power": 4
+			},
+			"advanced": {
+				"description": "{Advanced Plague of Serpents}\n\nAnubis brings venomous snakes out of the sand: summons (Power x 2 + 6) Serpents to fight for you, whose bites may poison; after 3 rounds they burrow back.\n{Affinity}: when cast by a hero of Isis or Set, +25% summoned and one round longer.",
+				"cost": 12,
+				"power": 6
+			},
+			"expert": {
+				"description": "{Expert Plague of Serpents}\n\nAnubis brings venomous snakes out of the sand: summons (Power x 2 + 8) Serpents to fight for you, whose bites may poison; after 3 rounds they burrow back.\n{Affinity}: when cast by a hero of Isis or Set, +25% summoned and one round longer.",
+				"cost": 12,
+				"power": 8
+			}
+		}
+	},
+	"aomEgyCitadel": {
+		"type": "combat",
+		"name": "Citadel of Sekhmet",
+		"targetType": "CREATURE",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 3,
+		"power": 2,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/egy/fx/spCitadel"
+			]
+		},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgyCitadel.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgyCitadel_book",
+			"iconScroll": "aom/egy/spells/aomEgyCitadel_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgyCitadel_bonus",
+			"iconEffect": "aom/egy/spells/aomEgyCitadel_effect",
+			"iconImmune": "aom/egy/spells/aomEgyCitadel_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"fort": {
+						"type": "aomEgyTimed",
+						"bonus": {
+							"def": {
+								"type": "PRIMARY_SKILL",
+								"val": 1,
+								"duration": "N_TURNS",
+								"subtype": "defence",
+								"turns": 3
+							},
+							"ret": {
+								"type": "UNLIMITED_RETALIATIONS",
+								"val": 0,
+								"duration": "N_TURNS",
+								"turns": 3
+							}
+						},
+						"gods": [
+							1,
+							3
+						],
+						"side": "own",
+						"powerVal": {
+							"def": 1
+						}
+					}
+				}
+			},
+			"none": {
+				"description": "{Citadel of Sekhmet}\n\nSekhmet turns an allied stack into a fortress for 3 rounds: +(Power x 2 + 0) Defense and unlimited retaliations.\n{Affinity}: when cast by a hero of Ra or Set, lasts one round longer.",
+				"cost": 15,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Citadel of Sekhmet}\n\nSekhmet turns an allied stack into a fortress for 3 rounds: +(Power x 2 + 0) Defense and unlimited retaliations.\n{Affinity}: when cast by a hero of Ra or Set, lasts one round longer.",
+				"cost": 12,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Citadel of Sekhmet}\n\nSekhmet turns an allied stack into a fortress for 3 rounds: +(Power x 2 + 3) Defense and unlimited retaliations.\n{Affinity}: when cast by a hero of Ra or Set, lasts one round longer.",
+				"cost": 12,
+				"power": 3
+			},
+			"expert": {
+				"battleEffects": {
+					"fort": {
+						"type": "aomEgyTimed",
+						"bonus": {
+							"def": {
+								"type": "PRIMARY_SKILL",
+								"val": 1,
+								"duration": "N_TURNS",
+								"subtype": "defence",
+								"turns": 4
+							},
+							"ret": {
+								"type": "UNLIMITED_RETALIATIONS",
+								"val": 0,
+								"duration": "N_TURNS",
+								"turns": 4
+							}
+						},
+						"gods": [
+							1,
+							3
+						],
+						"side": "own",
+						"powerVal": {
+							"def": 1
+						}
+					}
+				},
+				"description": "{Expert Citadel of Sekhmet}\n\nSekhmet turns an allied stack into a fortress for 4 rounds: +(Power x 2 + 6) Defense and unlimited retaliations.\n{Affinity}: when cast by a hero of Ra or Set, lasts one round longer.",
+				"cost": 12,
+				"power": 6
+			}
+		}
+	},
+	"aomEgyLocust": {
+		"type": "combat",
+		"name": "Locust Swarm",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 4,
+		"power": 15,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/egy/fx/spLocust"
+			]
+		},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgyLocust.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgyLocust_book",
+			"iconScroll": "aom/egy/spells/aomEgyLocust_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgyLocust_bonus",
+			"iconEffect": "aom/egy/spells/aomEgyLocust_effect",
+			"iconImmune": "aom/egy/spells/aomEgyLocust_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"locust": {
+						"type": "aomEgyDamage",
+						"row": true,
+						"stun": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Locust Swarm}\n\nLocusts sweep the chosen row: every enemy stack in it takes (Power x 15 + 40) damage, and survivors cannot retaliate this round.\n{Affinity}: when cast by a hero of Ra or Isis, +25% damage.",
+				"cost": 20,
+				"power": 40
+			},
+			"basic": {
+				"description": "{Basic Locust Swarm}\n\nLocusts sweep the chosen row: every enemy stack in it takes (Power x 15 + 40) damage, and survivors cannot retaliate this round.\n{Affinity}: when cast by a hero of Ra or Isis, +25% damage.",
+				"cost": 16,
+				"power": 40
+			},
+			"advanced": {
+				"description": "{Advanced Locust Swarm}\n\nLocusts sweep the chosen row: every enemy stack in it takes (Power x 15 + 60) damage, and survivors cannot retaliate this round.\n{Affinity}: when cast by a hero of Ra or Isis, +25% damage.",
+				"cost": 16,
+				"power": 60
+			},
+			"expert": {
+				"description": "{Expert Locust Swarm}\n\nLocusts sweep the chosen row: every enemy stack in it takes (Power x 15 + 80) damage, and survivors cannot retaliate this round.\n{Affinity}: when cast by a hero of Ra or Isis, +25% damage.",
+				"cost": 16,
+				"power": 80
+			}
+		}
+	},
+	"aomEgyAncestors": {
+		"type": "combat",
+		"name": "Spirit of the Ancestors",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 4,
+		"power": 2,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgyAncestors.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgyAncestors_book",
+			"iconScroll": "aom/egy/spells/aomEgyAncestors_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgyAncestors_bonus",
+			"iconEffect": "aom/egy/spells/aomEgyAncestors_effect",
+			"iconImmune": "aom/egy/spells/aomEgyAncestors_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"minions": {
+						"type": "aomEgySummon",
+						"id": "aom-egyptian:aomEgyMinion",
+						"permanent": false,
+						"exclusive": false,
+						"summonByHealth": false,
+						"animation": "aom/egy/fx/spAncestors.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Spirit of the Ancestors}\n\nNephthys wakes the soldiers of the ancestors: summons (Power x 2 + 4) Minions to fight for you; they vanish after the battle.\n{Affinity}: when cast by a hero of Isis or Set, +25% summoned.",
+				"cost": 20,
+				"power": 4
+			},
+			"basic": {
+				"description": "{Basic Spirit of the Ancestors}\n\nNephthys wakes the soldiers of the ancestors: summons (Power x 2 + 4) Minions to fight for you; they vanish after the battle.\n{Affinity}: when cast by a hero of Isis or Set, +25% summoned.",
+				"cost": 16,
+				"power": 4
+			},
+			"advanced": {
+				"description": "{Advanced Spirit of the Ancestors}\n\nNephthys wakes the soldiers of the ancestors: summons (Power x 2 + 7) Minions to fight for you; they vanish after the battle.\n{Affinity}: when cast by a hero of Isis or Set, +25% summoned.",
+				"cost": 16,
+				"power": 7
+			},
+			"expert": {
+				"description": "{Expert Spirit of the Ancestors}\n\nNephthys wakes the soldiers of the ancestors: summons (Power x 2 + 10) Minions to fight for you; they vanish after the battle.\n{Affinity}: when cast by a hero of Isis or Set, +25% summoned.",
+				"cost": 16,
+				"power": 10
+			}
+		}
+	},
+	"aomEgyDemigod": {
+		"type": "combat",
+		"name": "Son of Osiris",
+		"targetType": "CREATURE",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": true,
+			"water": false
+		},
+		"level": 5,
+		"power": 10,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgyDemigod.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgyDemigod_book",
+			"iconScroll": "aom/egy/spells/aomEgyDemigod_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgyDemigod_bonus",
+			"iconEffect": "aom/egy/spells/aomEgyDemigod_effect",
+			"iconImmune": "aom/egy/spells/aomEgyDemigod_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"son": {
+						"type": "aomEgyDemigod",
+						"animation": "aom/egy/fx/spOsiris.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Son of Osiris}\n\nOsiris sends down his power: one of your level 1-2 stacks becomes Sons of Osiris, their number set by (Power x 10 + 100) / 4 % of its total health, until the end of the battle. Once per battle.\n{Affinity}: when cast by a hero of Ra or Isis, +25% Sons of Osiris.",
+				"cost": 25,
+				"power": 100
+			},
+			"basic": {
+				"description": "{Basic Son of Osiris}\n\nOsiris sends down his power: one of your level 1-2 stacks becomes Sons of Osiris, their number set by (Power x 10 + 100) / 4 % of its total health, until the end of the battle. Once per battle.\n{Affinity}: when cast by a hero of Ra or Isis, +25% Sons of Osiris.",
+				"cost": 20,
+				"power": 100
+			},
+			"advanced": {
+				"description": "{Advanced Son of Osiris}\n\nOsiris sends down his power: one of your level 1-2 stacks becomes Sons of Osiris, their number set by (Power x 10 + 120) / 4 % of its total health, until the end of the battle. Once per battle.\n{Affinity}: when cast by a hero of Ra or Isis, +25% Sons of Osiris.",
+				"cost": 20,
+				"power": 120
+			},
+			"expert": {
+				"description": "{Expert Son of Osiris}\n\nOsiris sends down his power: one of your level 1-2 stacks becomes Sons of Osiris, their number set by (Power x 10 + 140) / 4 % of its total health, until the end of the battle. Once per battle.\n{Affinity}: when cast by a hero of Ra or Isis, +25% Sons of Osiris.",
+				"cost": 20,
+				"power": 140
+			}
+		}
+	},
+	"aomEgyTornado": {
+		"type": "combat",
+		"name": "Falcon Tornado",
+		"targetType": "LOCATION",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 5,
+		"power": 20,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"indifferent": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/egy/fx/spTornado"
+			]
+		},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgyTornado.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgyTornado_book",
+			"iconScroll": "aom/egy/spells/aomEgyTornado_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgyTornado_bonus",
+			"iconEffect": "aom/egy/spells/aomEgyTornado_effect",
+			"iconImmune": "aom/egy/spells/aomEgyTornado_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"tornado": {
+						"type": "aomEgyDamage",
+						"falloff": [
+							1,
+							1,
+							1
+						],
+						"ally": 0.25,
+						"stun": 2
+					}
+				}
+			},
+			"none": {
+				"description": "{Falcon Tornado}\n\nHorus raises a tornado: units within two hexes of the chosen hex take (Power x 20 + 60) damage, allies only a quarter; swept enemies cannot retaliate this round and get -2 Speed.\n{Affinity}: when cast by a hero of Ra or Set, +25% damage.",
+				"cost": 25,
+				"power": 60
+			},
+			"basic": {
+				"description": "{Basic Falcon Tornado}\n\nHorus raises a tornado: units within two hexes of the chosen hex take (Power x 20 + 60) damage, allies only a quarter; swept enemies cannot retaliate this round and get -2 Speed.\n{Affinity}: when cast by a hero of Ra or Set, +25% damage.",
+				"cost": 20,
+				"power": 60
+			},
+			"advanced": {
+				"description": "{Advanced Falcon Tornado}\n\nHorus raises a tornado: units within two hexes of the chosen hex take (Power x 20 + 90) damage, allies only a quarter; swept enemies cannot retaliate this round and get -2 Speed.\n{Affinity}: when cast by a hero of Ra or Set, +25% damage.",
+				"cost": 20,
+				"power": 90
+			},
+			"expert": {
+				"description": "{Expert Falcon Tornado}\n\nHorus raises a tornado: units within two hexes of the chosen hex take (Power x 20 + 120) damage, allies only a quarter; swept enemies cannot retaliate this round and get -2 Speed.\n{Affinity}: when cast by a hero of Ra or Set, +25% damage.",
+				"cost": 20,
+				"power": 120
+			}
+		}
+	},
+	"aomEgyMeteor": {
+		"type": "combat",
+		"name": "Meteor",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": true,
+			"water": false
+		},
+		"level": 5,
+		"power": 8,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/egy/fx/spMeteor"
+			]
+		},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgyMeteor.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgyMeteor_book",
+			"iconScroll": "aom/egy/spells/aomEgyMeteor_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgyMeteor_bonus",
+			"iconEffect": "aom/egy/spells/aomEgyMeteor_effect",
+			"iconImmune": "aom/egy/spells/aomEgyMeteor_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"meteor": {
+						"type": "aomEgyDamage",
+						"meteor": 12,
+						"priority": 3,
+						"walls": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Meteor}\n\nThoth calls down twelve meteors, each dealing (Power x 8 + 20) damage: first on the three enemy stacks with the most health, the rest in turn on the others; in sieges every wall section takes 1 siege damage.\n{Affinity}: when cast by a hero of Isis or Set, +25% damage.",
+				"cost": 25,
+				"power": 20
+			},
+			"basic": {
+				"description": "{Basic Meteor}\n\nThoth calls down twelve meteors, each dealing (Power x 8 + 20) damage: first on the three enemy stacks with the most health, the rest in turn on the others; in sieges every wall section takes 1 siege damage.\n{Affinity}: when cast by a hero of Isis or Set, +25% damage.",
+				"cost": 20,
+				"power": 20
+			},
+			"advanced": {
+				"battleEffects": {
+					"meteor": {
+						"type": "aomEgyDamage",
+						"meteor": 12,
+						"priority": 3,
+						"walls": 2
+					}
+				},
+				"description": "{Advanced Meteor}\n\nThoth calls down twelve meteors, each dealing (Power x 8 + 30) damage: first on the three enemy stacks with the most health, the rest in turn on the others; in sieges every wall section takes 2 siege damage.\n{Affinity}: when cast by a hero of Isis or Set, +25% damage.",
+				"cost": 20,
+				"power": 30
+			},
+			"expert": {
+				"battleEffects": {
+					"meteor": {
+						"type": "aomEgyDamage",
+						"meteor": 12,
+						"priority": 3,
+						"walls": 2
+					}
+				},
+				"description": "{Expert Meteor}\n\nThoth calls down twelve meteors, each dealing (Power x 8 + 40) damage: first on the three enemy stacks with the most health, the rest in turn on the others; in sieges every wall section takes 2 siege damage.\n{Affinity}: when cast by a hero of Isis or Set, +25% damage.",
+				"cost": 20,
+				"power": 40
+			}
+		}
+	},
+	"aomEgyUraeus": {
+		"type": "combat",
+		"name": "Uraeus",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": true,
+			"earth": true,
+			"fire": true,
+			"water": true
+		},
+		"level": 5,
+		"power": 1,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true,
+			"special": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgyUraeus.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgyUraeus_book",
+			"iconScroll": "aom/egy/spells/aomEgyUraeus_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgyUraeus_bonus",
+			"iconEffect": "aom/egy/spells/aomEgyUraeus_effect",
+			"iconImmune": "aom/egy/spells/aomEgyUraeus_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"uraeus": {
+						"type": "aomEgyUraeus",
+						"animation": "aom/egy/fx/spUraeus.json",
+						"screen": "aom/egy/fx/fxUraeusScreen.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Uraeus}\n\nThe sacred serpent of the Pharaoh's crown appears: (Power + 3) Wadjets in all, shared out beside your stacks (ranged; their venom lowers defense and may poison), vanishing after the battle. Once per battle.",
+				"cost": 25,
+				"power": 3
+			},
+			"basic": {
+				"description": "{Basic Uraeus}\n\nThe sacred serpent of the Pharaoh's crown appears: (Power + 3) Wadjets in all, shared out beside your stacks (ranged; their venom lowers defense and may poison), vanishing after the battle. Once per battle.",
+				"cost": 20,
+				"power": 3
+			},
+			"advanced": {
+				"description": "{Advanced Uraeus}\n\nThe sacred serpent of the Pharaoh's crown appears: (Power + 6) Wadjets in all, shared out beside your stacks (ranged; their venom lowers defense and may poison), vanishing after the battle. Once per battle.",
+				"cost": 20,
+				"power": 6
+			},
+			"expert": {
+				"description": "{Expert Uraeus}\n\nThe sacred serpent of the Pharaoh's crown appears: (Power + 9) Wadjets in all, shared out beside your stacks (ranged; their venom lowers defense and may poison), vanishing after the battle. Once per battle.",
+				"cost": 20,
+				"power": 9
+			}
+		}
+	},
+	"aomEgyAfterlifeGate": {
+		"type": "combat",
+		"name": "Gate of the Afterlife",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": true,
+			"earth": true,
+			"fire": true,
+			"water": true
+		},
+		"level": 5,
+		"power": 2,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true,
+			"special": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgyAncestors.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgyAfterlifeGate_book",
+			"iconScroll": "aom/egy/spells/aomEgyAfterlifeGate_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgyAfterlifeGate_bonus",
+			"iconEffect": "aom/egy/spells/aomEgyAfterlifeGate_effect",
+			"iconImmune": "aom/egy/spells/aomEgyAfterlifeGate_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"afterlife": {
+						"type": "aomEgyAfterlifeGate",
+						"animation": "aom/egy/fx/stOsiris.json",
+						"screen": "aom/egy/fx/fxAfterlifeScreen.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Gate of the Afterlife}\n\nThe Gate of Eternity atop the Great Pyramid opens and golden light sweeps the field: the first time each of your stacks (not summons or machines) is destroyed this battle, it rises where it fell with (40% + Power x 2%) of its starting number, at most all, and +2 Attack and Defense. Once per battle.",
+				"cost": 30,
+				"power": 40
+			},
+			"basic": {
+				"description": "{Basic Gate of the Afterlife}\n\nThe Gate of Eternity atop the Great Pyramid opens and golden light sweeps the field: the first time each of your stacks (not summons or machines) is destroyed this battle, it rises where it fell with (40% + Power x 2%) of its starting number, at most all, and +2 Attack and Defense. Once per battle.",
+				"cost": 25,
+				"power": 40
+			},
+			"advanced": {
+				"description": "{Advanced Gate of the Afterlife}\n\nThe Gate of Eternity atop the Great Pyramid opens and golden light sweeps the field: the first time each of your stacks (not summons or machines) is destroyed this battle, it rises where it fell with (40% + Power x 2%) of its starting number, at most all, and +2 Attack and Defense. Once per battle.",
+				"cost": 25,
+				"power": 40
+			},
+			"expert": {
+				"description": "{Expert Gate of the Afterlife}\n\nThe Gate of Eternity atop the Great Pyramid opens and golden light sweeps the field: the first time each of your stacks (not summons or machines) is destroyed this battle, it rises where it fell with (40% + Power x 2%) of its starting number, at most all, and +2 Attack and Defense. Once per battle.",
+				"cost": 25,
+				"power": 40
+			}
+		}
+	}
+}

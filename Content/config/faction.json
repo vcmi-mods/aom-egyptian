@@ -1,0 +1,3125 @@
+{
+	"aomEgyptian": {
+		"name": "Egypt",
+		"description": "{Egypt}\nAlignment: Neutral, Lawful\nNative terrain: Dunes\nLocation: Enroth - the Nile\nThe Egyptians build their towns along the Nile and worship three patron gods: Ra, Isis and Set. Spearmen and Slingers guard the riverbanks, while Anubites, Scorpion Men, Rocs and Scarabs answer the call from the deep desert. Five monuments rise one above another, and veterans are ennobled before the Soldier Monument as Pharaoh's Guards and Temple Priests. On the day the Great Pyramid of Giza is finished, the Gate of Eternity opens to the heroes of Egypt.",
+		"alignment": "neutral",
+		"nativeTerrain": [
+			"dunes"
+		],
+		"boat": "boatAomEgyptian",
+		"creatureBackground": {
+			"120px": "aom/egy/town/crbkg120.png",
+			"130px": "aom/egy/town/crbkg130.png"
+		},
+		"puzzleMap": {
+			"prefix": "aom/egy/puzzle/",
+			"pieces": [
+				{
+					"x": 7,
+					"y": 8,
+					"index": 1
+				},
+				{
+					"x": 66,
+					"y": 8,
+					"index": 8
+				},
+				{
+					"x": 150,
+					"y": 8,
+					"index": 15
+				},
+				{
+					"x": 226,
+					"y": 8,
+					"index": 21
+				},
+				{
+					"x": 315,
+					"y": 8,
+					"index": 18
+				},
+				{
+					"x": 386,
+					"y": 8,
+					"index": 11
+				},
+				{
+					"x": 476,
+					"y": 8,
+					"index": 2
+				},
+				{
+					"x": 7,
+					"y": 84,
+					"index": 5
+				},
+				{
+					"x": 25,
+					"y": 118,
+					"index": 14
+				},
+				{
+					"x": 73,
+					"y": 60,
+					"index": 20
+				},
+				{
+					"x": 139,
+					"y": 74,
+					"index": 28
+				},
+				{
+					"x": 220,
+					"y": 140,
+					"index": 43
+				},
+				{
+					"x": 214,
+					"y": 68,
+					"index": 36
+				},
+				{
+					"x": 283,
+					"y": 39,
+					"index": 32
+				},
+				{
+					"x": 367,
+					"y": 84,
+					"index": 31
+				},
+				{
+					"x": 460,
+					"y": 89,
+					"index": 19
+				},
+				{
+					"x": 529,
+					"y": 90,
+					"index": 7
+				},
+				{
+					"x": 7,
+					"y": 190,
+					"index": 9
+				},
+				{
+					"x": 68,
+					"y": 164,
+					"index": 27
+				},
+				{
+					"x": 141,
+					"y": 160,
+					"index": 40
+				},
+				{
+					"x": 223,
+					"y": 207,
+					"index": 48
+				},
+				{
+					"x": 292,
+					"y": 147,
+					"index": 45
+				},
+				{
+					"x": 382,
+					"y": 157,
+					"index": 38
+				},
+				{
+					"x": 460,
+					"y": 162,
+					"index": 26
+				},
+				{
+					"x": 526,
+					"y": 178,
+					"index": 12
+				},
+				{
+					"x": 27,
+					"y": 241,
+					"index": 22
+				},
+				{
+					"x": 70,
+					"y": 312,
+					"index": 29
+				},
+				{
+					"x": 99,
+					"y": 238,
+					"index": 35
+				},
+				{
+					"x": 160,
+					"y": 242,
+					"index": 41
+				},
+				{
+					"x": 197,
+					"y": 264,
+					"index": 46
+				},
+				{
+					"x": 306,
+					"y": 240,
+					"index": 47
+				},
+				{
+					"x": 294,
+					"y": 299,
+					"index": 44
+				},
+				{
+					"x": 356,
+					"y": 226,
+					"index": 42
+				},
+				{
+					"x": 459,
+					"y": 241,
+					"index": 25
+				},
+				{
+					"x": 517,
+					"y": 260,
+					"index": 13
+				},
+				{
+					"x": 7,
+					"y": 333,
+					"index": 10
+				},
+				{
+					"x": 129,
+					"y": 307,
+					"index": 34
+				},
+				{
+					"x": 149,
+					"y": 386,
+					"index": 30
+				},
+				{
+					"x": 201,
+					"y": 333,
+					"index": 39
+				},
+				{
+					"x": 278,
+					"y": 386,
+					"index": 37
+				},
+				{
+					"x": 368,
+					"y": 347,
+					"index": 33
+				},
+				{
+					"x": 436,
+					"y": 337,
+					"index": 24
+				},
+				{
+					"x": 440,
+					"y": 407,
+					"index": 16
+				},
+				{
+					"x": 530,
+					"y": 360,
+					"index": 6
+				},
+				{
+					"x": 7,
+					"y": 453,
+					"index": 3
+				},
+				{
+					"x": 131,
+					"y": 464,
+					"index": 17
+				},
+				{
+					"x": 271,
+					"y": 426,
+					"index": 23
+				},
+				{
+					"x": 449,
+					"y": 465,
+					"index": 4
+				}
+			]
+		},
+		"town": {
+			"names": [
+				"Memphis",
+				"Waset",
+				"Heliopolis",
+				"Abydos",
+				"Karnak",
+				"Luxor",
+				"Thebes",
+				"Sais",
+				"Aswan",
+				"Edfu",
+				"Dendera",
+				"Amarna",
+				"Bubastis",
+				"Tanis",
+				"Nekhen",
+				"Elephantine"
+			],
+			"creatures": [
+				[
+					"aomEgySpearman",
+					"aomEgySpearAxe",
+					"aomEgySpearMedjay"
+				],
+				[
+					"aomEgySlinger",
+					"aomEgySlingerFlint",
+					"aomEgySlingerSand"
+				],
+				[
+					"aomEgyAnubite",
+					"aomEgyAnubiteNight",
+					"aomEgyAnubiteObsidian"
+				],
+				[
+					"aomEgyScorpionMan",
+					"aomEgyScorpionVenom",
+					"aomEgyScorpionCarapace"
+				],
+				[
+					"aomEgyRoc",
+					"aomEgyRocStorm",
+					"aomEgyRocOracle"
+				],
+				[
+					"aomEgyScarab",
+					"aomEgyScarabGold",
+					"aomEgyScarabCrusher"
+				],
+				[
+					"aomEgyAvenger",
+					"aomEgyAvengerBlade",
+					"aomEgyAvengerFalcon"
+				],
+				[
+					"aomEgyRaHorus",
+					"aomEgyRaHorusNoon",
+					"aomEgyRaHorusDusk"
+				]
+			],
+			"horde": [
+				0,
+				-1
+			],
+			"mageGuild": 5,
+			"defaultTavern": 5,
+			"moatAbility": "castleMoat",
+			"hallSlots": [
+				[
+					[
+						"villageHall",
+						"townHall",
+						"cityHall",
+						"capitol"
+					],
+					[
+						"fort",
+						"citadel",
+						"castle"
+					],
+					[
+						"tavern"
+					],
+					[
+						"blacksmith"
+					]
+				],
+				[
+					[
+						"marketplace",
+						"resourceSilo",
+						"special4"
+					],
+					[
+						"mageGuild1",
+						"mageGuild2",
+						"mageGuild3",
+						"mageGuild4",
+						"mageGuild5"
+					],
+					[
+						"shipyard",
+						"horde1Upgr"
+					],
+					[
+						"horde1"
+					]
+				],
+				[
+					[
+						"special1"
+					],
+					[
+						"special2"
+					],
+					[
+						"special3"
+					],
+					[
+						"extraCapitol",
+						"horde2",
+						"horde2Upgr",
+						"extraTownHall",
+						"extraCityHall"
+					]
+				],
+				[
+					[
+						"dwellingLvl1",
+						"dwellingUpLvl1",
+						"dwellingUp2Lvl1"
+					],
+					[
+						"dwellingLvl2",
+						"dwellingUpLvl2",
+						"dwellingUp2Lvl2"
+					],
+					[
+						"dwellingLvl3",
+						"dwellingUpLvl3",
+						"dwellingUp2Lvl3"
+					],
+					[
+						"dwellingLvl4",
+						"dwellingUpLvl4",
+						"dwellingUp2Lvl4"
+					]
+				],
+				[
+					[
+						"dwellingLvl5",
+						"dwellingUpLvl5",
+						"dwellingUp2Lvl5"
+					],
+					[
+						"dwellingLvl6",
+						"dwellingUpLvl6",
+						"dwellingUp2Lvl6"
+					],
+					[
+						"dwellingLvl7",
+						"dwellingUpLvl7",
+						"dwellingUp2Lvl7"
+					],
+					[
+						"dwellingLvl8",
+						"dwellingUpLvl8",
+						"dwellingUp2Lvl8"
+					]
+				]
+			],
+			"buildings": {
+				"dwellingLvl1": {
+					"name": "Barracks",
+					"description": "The Barracks lets you recruit Spearmen.",
+					"cost": {
+						"gold": 500,
+						"ore": 10
+					},
+					"requires": [
+						"fort"
+					]
+				},
+				"dwellingUpLvl1": {
+					"name": "Upg. Barracks",
+					"description": "The Upg. Barracks lets you recruit Bronze Axemen and Medjay Guards, and switch between them in town.",
+					"cost": {
+						"gold": 1000,
+						"ore": 5
+					},
+					"upgrades": "dwellingLvl1"
+				},
+				"dwellingUp2Lvl1": {
+					"name": "Upg. Barracks",
+					"description": "The Upg. Barracks lets you recruit Bronze Axemen and Medjay Guards, and switch between them in town.",
+					"cost": {
+						"gold": 1000,
+						"ore": 5
+					},
+					"upgrades": "dwellingUpLvl1",
+					"mode": "auto"
+				},
+				"dwellingLvl2": {
+					"name": "Migdol Stronghold",
+					"description": "The Migdol Stronghold lets you recruit Slingers.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5
+					},
+					"requires": [
+						"dwellingLvl1"
+					]
+				},
+				"dwellingUpLvl2": {
+					"name": "Upg. Migdol Stronghold",
+					"description": "The Upg. Migdol Stronghold lets you recruit Flint and Sandstorm Slingers, and switch between them in town.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5
+					},
+					"upgrades": "dwellingLvl2"
+				},
+				"dwellingUp2Lvl2": {
+					"name": "Upg. Migdol Stronghold",
+					"description": "The Upg. Migdol Stronghold lets you recruit Flint and Sandstorm Slingers, and switch between them in town.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5
+					},
+					"upgrades": "dwellingUpLvl2",
+					"mode": "auto"
+				},
+				"dwellingLvl3": {
+					"name": "Temple of Anubis",
+					"description": "The Temple of Anubis lets you recruit Anubites.",
+					"cost": {
+						"gold": 1500,
+						"ore": 5,
+						"crystal": 2
+					},
+					"requires": [
+						"allOf",
+						[
+							"blacksmith"
+						],
+						[
+							"dwellingLvl1"
+						]
+					]
+				},
+				"dwellingUpLvl3": {
+					"name": "Upg. Temple of Anubis",
+					"description": "The Upg. Temple of Anubis lets you recruit Night and Obsidian Anubites, and switch between them in town.",
+					"cost": {
+						"gold": 1500,
+						"ore": 5,
+						"crystal": 2
+					},
+					"upgrades": "dwellingLvl3"
+				},
+				"dwellingUp2Lvl3": {
+					"name": "Upg. Temple of Anubis",
+					"description": "The Upg. Temple of Anubis lets you recruit Night and Obsidian Anubites, and switch between them in town.",
+					"cost": {
+						"gold": 1500,
+						"ore": 5,
+						"crystal": 2
+					},
+					"upgrades": "dwellingUpLvl3",
+					"mode": "auto"
+				},
+				"dwellingLvl4": {
+					"name": "Scorpion Burrow",
+					"description": "The Scorpion Burrow lets you recruit Scorpion Men.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"crystal": 3
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl2"
+						],
+						[
+							"dwellingLvl3"
+						]
+					]
+				},
+				"dwellingUpLvl4": {
+					"name": "Upg. Scorpion Burrow",
+					"description": "The Upg. Scorpion Burrow lets you recruit Venom and Ironshell Scorpion Men, and switch between them in town.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"crystal": 3
+					},
+					"upgrades": "dwellingLvl4"
+				},
+				"dwellingUp2Lvl4": {
+					"name": "Upg. Scorpion Burrow",
+					"description": "The Upg. Scorpion Burrow lets you recruit Venom and Ironshell Scorpion Men, and switch between them in town.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"crystal": 3
+					},
+					"upgrades": "dwellingUpLvl4",
+					"mode": "auto"
+				},
+				"dwellingLvl5": {
+					"name": "Roc Eyrie",
+					"description": "The Roc Eyrie lets you recruit Rocs.",
+					"cost": {
+						"gold": 3000,
+						"wood": 5,
+						"ore": 5,
+						"crystal": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"dwellingLvl4"
+						]
+					]
+				},
+				"dwellingUpLvl5": {
+					"name": "Upg. Roc Eyrie",
+					"description": "The Upg. Roc Eyrie lets you recruit Sandstorm and Oracle Rocs, and switch between them in town.",
+					"cost": {
+						"gold": 4000,
+						"ore": 5,
+						"crystal": 5
+					},
+					"upgrades": "dwellingLvl5"
+				},
+				"dwellingUp2Lvl5": {
+					"name": "Upg. Roc Eyrie",
+					"description": "The Upg. Roc Eyrie lets you recruit Sandstorm and Oracle Rocs, and switch between them in town.",
+					"cost": {
+						"gold": 4000,
+						"ore": 5,
+						"crystal": 5
+					},
+					"upgrades": "dwellingUpLvl5",
+					"mode": "auto"
+				},
+				"dwellingLvl6": {
+					"name": "Scarab Temple",
+					"description": "The Scarab Temple lets you recruit Scarabs.",
+					"cost": {
+						"gold": 3000,
+						"wood": 5,
+						"ore": 5,
+						"crystal": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"dwellingLvl4"
+						]
+					]
+				},
+				"dwellingUpLvl6": {
+					"name": "Upg. Scarab Temple",
+					"description": "The Upg. Scarab Temple lets you recruit Gold and Rockcrusher Scarabs, and switch between them in town.",
+					"cost": {
+						"gold": 4000,
+						"ore": 5,
+						"crystal": 5
+					},
+					"upgrades": "dwellingLvl6"
+				},
+				"dwellingUp2Lvl6": {
+					"name": "Upg. Scarab Temple",
+					"description": "The Upg. Scarab Temple lets you recruit Gold and Rockcrusher Scarabs, and switch between them in town.",
+					"cost": {
+						"gold": 4000,
+						"ore": 5,
+						"crystal": 5
+					},
+					"upgrades": "dwellingUpLvl6",
+					"mode": "auto"
+				},
+				"dwellingLvl7": {
+					"name": "Temple of Horus",
+					"description": "The Temple of Horus lets you recruit Avengers.",
+					"cost": {
+						"gold": 5000,
+						"ore": 20,
+						"crystal": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"anyOf",
+							[
+								"dwellingLvl5"
+							],
+							[
+								"dwellingLvl6"
+							]
+						]
+					]
+				},
+				"dwellingUpLvl7": {
+					"name": "Upg. Temple of Horus",
+					"description": "The Upg. Temple of Horus lets you recruit Whirlblade and Falcon Avengers, and switch between them in town.",
+					"cost": {
+						"gold": 6000,
+						"ore": 10,
+						"crystal": 10
+					},
+					"upgrades": "dwellingLvl7"
+				},
+				"dwellingUp2Lvl7": {
+					"name": "Upg. Temple of Horus",
+					"description": "The Upg. Temple of Horus lets you recruit Whirlblade and Falcon Avengers, and switch between them in town.",
+					"cost": {
+						"gold": 6000,
+						"ore": 10,
+						"crystal": 10
+					},
+					"upgrades": "dwellingUpLvl7",
+					"mode": "auto"
+				},
+				"dwellingLvl8": {
+					"name": "Solar Altar",
+					"description": "The Solar Altar lets you recruit Ra-Horus.",
+					"cost": {
+						"gold": 20000,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					},
+					"requires": [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"dwellingLvl7"
+						]
+					]
+				},
+				"dwellingUpLvl8": {
+					"name": "Upg. Solar Altar",
+					"description": "The Upg. Solar Altar lets you recruit Noon and Dusk Ra-Horus, and switch between them in town.",
+					"cost": {
+						"gold": 25000,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					},
+					"upgrades": "dwellingLvl8"
+				},
+				"dwellingUp2Lvl8": {
+					"name": "Upg. Solar Altar",
+					"description": "The Upg. Solar Altar lets you recruit Noon and Dusk Ra-Horus, and switch between them in town.",
+					"cost": {
+						"gold": 25000,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					},
+					"upgrades": "dwellingUpLvl8",
+					"mode": "auto"
+				},
+				"villageHall": {
+					"name": "Village Hall",
+					"description": "The Village Hall lets you buy town structures and provides 500 gold per day."
+				},
+				"townHall": {
+					"name": "Town Hall",
+					"description": "The Town Hall lets you buy town structures and provides 1000 gold per day.",
+					"cost": {
+						"gold": 2500
+					},
+					"requires": [
+						"tavern"
+					]
+				},
+				"cityHall": {
+					"name": "City Hall",
+					"description": "The City Hall lets you buy town structures and provides 2000 gold per day.",
+					"cost": {
+						"gold": 5000
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"blacksmith"
+						]
+					]
+				},
+				"capitol": {
+					"name": "Capitol",
+					"description": "The Capitol provides 4000 gold per day.",
+					"cost": {
+						"gold": 10000
+					},
+					"requires": [
+						"castle"
+					]
+				},
+				"fort": {
+					"name": "Fort",
+					"description": "The Fort provides your town with walls.",
+					"cost": {
+						"gold": 5000,
+						"wood": 20,
+						"ore": 20
+					}
+				},
+				"citadel": {
+					"name": "Citadel",
+					"description": "The Citadel increases the basic growth rate of creatures by 50% and strengthens the town defenses.",
+					"cost": {
+						"gold": 2500,
+						"ore": 5
+					}
+				},
+				"castle": {
+					"name": "Castle",
+					"description": "The Castle adds two towers to the town defenses and doubles the basic growth rate of creatures.",
+					"cost": {
+						"gold": 5000,
+						"wood": 10,
+						"ore": 10
+					}
+				},
+				"tavern": {
+					"name": "Tavern",
+					"description": "The Tavern increases the morale of troops defending the town.",
+					"cost": {
+						"gold": 500,
+						"wood": 5
+					}
+				},
+				"marketplace": {
+					"name": "Marketplace",
+					"description": "The Marketplace lets you trade resources (the more marketplaces you own, the better the rates).",
+					"cost": {
+						"gold": 500,
+						"wood": 5
+					}
+				},
+				"shipyard": {
+					"name": "Shipyard",
+					"description": "The Shipyard lets you build ships.",
+					"cost": {
+						"gold": 2000,
+						"wood": 20
+					}
+				},
+				"ship": {},
+				"resourceSilo": {
+					"name": "Resource Silo",
+					"description": "The Resource Silo provides 1 extra wood and 1 extra ore per day.",
+					"cost": {
+						"gold": 5000,
+						"ore": 5
+					},
+					"produce": {
+						"wood": 1,
+						"ore": 1
+					},
+					"requires": [
+						"marketplace"
+					]
+				},
+				"mageGuild1": {
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"ore": 5
+					},
+					"name": "Mage Guild Level 1",
+					"description": "Heroes who visit the Mage Guild can learn the spells in it."
+				},
+				"mageGuild2": {
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 4,
+						"sulfur": 4,
+						"crystal": 4,
+						"gems": 4
+					},
+					"name": "Mage Guild Level 2",
+					"description": "Heroes who visit the Mage Guild can learn the spells in it."
+				},
+				"mageGuild3": {
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 6,
+						"sulfur": 6,
+						"crystal": 6,
+						"gems": 6
+					},
+					"name": "Mage Guild Level 3",
+					"description": "Heroes who visit the Mage Guild can learn the spells in it."
+				},
+				"mageGuild4": {
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 8,
+						"sulfur": 8,
+						"crystal": 8,
+						"gems": 8
+					},
+					"name": "Mage Guild Level 4",
+					"description": "Heroes who visit the Mage Guild can learn the spells in it."
+				},
+				"mageGuild5": {
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					},
+					"name": "Mage Guild Level 5",
+					"description": "Heroes who visit the Mage Guild can learn the spells in it."
+				},
+				"blacksmith": {
+					"name": "Blacksmith",
+					"description": "The Blacksmith provides your armies with Ballistas.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5
+					},
+					"warMachine": "ballista"
+				},
+				"special1": {
+					"name": "Temple of the Patrons",
+					"description": "The Temple of the Patrons blesses every visiting hero once by their patron god:\nheroes of Ra +1 Attack, heroes of Isis +1 Spell Power, heroes of Set +1 Defense, other heroes +1 Attack.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"ore": 5
+					},
+					"requires": [
+						"mageGuild1"
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"rewards": [
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomEgyRaClass"
+									]
+								},
+								"message": "You make an offering before the statue of Ra, and the sun god grants you valor. (+1 Attack)",
+								"primary": {
+									"attack": 1
+								}
+							},
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomEgyIsisClass"
+									]
+								},
+								"message": "You make an offering before the statue of Isis, and she grants you power. (+1 Spell Power)",
+								"primary": {
+									"spellpower": 1
+								}
+							},
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomEgySetClass"
+									]
+								},
+								"message": "You make an offering before the statue of Set, and he grants you endurance. (+1 Defense)",
+								"primary": {
+									"defence": 1
+								}
+							},
+							{
+								"limiter": {
+									"noneOf": [
+										{
+											"heroClasses": [
+												"aomEgyRaClass",
+												"aomEgyIsisClass",
+												"aomEgySetClass"
+											]
+										}
+									]
+								},
+								"message": "The gods of the Nile do not know you, but the incense before the temple lifts your spirit. (+1 Attack)",
+								"primary": {
+									"attack": 1
+								}
+							}
+						]
+					}
+				},
+				"special2": {
+					"name": "Temple of the Benu",
+					"description": "The first Egyptian hero to visit each week gets from the Temple of the Benu a Phoenix Egg (used in the next battle).\nAt the start of round 3 it hatches into Phoenixes (hero level / 5, at least 1), who leave after the battle.",
+					"cost": {
+						"gold": 4000,
+						"mercury": 5,
+						"crystal": 5
+					},
+					"requires": [
+						"capitol"
+					],
+					"configuration": {
+						"visitMode": "once",
+						"resetParameters": {
+							"days": 7,
+							"visitors": true,
+							"rewards": false
+						},
+						"rewards": [
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomEgyRaClass",
+										"aomEgySetClass",
+										"aomEgyIsisClass"
+									]
+								},
+								"message": "A priest lifts a burning-hot Phoenix Egg from the sacred fire and hands it to you. It will hatch in round 3 of your next battle.",
+								"bonuses": [
+									{
+										"type": "COMBAT_EVENT_TRIGGER",
+										"subtype": "aomEgyPhoenixEgg",
+										"val": 3,
+										"valueType": "BASE_NUMBER",
+										"hidden": true,
+										"duration": "ONE_BATTLE",
+										"stacking": "aomEgyPhoenixEgg"
+									},
+									{
+										"type": "AOM_EGY_EGG_LV",
+										"val": 1,
+										"valueType": "BASE_NUMBER",
+										"hidden": true,
+										"duration": "ONE_BATTLE",
+										"stacking": "aomEgyPhoenixEggLv",
+										"updater": "TIMES_HERO_LEVEL"
+									}
+								]
+							},
+							{
+								"message": "The priest shakes his head: the eggs of the Benu are given only to heroes who serve the gods of Egypt."
+							}
+						]
+					}
+				},
+				"special3": {
+					"name": "Siege Works",
+					"description": "The Siege Works builds 2 Siege Towers each week, 900 gold each, for visiting heroes.\nClick the works while a hero is in town to buy.",
+					"manualHeroVisit": true,
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"ore": 5
+					},
+					"requires": [
+						"blacksmith"
+					],
+					"configuration": {
+						"visitMode": "once",
+						"resetParameters": {
+							"days": 7,
+							"visitors": true,
+							"rewards": true
+						},
+						"selectMode": "selectPlayer",
+						"onSelectMessage": "The craftsmen have built 2 Siege Towers this week, 900 gold each. How many will you buy?",
+						"onVisitedMessage": "This week's Siege Towers are sold out. Come back next week.",
+						"onEmptyMessage": "You do not have enough gold, or your army has no free slot.",
+						"rewards": [
+							{
+								"limiter": {
+									"resources": {
+										"gold": 900
+									},
+									"canReceiveCreatures": [
+										{
+											"type": "aomEgySiegeTower",
+											"amount": 1
+										}
+									]
+								},
+								"resources": {
+									"gold": -900
+								},
+								"creatures": [
+									{
+										"type": "aomEgySiegeTower",
+										"amount": 1
+									}
+								],
+								"message": "The craftsmen hand over 1 Siege Tower."
+							},
+							{
+								"limiter": {
+									"resources": {
+										"gold": 1800
+									},
+									"canReceiveCreatures": [
+										{
+											"type": "aomEgySiegeTower",
+											"amount": 2
+										}
+									]
+								},
+								"resources": {
+									"gold": -1800
+								},
+								"creatures": [
+									{
+										"type": "aomEgySiegeTower",
+										"amount": 2
+									}
+								],
+								"message": "The craftsmen hand over 2 Siege Towers."
+							}
+						]
+					}
+				},
+				"special4": {
+					"name": "Obelisk",
+					"description": "The town sees 10 tiles further.\nVisiting heroes get +200 land movement that day.",
+					"cost": {
+						"gold": 1500,
+						"ore": 5
+					},
+					"requires": [
+						"marketplace"
+					],
+					"bonuses": [
+						{
+							"type": "SIGHT_RADIUS",
+							"val": 10
+						}
+					],
+					"configuration": {
+						"visitMode": "bonus",
+						"rewards": [
+							{
+								"message": "The obelisk's shadow points the way you are going. (+200 movement today)",
+								"movePoints": 200,
+								"bonuses": [
+									{
+										"type": "MOVEMENT",
+										"subtype": "heroMovementLand",
+										"val": 200,
+										"valueType": "ADDITIVE_VALUE",
+										"duration": "ONE_DAY",
+										"stacking": "aomEgyObelisk"
+									}
+								]
+							}
+						]
+					}
+				},
+				"horde1Upgr": {
+					"name": "Lighthouse of Pharos",
+					"description": "The Lighthouse of Pharos gives all your heroes +500 movement at sea.",
+					"cost": {
+						"gold": 2000,
+						"ore": 10
+					},
+					"requires": [
+						"shipyard"
+					],
+					"bonuses": [
+						{
+							"propagator": "PLAYER",
+							"type": "MOVEMENT",
+							"subtype": "heroMovementSea",
+							"val": 500
+						}
+					],
+					"mode": "normal"
+				},
+				"horde1": {
+					"name": "Granary",
+					"description": "The Granary increases the weekly growth of Spearmen, Bronze Axemen and Medjay Guards by 6.",
+					"cost": {
+						"gold": 1000
+					},
+					"requires": [
+						"dwellingLvl1"
+					]
+				},
+				"extraCapitol": {
+					"name": "Villager Monument",
+					"cost": {
+						"gold": 1500,
+						"wood": 5,
+						"ore": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"villageHall"
+						]
+					],
+					"description": "A monument of the Archaic Age.\nThe town produces 1 wood and 1 ore per day; level 1 and 2 creatures +1 growth per week.\nThe Villager Monument receives the tokens of the Four Gates of the Duat: a hero bringing a token into town offers it, and the kingdom gains a lasting bonus: Scale of Apep - Egyptian troops +1 Defense; Heart of the Sandstorm - Egyptian troops +1 Speed; Mask of Sokar - Egyptian troops +10% ranged damage; Feather of Maat - Egyptian troops +1 Attack. With all four offered, all Four Gates are passed: the two level 5 dwellings (Roc and Scarab) of every Egyptian town +1 growth per week, and heroes of the Egyptian classes learn {Uraeus}.",
+					"produce": {
+						"wood": 1,
+						"ore": 1
+					},
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel1",
+							"val": 1,
+							"description": "Villager Monument %+d"
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel2",
+							"val": 1,
+							"description": "Villager Monument %+d"
+						}
+					],
+					"configuration": {
+						"visitMode": "unlimited",
+						"selectMode": "selectAll",
+						"rewards": [
+							{
+								"message": "You offer the Scale of Apep at the Villager Monument, and the priests lay it in the shrine. The Gate of Apep in the Duat has been passed by an Egyptian hero: Egyptian troops +1 Defense.",
+								"limiter": {
+									"artifacts": [
+										{
+											"type": "aomEgyRelicScale"
+										}
+									]
+								},
+								"takenArtifacts": [
+									"aomEgyRelicScale"
+								],
+								"playerBonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"val": 1,
+										"subtype": "defence",
+										"limiters": [
+											"allOf",
+											"CREATURES_ONLY",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomEgyptian"
+											}
+										],
+										"stacking": "aomEgyRelicScale"
+									},
+									{
+										"type": "AOM_EGY_DUAT_APEP",
+										"val": 1,
+										"stacking": "aomEgyDuatMarkApep"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel5",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomEgyptian"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_APEP"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_STORM"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_SOKAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_HALL"
+											}
+										],
+										"stacking": "aomEgyDuatPrize",
+										"description": "Four Gates of the Duat %+d"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel6",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomEgyptian"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_APEP"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_STORM"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_SOKAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_HALL"
+											}
+										],
+										"stacking": "aomEgyDuatPrize",
+										"description": "Four Gates of the Duat %+d"
+									},
+									{
+										"type": "SPELL",
+										"val": 0,
+										"subtype": "aomEgyUraeus",
+										"limiters": [
+											"allOf",
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_GOD"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_APEP"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_STORM"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_SOKAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_HALL"
+											}
+										],
+										"stacking": "aomEgyDuatUraeus"
+									}
+								]
+							},
+							{
+								"message": "You offer the Heart of the Sandstorm at the Villager Monument, and the priests lay it in the shrine. Set's Sandstorm in the Duat has been passed by an Egyptian hero: Egyptian troops +1 Speed.",
+								"limiter": {
+									"artifacts": [
+										{
+											"type": "aomEgyRelicSand"
+										}
+									]
+								},
+								"takenArtifacts": [
+									"aomEgyRelicSand"
+								],
+								"playerBonuses": [
+									{
+										"type": "STACKS_SPEED",
+										"val": 1,
+										"limiters": [
+											"allOf",
+											"CREATURES_ONLY",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomEgyptian"
+											}
+										],
+										"stacking": "aomEgyRelicSand"
+									},
+									{
+										"type": "AOM_EGY_DUAT_STORM",
+										"val": 1,
+										"stacking": "aomEgyDuatMarkStorm"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel5",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomEgyptian"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_APEP"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_STORM"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_SOKAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_HALL"
+											}
+										],
+										"stacking": "aomEgyDuatPrize",
+										"description": "Four Gates of the Duat %+d"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel6",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomEgyptian"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_APEP"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_STORM"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_SOKAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_HALL"
+											}
+										],
+										"stacking": "aomEgyDuatPrize",
+										"description": "Four Gates of the Duat %+d"
+									},
+									{
+										"type": "SPELL",
+										"val": 0,
+										"subtype": "aomEgyUraeus",
+										"limiters": [
+											"allOf",
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_GOD"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_APEP"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_STORM"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_SOKAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_HALL"
+											}
+										],
+										"stacking": "aomEgyDuatUraeus"
+									}
+								]
+							},
+							{
+								"message": "You offer the Mask of Sokar at the Villager Monument, and the priests lay it in the shrine. Sokar's Sandbank in the Duat has been passed by an Egyptian hero: Egyptian troops +10% ranged damage.",
+								"limiter": {
+									"artifacts": [
+										{
+											"type": "aomEgyRelicMask"
+										}
+									]
+								},
+								"takenArtifacts": [
+									"aomEgyRelicMask"
+								],
+								"playerBonuses": [
+									{
+										"type": "PERCENTAGE_DAMAGE_BOOST",
+										"val": 10,
+										"subtype": "damageTypeRanged",
+										"limiters": [
+											"allOf",
+											"CREATURES_ONLY",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomEgyptian"
+											}
+										],
+										"stacking": "aomEgyRelicMask"
+									},
+									{
+										"type": "AOM_EGY_DUAT_SOKAR",
+										"val": 1,
+										"stacking": "aomEgyDuatMarkSokar"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel5",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomEgyptian"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_APEP"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_STORM"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_SOKAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_HALL"
+											}
+										],
+										"stacking": "aomEgyDuatPrize",
+										"description": "Four Gates of the Duat %+d"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel6",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomEgyptian"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_APEP"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_STORM"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_SOKAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_HALL"
+											}
+										],
+										"stacking": "aomEgyDuatPrize",
+										"description": "Four Gates of the Duat %+d"
+									},
+									{
+										"type": "SPELL",
+										"val": 0,
+										"subtype": "aomEgyUraeus",
+										"limiters": [
+											"allOf",
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_GOD"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_APEP"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_STORM"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_SOKAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_HALL"
+											}
+										],
+										"stacking": "aomEgyDuatUraeus"
+									}
+								]
+							},
+							{
+								"message": "You offer the Feather of Maat at the Villager Monument, and the priests lay it in the shrine. The Hall of Judgement in the Duat has been passed by an Egyptian hero: Egyptian troops +1 Attack.",
+								"limiter": {
+									"artifacts": [
+										{
+											"type": "aomEgyRelicFeather"
+										}
+									]
+								},
+								"takenArtifacts": [
+									"aomEgyRelicFeather"
+								],
+								"playerBonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"val": 1,
+										"subtype": "attack",
+										"limiters": [
+											"allOf",
+											"CREATURES_ONLY",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomEgyptian"
+											}
+										],
+										"stacking": "aomEgyRelicFeather"
+									},
+									{
+										"type": "AOM_EGY_DUAT_HALL",
+										"val": 1,
+										"stacking": "aomEgyDuatMarkJudge"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel5",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomEgyptian"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_APEP"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_STORM"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_SOKAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_HALL"
+											}
+										],
+										"stacking": "aomEgyDuatPrize",
+										"description": "Four Gates of the Duat %+d"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel6",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomEgyptian"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_APEP"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_STORM"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_SOKAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_HALL"
+											}
+										],
+										"stacking": "aomEgyDuatPrize",
+										"description": "Four Gates of the Duat %+d"
+									},
+									{
+										"type": "SPELL",
+										"val": 0,
+										"subtype": "aomEgyUraeus",
+										"limiters": [
+											"allOf",
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_GOD"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_APEP"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_STORM"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_SOKAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_EGY_DUAT_HALL"
+											}
+										],
+										"stacking": "aomEgyDuatUraeus"
+									}
+								]
+							}
+						]
+					},
+					"mode": "normal"
+				},
+				"horde2": {
+					"name": "Soldier Monument",
+					"cost": {
+						"gold": 2500,
+						"wood": 5,
+						"ore": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"extraCapitol"
+						],
+						[
+							"townHall"
+						],
+						[
+							"dwellingLvl1"
+						]
+					],
+					"description": "A monument of the Classical Age; needs the Villager Monument.\nEnnoble: with a hero in town, Spearman-line stacks with stack experience rank 5 can be ennobled into Pharaoh's Guards and Slinger-line stacks into Temple Priests in the upgrade window, paying twice the difference in cost.\nHuman troops (the Spearman and Slinger lines and their ennobled forms) +1 Attack and Defense; the Weighing of the Heart passes 10% of the time even without Judgement (+10% more with it).\nMonument battle effects apply to Egyptian troops or troops led by an Egyptian hero, counted once however many towns.",
+					"bonuses": [
+						{
+							"type": "SPECIAL_UPGRADE",
+							"addInfo": "aomEgyPharaoh",
+							"propagator": "TOWN_AND_VISITOR",
+							"description": "{Ennoble}\nEnnoble veterans in the\nupgrade window",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgySpearman",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									}
+								]
+							],
+							"val": 100
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"addInfo": "aomEgyPriest",
+							"propagator": "TOWN_AND_VISITOR",
+							"description": "{Ennoble}\nEnnoble veterans in the\nupgrade window",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgySlinger",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									}
+								]
+							],
+							"val": 100
+						},
+						{
+							"type": "AOM_EGY_MON_SOLDIER",
+							"val": 1,
+							"valueType": "BASE_NUMBER",
+							"hidden": true,
+							"propagator": "PLAYER",
+							"limiters": [
+								[
+									"anyOf",
+									{
+										"type": "FACTION_LIMITER",
+										"faction": "aomEgyptian"
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_EGY_GOD"
+									}
+								]
+							],
+							"stacking": "aomEgyMonSoldier"
+						},
+						{
+							"type": "COMBAT_EVENT_TRIGGER",
+							"val": 1,
+							"valueType": "BASE_NUMBER",
+							"hidden": true,
+							"propagator": "PLAYER",
+							"limiters": [
+								[
+									"anyOf",
+									{
+										"type": "FACTION_LIMITER",
+										"faction": "aomEgyptian"
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_EGY_GOD"
+									}
+								]
+							],
+							"subtype": "aomEgyJudge",
+							"stacking": "aomEgyJudge"
+						},
+						{
+							"type": "PRIMARY_SKILL",
+							"subtype": "attack",
+							"val": 1,
+							"propagator": "PLAYER",
+							"stacking": "aomEgyMonSoldierattack",
+							"limiters": [
+								[
+									"anyOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgySpearman"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgySpearAxe"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgySpearMedjay"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgySlinger"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgySlingerFlint"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgySlingerSand"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgyPharaoh"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgyPriest"
+									}
+								]
+							]
+						},
+						{
+							"type": "PRIMARY_SKILL",
+							"subtype": "defence",
+							"val": 1,
+							"propagator": "PLAYER",
+							"stacking": "aomEgyMonSoldierdefence",
+							"limiters": [
+								[
+									"anyOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgySpearman"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgySpearAxe"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgySpearMedjay"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgySlinger"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgySlingerFlint"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgySlingerSand"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgyPharaoh"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomEgyPriest"
+									}
+								]
+							]
+						}
+					]
+				},
+				"horde2Upgr": {
+					"name": "Priest Monument",
+					"cost": {
+						"gold": 3500,
+						"crystal": 5,
+						"gems": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"horde2"
+						],
+						[
+							"cityHall"
+						],
+						[
+							"mageGuild2"
+						]
+					],
+					"description": "A monument of the Heroic Age; needs the Soldier Monument.\nVisiting heroes regain all spell points and +2 spell point recovery that day (once a day).\nTemple Priests' Rite heals 50% more.\nMonument battle effects apply to Egyptian troops or troops led by an Egyptian hero, counted once however many towns.",
+					"bonuses": [
+						{
+							"type": "AOM_EGY_MON_PRIEST",
+							"val": 1,
+							"valueType": "BASE_NUMBER",
+							"hidden": true,
+							"propagator": "PLAYER",
+							"limiters": [
+								[
+									"anyOf",
+									{
+										"type": "FACTION_LIMITER",
+										"faction": "aomEgyptian"
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_EGY_GOD"
+									}
+								]
+							],
+							"stacking": "aomEgyMonPriest"
+						}
+					],
+					"configuration": {
+						"visitMode": "bonus",
+						"rewards": [
+							{
+								"message": "The priests chant for you, and your spell points are restored.",
+								"manaPercentage": 100,
+								"bonuses": [
+									{
+										"type": "MANA_REGENERATION",
+										"val": 2,
+										"duration": "ONE_DAY",
+										"stacking": "aomEgyMonPriest"
+									}
+								]
+							}
+						]
+					},
+					"mode": "normal"
+				},
+				"extraTownHall": {
+					"name": "Pharaoh Monument",
+					"cost": {
+						"gold": 5000,
+						"ore": 10,
+						"mercury": 5,
+						"sulfur": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"horde2Upgr"
+						],
+						[
+							"capitol"
+						]
+					],
+					"description": "A monument of the Mythic Age; needs the Priest Monument.\nEmpowerment: the first Egyptian hero to visit each week takes half a week of the town's level 1-4 creatures join (6 Spearmen, 4 Slingers, 3 Anubites, 2 Scorpion Men).\nIn battle, Empowerment empowers one more stack each round; a destroyed Pharaoh's Guard returns as Sons of Osiris.\nMonument battle effects apply to Egyptian troops or troops led by an Egyptian hero, counted once however many towns.",
+					"bonuses": [
+						{
+							"type": "AOM_EGY_MON_PHARAOH",
+							"val": 1,
+							"valueType": "BASE_NUMBER",
+							"hidden": true,
+							"propagator": "PLAYER",
+							"limiters": [
+								[
+									"anyOf",
+									{
+										"type": "FACTION_LIMITER",
+										"faction": "aomEgyptian"
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_EGY_GOD"
+									}
+								]
+							],
+							"stacking": "aomEgyMonPharaoh"
+						}
+					],
+					"configuration": {
+						"visitMode": "once",
+						"resetParameters": {
+							"days": 7,
+							"visitors": true,
+							"rewards": false
+						},
+						"rewards": [
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomEgyRaClass",
+										"aomEgySetClass",
+										"aomEgyIsisClass"
+									],
+									"canReceiveCreatures": [
+										{
+											"type": "aomEgySpearman",
+											"amount": 6
+										},
+										{
+											"type": "aomEgySlinger",
+											"amount": 4
+										},
+										{
+											"type": "aomEgyAnubite",
+											"amount": 3
+										},
+										{
+											"type": "aomEgyScorpionMan",
+											"amount": 2
+										}
+									]
+								},
+								"message": "The Pharaoh's soldiers march out of the monument in file and join your army.",
+								"creatures": [
+									{
+										"type": "aomEgySpearman",
+										"amount": 6
+									},
+									{
+										"type": "aomEgySlinger",
+										"amount": 4
+									},
+									{
+										"type": "aomEgyAnubite",
+										"amount": 3
+									},
+									{
+										"type": "aomEgyScorpionMan",
+										"amount": 2
+									}
+								]
+							},
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomEgyRaClass",
+										"aomEgySetClass",
+										"aomEgyIsisClass"
+									]
+								},
+								"message": "Your army has no free slot, so the Pharaoh's soldiers stay at the monument."
+							},
+							{
+								"message": "The Pharaoh's soldiers follow only heroes who serve the gods of Egypt."
+							}
+						]
+					},
+					"mode": "normal"
+				},
+				"extraCityHall": {
+					"name": "Monument to the Gods",
+					"cost": {
+						"gold": 8000,
+						"mercury": 5,
+						"sulfur": 5,
+						"crystal": 5,
+						"gems": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"extraTownHall"
+						],
+						[
+							"mageGuild3"
+						]
+					],
+					"description": "Needs the other four monuments.\nEgyptian heroes' god powers deal, heal and summon 20% more; god powers that last several rounds (Rain of the Nile, Night of the Eclipse, Plague of Serpents, Citadel of Sekhmet) last 1 round longer.\nIn battle, at the start of each round every stack recovers 5% of its maximum health (resurrecting fallen creatures).\nMonument battle effects apply to Egyptian troops or troops led by an Egyptian hero, counted once however many towns.",
+					"bonuses": [
+						{
+							"type": "SPECIFIC_SPELL_DAMAGE",
+							"subtype": "aomEgyRain",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomEgyMonGodsaomEgyRain",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "AOM_EGY_GOD"
+								}
+							]
+						},
+						{
+							"type": "SPECIFIC_SPELL_DAMAGE",
+							"subtype": "aomEgyProsper",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomEgyMonGodsaomEgyProsper",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "AOM_EGY_GOD"
+								}
+							]
+						},
+						{
+							"type": "SPECIFIC_SPELL_DAMAGE",
+							"subtype": "aomEgyVision",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomEgyMonGodsaomEgyVision",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "AOM_EGY_GOD"
+								}
+							]
+						},
+						{
+							"type": "SPECIFIC_SPELL_DAMAGE",
+							"subtype": "aomEgyEclipse",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomEgyMonGodsaomEgyEclipse",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "AOM_EGY_GOD"
+								}
+							]
+						},
+						{
+							"type": "SPECIFIC_SPELL_DAMAGE",
+							"subtype": "aomEgySands",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomEgyMonGodsaomEgySands",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "AOM_EGY_GOD"
+								}
+							]
+						},
+						{
+							"type": "SPECIFIC_SPELL_DAMAGE",
+							"subtype": "aomEgySerpents",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomEgyMonGodsaomEgySerpents",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "AOM_EGY_GOD"
+								}
+							]
+						},
+						{
+							"type": "SPECIFIC_SPELL_DAMAGE",
+							"subtype": "aomEgyCitadel",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomEgyMonGodsaomEgyCitadel",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "AOM_EGY_GOD"
+								}
+							]
+						},
+						{
+							"type": "SPECIFIC_SPELL_DAMAGE",
+							"subtype": "aomEgyLocust",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomEgyMonGodsaomEgyLocust",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "AOM_EGY_GOD"
+								}
+							]
+						},
+						{
+							"type": "SPECIFIC_SPELL_DAMAGE",
+							"subtype": "aomEgyAncestors",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomEgyMonGodsaomEgyAncestors",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "AOM_EGY_GOD"
+								}
+							]
+						},
+						{
+							"type": "SPECIFIC_SPELL_DAMAGE",
+							"subtype": "aomEgyDemigod",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomEgyMonGodsaomEgyDemigod",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "AOM_EGY_GOD"
+								}
+							]
+						},
+						{
+							"type": "SPECIFIC_SPELL_DAMAGE",
+							"subtype": "aomEgyTornado",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomEgyMonGodsaomEgyTornado",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "AOM_EGY_GOD"
+								}
+							]
+						},
+						{
+							"type": "SPECIFIC_SPELL_DAMAGE",
+							"subtype": "aomEgyMeteor",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomEgyMonGodsaomEgyMeteor",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "AOM_EGY_GOD"
+								}
+							]
+						},
+						{
+							"type": "COMBAT_EVENT_TRIGGER",
+							"val": 5,
+							"valueType": "BASE_NUMBER",
+							"hidden": true,
+							"propagator": "PLAYER",
+							"limiters": [
+								[
+									"anyOf",
+									{
+										"type": "FACTION_LIMITER",
+										"faction": "aomEgyptian"
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_EGY_GOD"
+									}
+								]
+							],
+							"subtype": "aomEgyGodsRegen",
+							"stacking": "aomEgyGodsRegen"
+						},
+						{
+							"type": "AOM_EGY_MON_GODS",
+							"val": 1,
+							"valueType": "BASE_NUMBER",
+							"hidden": true,
+							"propagator": "PLAYER",
+							"limiters": [
+								[
+									"anyOf",
+									{
+										"type": "FACTION_LIMITER",
+										"faction": "aomEgyptian"
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_EGY_GOD"
+									}
+								]
+							],
+							"stacking": "aomEgyMonGodsTurn"
+						}
+					],
+					"mode": "normal"
+				},
+				"grail": {
+					"name": "Great Pyramid of Giza",
+					"description": "The Great Pyramid of Giza adds 5000 gold per day and increases creature growth by 50%.\nGate of Eternity: troops led by any of your Egyptian heroes get +25% to pass the Weighing of the Heart of Judgement (even without the skill), and Sons of Osiris return without limit.\nHeroes of the Egyptian classes who visit learn {Gate of the Afterlife}: the first time each of your stacks is destroyed in a battle, part of it rises where it fell with +2 Attack and Defense.",
+					"bonuses": [
+						{
+							"type": "AOM_EGY_GRAIL",
+							"val": 1,
+							"valueType": "BASE_NUMBER",
+							"hidden": true,
+							"propagator": "PLAYER",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "AOM_EGY_GOD"
+								}
+							],
+							"stacking": "aomEgyGrail"
+						},
+						{
+							"type": "COMBAT_EVENT_TRIGGER",
+							"val": 1,
+							"valueType": "BASE_NUMBER",
+							"hidden": true,
+							"propagator": "PLAYER",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "AOM_EGY_GOD"
+								}
+							],
+							"subtype": "aomEgyJudge",
+							"stacking": "aomEgyJudge"
+						}
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"rewards": [
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomEgyRaClass",
+										"aomEgySetClass",
+										"aomEgyIsisClass"
+									]
+								},
+								"message": "The priests lead you to the top of the Great Pyramid and recite the Book of the Dead before the Gate of Eternity. You learn the words that open it. (Learns Gate of the Afterlife)",
+								"bonuses": [
+									{
+										"type": "SPELL",
+										"subtype": "aomEgyAfterlifeGate",
+										"val": 0,
+										"duration": "PERMANENT"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"noneOf": [
+										{
+											"heroClasses": [
+												"aomEgyRaClass",
+												"aomEgySetClass",
+												"aomEgyIsisClass"
+											]
+										}
+									]
+								},
+								"message": "The Gate of Eternity opens only for heroes who serve the gods of Egypt."
+							}
+						]
+					}
+				}
+			},
+			"guildSpells": {
+				"summonBoat": 4,
+				"scuttleBoat": 5,
+				"visions": 2,
+				"viewEarth": 3,
+				"disguise": 2,
+				"viewAir": 3,
+				"fly": 11,
+				"waterWalk": 10,
+				"dimensionDoor": 11,
+				"townPortal": 10,
+				"quicksand": 5,
+				"landMine": 8,
+				"forceField": 5,
+				"fireWall": 4,
+				"earthquake": 5,
+				"magicArrow": 30,
+				"iceBolt": 35,
+				"lightningBolt": 19,
+				"implosion": 10,
+				"chainLightning": 10,
+				"frostRing": 16,
+				"fireball": 8,
+				"inferno": 5,
+				"meteorShower": 10,
+				"destroyUndead": 9,
+				"shield": 6,
+				"airShield": 7,
+				"fireShield": 5,
+				"protectAir": 2,
+				"protectFire": 3,
+				"protectWater": 3,
+				"protectEarth": 4,
+				"antiMagic": 9,
+				"dispel": 10,
+				"magicMirror": 10,
+				"cure": 8,
+				"resurrection": 10,
+				"bless": 7,
+				"curse": 1,
+				"precision": 5,
+				"weakness": 2,
+				"stoneSkin": 7,
+				"disruptingRay": 5,
+				"prayer": 7,
+				"mirth": 4,
+				"sorrow": 5,
+				"fortune": 5,
+				"misfortune": 4,
+				"haste": 7,
+				"slow": 8,
+				"slayer": 5,
+				"frenzy": 5,
+				"counterstrike": 7,
+				"berserk": 5,
+				"hypnotize": 5,
+				"forgetfulness": 7,
+				"blind": 4,
+				"teleport": 8,
+				"removeObstacle": 5,
+				"clone": 7,
+				"earthElemental": 10,
+				"waterElemental": 10,
+				"airElemental": 5,
+				"aomEgyRain": 20,
+				"aomEgyProsper": 20,
+				"aomEgyVision": 20,
+				"aomEgyEclipse": 20,
+				"aomEgySands": 20,
+				"aomEgySerpents": 20,
+				"aomEgyCitadel": 20,
+				"aomEgyLocust": 20,
+				"aomEgyAncestors": 20,
+				"aomEgyDemigod": 20,
+				"aomEgyTornado": 20,
+				"aomEgyMeteor": 20
+			},
+			"siege": {
+				"shooter": "aomEgySlinger",
+				"imagePrefix": "aom/egy/siege/SgEg",
+				"gate": {
+					"arch": {
+						"x": 477,
+						"y": 238
+					},
+					"gate": {
+						"x": 399,
+						"y": 274
+					}
+				},
+				"moat": {
+					"bank": {
+						"x": 403,
+						"y": 80
+					},
+					"moat": {
+						"x": 410,
+						"y": 90
+					}
+				},
+				"static": {
+					"background": {
+						"x": 600,
+						"y": 49
+					},
+					"bottom": {
+						"x": 512,
+						"y": 347
+					},
+					"top": {
+						"x": 489,
+						"y": 79
+					}
+				},
+				"towers": {
+					"bottom": {
+						"battlement": {
+							"x": 602,
+							"y": 500
+						},
+						"creature": {
+							"x": 394,
+							"y": 299
+						},
+						"tower": {
+							"x": 602,
+							"y": 500
+						}
+					},
+					"keep": {
+						"battlement": {
+							"x": 720,
+							"y": 158
+						},
+						"creature": {
+							"x": 526,
+							"y": -29
+						},
+						"tower": {
+							"x": 720,
+							"y": 158
+						}
+					},
+					"top": {
+						"battlement": {
+							"x": 557,
+							"y": 24
+						},
+						"creature": {
+							"x": 342,
+							"y": -187
+						},
+						"tower": {
+							"x": 569,
+							"y": 35
+						}
+					}
+				},
+				"walls": {
+					"bottom": {
+						"x": 528,
+						"y": 350
+					},
+					"bottomMid": {
+						"x": 469,
+						"y": 291
+					},
+					"upper": {
+						"x": 524,
+						"y": 32
+					},
+					"upperMid": {
+						"x": 470,
+						"y": 127
+					}
+				},
+				"towerIconSmall": "aom/egy/town/icons/tower-small.png",
+				"towerIconLarge": "aom/egy/town/icons/tower-large.png"
+			},
+			"structures": {
+				"villageHall": {
+					"animation": "aom/egy/town/villageHall.json",
+					"area": "aom/egy/town/area/villageHall.png",
+					"border": "aom/egy/town/border/villageHall.png",
+					"x": 235,
+					"y": 304,
+					"z": 373
+				},
+				"townHall": {
+					"animation": "aom/egy/town/townHall.json",
+					"area": "aom/egy/town/area/townHall.png",
+					"border": "aom/egy/town/border/townHall.png",
+					"x": 212,
+					"y": 287,
+					"z": 374
+				},
+				"cityHall": {
+					"animation": "aom/egy/town/cityHall.json",
+					"area": "aom/egy/town/area/cityHall.png",
+					"border": "aom/egy/town/border/cityHall.png",
+					"x": 212,
+					"y": 287,
+					"z": 374
+				},
+				"capitol": {
+					"animation": "aom/egy/town/capitol.json",
+					"area": "aom/egy/town/area/capitol.png",
+					"border": "aom/egy/town/border/capitol.png",
+					"x": 207,
+					"y": 226,
+					"z": 374
+				},
+				"fort": {
+					"animation": "aom/egy/town/fort.json",
+					"area": "aom/egy/town/area/fort.png",
+					"border": "aom/egy/town/border/fort.png",
+					"x": 499,
+					"y": 57,
+					"z": 111
+				},
+				"citadel": {
+					"animation": "aom/egy/town/citadel.json",
+					"area": "aom/egy/town/area/citadel.png",
+					"border": "aom/egy/town/border/citadel.png",
+					"x": 493,
+					"y": 41,
+					"z": 111
+				},
+				"castle": {
+					"animation": "aom/egy/town/castle.json",
+					"area": "aom/egy/town/area/castle.png",
+					"border": "aom/egy/town/border/castle.png",
+					"x": 497,
+					"y": 20,
+					"z": 111
+				},
+				"tavern": {
+					"animation": "aom/egy/town/tavern.json",
+					"area": "aom/egy/town/area/tavern.png",
+					"border": "aom/egy/town/border/tavern.png",
+					"x": 511,
+					"y": 262,
+					"z": 317
+				},
+				"blacksmith": {
+					"animation": "aom/egy/town/blacksmith.json",
+					"area": "aom/egy/town/area/blacksmith.png",
+					"border": "aom/egy/town/border/blacksmith.png",
+					"x": 695,
+					"y": 311,
+					"z": 369
+				},
+				"marketplace": {
+					"animation": "aom/egy/town/marketplace.json",
+					"area": "aom/egy/town/area/marketplace.png",
+					"border": "aom/egy/town/border/marketplace.png",
+					"x": 586,
+					"y": 277,
+					"z": 369
+				},
+				"resourceSilo": {
+					"animation": "aom/egy/town/resourceSilo.json",
+					"area": "aom/egy/town/area/resourceSilo.png",
+					"border": "aom/egy/town/border/resourceSilo.png",
+					"x": 160,
+					"y": 265,
+					"z": 314
+				},
+				"shipyard": {
+					"animation": "aom/egy/town/shipyard.json",
+					"area": "aom/egy/town/area/shipyard.png",
+					"border": "aom/egy/town/border/shipyard.png",
+					"x": 31,
+					"y": 173,
+					"z": 266
+				},
+				"ship": {
+					"animation": "aom/egy/town/ship.json",
+					"area": "aom/egy/town/area/ship.png",
+					"border": "aom/egy/town/border/ship.png",
+					"x": 31,
+					"y": 173,
+					"z": 266,
+					"hidden": true
+				},
+				"special1": {
+					"animation": "aom/egy/town/special1.json",
+					"area": "aom/egy/town/area/special1.png",
+					"border": "aom/egy/town/border/special1.png",
+					"x": 290,
+					"y": 4,
+					"z": 116
+				},
+				"special2": {
+					"animation": "aom/egy/town/special2.json",
+					"area": "aom/egy/town/area/special2.png",
+					"border": "aom/egy/town/border/special2.png",
+					"x": 142,
+					"y": 160,
+					"z": 244
+				},
+				"special3": {
+					"animation": "aom/egy/town/special3.json",
+					"area": "aom/egy/town/area/special3.png",
+					"border": "aom/egy/town/border/special3.png",
+					"x": 659,
+					"y": 244,
+					"z": 319
+				},
+				"special4": {
+					"animation": "aom/egy/town/special4.json",
+					"area": "aom/egy/town/area/special4.png",
+					"border": "aom/egy/town/border/special4.png",
+					"x": 279,
+					"y": 129,
+					"z": 230
+				},
+				"grail": {
+					"animation": "aom/egy/town/grail.json",
+					"area": "aom/egy/town/area/grail.png",
+					"border": "aom/egy/town/border/grail.png",
+					"x": 339,
+					"y": 5,
+					"z": 111
+				},
+				"extraCapitol": {
+					"animation": "aom/egy/town/extraCapitol.json",
+					"area": "aom/egy/town/area/extraCapitol.png",
+					"border": "aom/egy/town/border/extraCapitol.png",
+					"x": 450,
+					"y": 243,
+					"z": 316
+				},
+				"horde2": {
+					"animation": "aom/egy/town/horde2.json",
+					"area": "aom/egy/town/area/horde2.png",
+					"border": "aom/egy/town/border/horde2.png",
+					"x": 334,
+					"y": 183,
+					"z": 268
+				},
+				"horde2Upgr": {
+					"animation": "aom/egy/town/horde2Upgr.json",
+					"area": "aom/egy/town/area/horde2Upgr.png",
+					"border": "aom/egy/town/border/horde2Upgr.png",
+					"x": 449,
+					"y": 126,
+					"z": 194
+				},
+				"extraTownHall": {
+					"animation": "aom/egy/town/extraTownHall.json",
+					"area": "aom/egy/town/area/extraTownHall.png",
+					"border": "aom/egy/town/border/extraTownHall.png",
+					"x": 329,
+					"y": 98,
+					"z": 194
+				},
+				"extraCityHall": {
+					"animation": "aom/egy/town/extraCityHall.json",
+					"area": "aom/egy/town/area/extraCityHall.png",
+					"border": "aom/egy/town/border/extraCityHall.png",
+					"x": 434,
+					"y": 67,
+					"z": 159
+				},
+				"horde1": {
+					"animation": "aom/egy/town/horde1.json",
+					"area": "aom/egy/town/area/horde1.png",
+					"border": "aom/egy/town/border/horde1.png",
+					"x": 153,
+					"y": 320,
+					"z": 370
+				},
+				"horde1Upgr": {
+					"animation": "aom/egy/town/horde1Upgr.json",
+					"area": "aom/egy/town/area/horde1Upgr.png",
+					"border": "aom/egy/town/border/horde1Upgr.png",
+					"x": 44,
+					"y": 20,
+					"z": 159
+				},
+				"mageGuild1": {
+					"animation": "aom/egy/town/mageGuild1.json",
+					"area": "aom/egy/town/area/mageGuild1.png",
+					"border": "aom/egy/town/border/mageGuild1.png",
+					"x": 548,
+					"y": 134,
+					"z": 189
+				},
+				"mageGuild2": {
+					"animation": "aom/egy/town/mageGuild2.json",
+					"area": "aom/egy/town/area/mageGuild2.png",
+					"border": "aom/egy/town/border/mageGuild2.png",
+					"x": 532,
+					"y": 127,
+					"z": 192
+				},
+				"mageGuild3": {
+					"animation": "aom/egy/town/mageGuild3.json",
+					"area": "aom/egy/town/area/mageGuild3.png",
+					"border": "aom/egy/town/border/mageGuild3.png",
+					"x": 525,
+					"y": 122,
+					"z": 193
+				},
+				"mageGuild4": {
+					"animation": "aom/egy/town/mageGuild4.json",
+					"area": "aom/egy/town/area/mageGuild4.png",
+					"border": "aom/egy/town/border/mageGuild4.png",
+					"x": 525,
+					"y": 114,
+					"z": 192
+				},
+				"mageGuild5": {
+					"animation": "aom/egy/town/mageGuild5.json",
+					"area": "aom/egy/town/area/mageGuild5.png",
+					"border": "aom/egy/town/border/mageGuild5.png",
+					"x": 517,
+					"y": 108,
+					"z": 192
+				},
+				"dwellingLvl1": {
+					"animation": "aom/egy/town/dwellingLvl1.json",
+					"area": "aom/egy/town/area/dwellingLvl1.png",
+					"border": "aom/egy/town/border/dwellingLvl1.png",
+					"x": 45,
+					"y": 288,
+					"z": 327
+				},
+				"dwellingUpLvl1": {
+					"animation": "aom/egy/town/dwellingUpLvl1.json",
+					"area": "aom/egy/town/area/dwellingUpLvl1.png",
+					"border": "aom/egy/town/border/dwellingUpLvl1.png",
+					"x": 52,
+					"y": 266,
+					"z": 339
+				},
+				"dwellingUp2Lvl1": {
+					"animation": "aom/egy/town/dwellingUp2Lvl1.json",
+					"area": "aom/egy/town/area/dwellingUp2Lvl1.png",
+					"border": "aom/egy/town/border/dwellingUp2Lvl1.png",
+					"x": 52,
+					"y": 266,
+					"z": 339,
+					"hidden": true
+				},
+				"dwellingLvl2": {
+					"animation": "aom/egy/town/dwellingLvl2.json",
+					"area": "aom/egy/town/area/dwellingLvl2.png",
+					"border": "aom/egy/town/border/dwellingLvl2.png",
+					"x": 148,
+					"y": 108,
+					"z": 193
+				},
+				"dwellingUpLvl2": {
+					"animation": "aom/egy/town/dwellingUpLvl2.json",
+					"area": "aom/egy/town/area/dwellingUpLvl2.png",
+					"border": "aom/egy/town/border/dwellingUpLvl2.png",
+					"x": 147,
+					"y": 91,
+					"z": 193
+				},
+				"dwellingUp2Lvl2": {
+					"animation": "aom/egy/town/dwellingUp2Lvl2.json",
+					"area": "aom/egy/town/area/dwellingUp2Lvl2.png",
+					"border": "aom/egy/town/border/dwellingUp2Lvl2.png",
+					"x": 147,
+					"y": 91,
+					"z": 193,
+					"hidden": true
+				},
+				"dwellingLvl3": {
+					"animation": "aom/egy/town/dwellingLvl3.json",
+					"area": "aom/egy/town/area/dwellingLvl3.png",
+					"border": "aom/egy/town/border/dwellingLvl3.png",
+					"x": 188,
+					"y": 218,
+					"z": 271
+				},
+				"dwellingUpLvl3": {
+					"animation": "aom/egy/town/dwellingUpLvl3.json",
+					"area": "aom/egy/town/area/dwellingUpLvl3.png",
+					"border": "aom/egy/town/border/dwellingUpLvl3.png",
+					"x": 188,
+					"y": 195,
+					"z": 271
+				},
+				"dwellingUp2Lvl3": {
+					"animation": "aom/egy/town/dwellingUp2Lvl3.json",
+					"area": "aom/egy/town/area/dwellingUp2Lvl3.png",
+					"border": "aom/egy/town/border/dwellingUp2Lvl3.png",
+					"x": 188,
+					"y": 195,
+					"z": 271,
+					"hidden": true
+				},
+				"dwellingLvl4": {
+					"animation": "aom/egy/town/dwellingLvl4.json",
+					"area": "aom/egy/town/area/dwellingLvl4.png",
+					"border": "aom/egy/town/border/dwellingLvl4.png",
+					"x": 742,
+					"y": 178,
+					"z": 242
+				},
+				"dwellingUpLvl4": {
+					"animation": "aom/egy/town/dwellingUpLvl4.json",
+					"area": "aom/egy/town/area/dwellingUpLvl4.png",
+					"border": "aom/egy/town/border/dwellingUpLvl4.png",
+					"x": 722,
+					"y": 160,
+					"z": 240
+				},
+				"dwellingUp2Lvl4": {
+					"animation": "aom/egy/town/dwellingUp2Lvl4.json",
+					"area": "aom/egy/town/area/dwellingUp2Lvl4.png",
+					"border": "aom/egy/town/border/dwellingUp2Lvl4.png",
+					"x": 722,
+					"y": 160,
+					"z": 240,
+					"hidden": true
+				},
+				"dwellingLvl5": {
+					"animation": "aom/egy/town/dwellingLvl5.json",
+					"area": "aom/egy/town/area/dwellingLvl5.png",
+					"border": "aom/egy/town/border/dwellingLvl5.png",
+					"x": 699,
+					"y": 55,
+					"z": 90
+				},
+				"dwellingUpLvl5": {
+					"animation": "aom/egy/town/dwellingUpLvl5.json",
+					"area": "aom/egy/town/area/dwellingUpLvl5.png",
+					"border": "aom/egy/town/border/dwellingUpLvl5.png",
+					"x": 694,
+					"y": 22,
+					"z": 90
+				},
+				"dwellingUp2Lvl5": {
+					"animation": "aom/egy/town/dwellingUp2Lvl5.json",
+					"area": "aom/egy/town/area/dwellingUp2Lvl5.png",
+					"border": "aom/egy/town/border/dwellingUp2Lvl5.png",
+					"x": 694,
+					"y": 22,
+					"z": 90,
+					"hidden": true
+				},
+				"dwellingLvl6": {
+					"animation": "aom/egy/town/dwellingLvl6.json",
+					"area": "aom/egy/town/area/dwellingLvl6.png",
+					"border": "aom/egy/town/border/dwellingLvl6.png",
+					"x": 564,
+					"y": 214,
+					"z": 263
+				},
+				"dwellingUpLvl6": {
+					"animation": "aom/egy/town/dwellingUpLvl6.json",
+					"area": "aom/egy/town/area/dwellingUpLvl6.png",
+					"border": "aom/egy/town/border/dwellingUpLvl6.png",
+					"x": 563,
+					"y": 190,
+					"z": 264
+				},
+				"dwellingUp2Lvl6": {
+					"animation": "aom/egy/town/dwellingUp2Lvl6.json",
+					"area": "aom/egy/town/area/dwellingUp2Lvl6.png",
+					"border": "aom/egy/town/border/dwellingUp2Lvl6.png",
+					"x": 563,
+					"y": 190,
+					"z": 264,
+					"hidden": true
+				},
+				"dwellingLvl7": {
+					"animation": "aom/egy/town/dwellingLvl7.json",
+					"area": "aom/egy/town/area/dwellingLvl7.png",
+					"border": "aom/egy/town/border/dwellingLvl7.png",
+					"x": 690,
+					"y": 120,
+					"z": 203
+				},
+				"dwellingUpLvl7": {
+					"animation": "aom/egy/town/dwellingUpLvl7.json",
+					"area": "aom/egy/town/area/dwellingUpLvl7.png",
+					"border": "aom/egy/town/border/dwellingUpLvl7.png",
+					"x": 664,
+					"y": 85,
+					"z": 207
+				},
+				"dwellingUp2Lvl7": {
+					"animation": "aom/egy/town/dwellingUp2Lvl7.json",
+					"area": "aom/egy/town/area/dwellingUp2Lvl7.png",
+					"border": "aom/egy/town/border/dwellingUp2Lvl7.png",
+					"x": 664,
+					"y": 85,
+					"z": 207,
+					"hidden": true
+				},
+				"dwellingLvl8": {
+					"animation": "aom/egy/town/dwellingLvl8.json",
+					"area": "aom/egy/town/area/dwellingLvl8.png",
+					"border": "aom/egy/town/border/dwellingLvl8.png",
+					"x": 516,
+					"y": 317,
+					"z": 348
+				},
+				"dwellingUpLvl8": {
+					"animation": "aom/egy/town/dwellingUpLvl8.json",
+					"area": "aom/egy/town/area/dwellingUpLvl8.png",
+					"border": "aom/egy/town/border/dwellingUpLvl8.png",
+					"x": 473,
+					"y": 265,
+					"z": 367
+				},
+				"dwellingUp2Lvl8": {
+					"animation": "aom/egy/town/dwellingUp2Lvl8.json",
+					"area": "aom/egy/town/area/dwellingUp2Lvl8.png",
+					"border": "aom/egy/town/border/dwellingUp2Lvl8.png",
+					"x": 473,
+					"y": 265,
+					"z": 367,
+					"hidden": true
+				},
+				"animatedSea": {
+					"animation": "aom/egy/town/animatedSea.json",
+					"x": 0,
+					"y": 128,
+					"z": -1
+				},
+				"animatedDust": {
+					"animation": "aom/egy/town/animatedDust.json",
+					"area": "aom/egy/town/area/animatedDust.png",
+					"x": 0,
+					"y": 0,
+					"z": 1000
+				}
+			},
+			"mapObject": {
+				"filters": {
+					"fort": [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					],
+					"castle": [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					]
+				},
+				"templates": {
+					"village": {
+						"animation": "aom/egy/map/aomEgyVillage.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"fort": {
+						"animation": "aom/egy/map/aomEgyFort.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"castle": {
+						"animation": "aom/egy/map/aomEgyCastle.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"capitol": {
+						"animation": "aom/egy/map/aomEgyCapitol.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					}
+				}
+			},
+			"musicTheme": [
+				"music/aomEgyTown"
+			],
+			"tavernVideo": "aomEgyTavern.ogv",
+			"guildBackground": [
+				"aom/egy/town/guild-bg.png"
+			],
+			"guildWindow": [
+				"aom/egy/town/guild-window.png"
+			],
+			"hallBackground": "aom/egy/town/hall-bg",
+			"icons": {
+				"village": {
+					"normal": {
+						"large": "aom/egy/town/icons/village-large.png",
+						"small": "aom/egy/town/icons/village-small.png"
+					},
+					"built": {
+						"large": "aom/egy/town/icons/village-large-built.png",
+						"small": "aom/egy/town/icons/village-small-built.png"
+					}
+				},
+				"fort": {
+					"normal": {
+						"large": "aom/egy/town/icons/fort-large.png",
+						"small": "aom/egy/town/icons/fort-small.png"
+					},
+					"built": {
+						"large": "aom/egy/town/icons/fort-large-built.png",
+						"small": "aom/egy/town/icons/fort-small-built.png"
+					}
+				}
+			},
+			"townBackground": "aom/egy/town/background.png",
+			"buildingsIcons": "aom/egy/town/hall.json"
+		}
+	}
+}

@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/egy/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomEgySistrumOfBast_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomEgySistrumOfBast_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomEgySistrumOfBast_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomEgySistrumOfBast_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomEgySistrumOfBast_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomEgySistrumOfBast_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomEgySistrumOfBast_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomEgySistrumOfBast_7.png"
+		}
+	]
+}

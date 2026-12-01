@@ -1,0 +1,63 @@
+{
+	"language": "english",
+	"name": "Age of Mythology: Egyptian",
+	"description": "The Egyptian town of Age of Mythology: Retold: 8 dwellings (the Roc and the Scarab share level 5) with 24 unit forms, 3 hero classes (one each for Ra, Isis and Set) and 24 heroes. Five monuments carry the town: each round the hero empowers the strongest stacks, veterans are ennobled as Pharaoh's Guards and Temple Priests, and fallen level 1-2 units may pass the Judgement of the Afterlife and return as Mummies; two faction skills (Empowerment and Judgement) and 12 god powers. The town has the Temple of the Patrons, the Temple of the Benu (a phoenix egg), the Siege Works, the Obelisk, the Lighthouse of Pharos, the Granary and the Great Pyramid of Giza grail (which teaches the Gate of the Afterlife). Also: the siege tower, the commander Harkhuf and the Quicksand Serpents he summons, the combined artifact Treasury of the Pharaoh, outside units with their dwellings, and the Four Gates of the Duat with Set's Menagerie: offer the four tokens at the Villager Monument and Egyptian heroes learn the Uraeus. The native terrain is Dunes, from the Dunes terrain submod of Pavilion (new-pavilion, by edeksumo and lillith), which is required. Optional submods: Egypt Wiki Page (a page explaining the mechanics in the in-game wiki), and four compatibility submods that load only when Atlantis, Norse, Aztec or Greek is enabled and make their myth units count as myth units for the Egyptians.\n\nCredits: the models, textures and animations of creatures, heroes, buildings and effects, as well as sounds and music, come from Age of Mythology: Retold (© Microsoft / World's Edge) and were rendered for VCMI by the author; the town screen, buildings, portraits and icons were repainted with AI (OpenArt) on top of those renders. This is a non-commercial fan-made mod, not affiliated with or endorsed by Microsoft or World's Edge.",
+	"chinese": {
+		"name": "神话时代：埃及",
+		"description": "《神话时代：重述版》里埃及人的城镇：8座巢穴（巨鸟和圣甲虫同为5级）、24种兵种形态，3个英雄职业（拉、伊西斯、赛特各一）、24位英雄。五座纪念碑撑起全城：英雄每回合自动强化最壮的部队，老兵受封为法老卫队和神庙祭司，阵亡的1、2级兵可能通过来世审判、以木乃伊归来；种族技能法老强化和来世审判，12个神力法术。城镇有主神神殿、本努神庙（凤凰蛋）、攻城工场、方尖碑、法罗斯灯塔、粮仓和圣杯吉萨大金字塔（学会来世之门）。另有攻城塔、指挥官哈尔胡夫和他召来的流沙巨蛇、组合宝物法老的宝库、城外兵和它们的巢穴，以及杜阿特四门与赛特的兽苑：把四件信物献给村民纪念碑，埃及英雄学会乌赖乌斯。本土地形是沙丘，来自沙堡（new-pavilion，作者 edeksumo、lillith）的沙丘地形子模组，需要另行安装。子模组：埃及百科（游戏百科里的机制讲解页），以及四个兼容子模组：启用大西洲、北欧、阿兹特克或希腊时才加载，让它们的神话兵也算作埃及眼里的神话单位。\n\n素材来源：兵种、英雄、建筑和特效的模型、贴图、动作，以及音效和音乐，取自《神话时代：重述版》（Age of Mythology: Retold，© Microsoft / World's Edge），由作者渲染转换到 VCMI；城镇画面、建筑、头像和图标在这些渲染图的基础上用 AI（OpenArt）重绘。本 mod 是非商业的同人作品，与 Microsoft、World's Edge 无关，也未获其认可。",
+		"translations": [
+			"config/translations/chinese.json"
+		]
+	},
+	"version": "0.1.2",
+	"author": "yche2990",
+	"contact": "https://github.com/yche2990/aom-egyptian",
+	"modType": "Expansion",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"changelog": {
+		"0.1.2": [
+			"First public release"
+		]
+	},
+	"depends": [
+		"new-pavilion.dunes-terrain"
+	],
+	"creatures": [
+		"config/creatures.json"
+	],
+	"scripts": [
+		"config/scripts.json"
+	],
+	"bonuses": [
+		"config/bonuses.json"
+	],
+	"spells": [
+		"config/spells.json"
+	],
+	"heroClasses": [
+		"config/heroClasses.json"
+	],
+	"heroes": [
+		"config/heroes.json"
+	],
+	"skills": [
+		"config/skills.json"
+	],
+	"factions": [
+		"config/faction.json"
+	],
+	"objects": [
+		"config/boats.json",
+		"config/dwellings.json",
+		"config/banks.json"
+	],
+	"artifacts": [
+		"config/artifacts.json"
+	],
+	"rumors": [
+		"config/rumors/aomEgyptianRumors.json",
+		"config/rumors.json"
+	]
+}

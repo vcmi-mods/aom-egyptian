@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/egy/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomEgyEyeOfHorus_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomEgyEyeOfHorus_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomEgyEyeOfHorus_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomEgyEyeOfHorus_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomEgyEyeOfHorus_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomEgyEyeOfHorus_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomEgyEyeOfHorus_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomEgyEyeOfHorus_7.png"
+		}
+	]
+}

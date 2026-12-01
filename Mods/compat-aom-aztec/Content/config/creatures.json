@@ -1,0 +1,274 @@
+{
+	"aom-aztec:aomAztChaneque": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztChanequeIdol": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztChanequeWild": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztMaquiz": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztMaquizSun": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztMaquizSmoke": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAhuizotl": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAhuizDeep": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAhuizThorn": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztButterfly": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztButterflyBlade": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztButterflyStar": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztSoulGuide": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztSoulFire": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztSoulChain": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztTitan": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztTitanEarth": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztTitanSun": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztRabbits": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztTzitzimitl": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztOwl": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztGiant": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztGiantBuilder": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAvatarSun": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAvatarNight": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAvatarWind": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAsh": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztScorpion": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAyotochtli": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztGiantBoss": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAvatarWindBoss": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAshBoss": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAhuizotlBoss": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztMictlan": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

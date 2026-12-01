@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/egy/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomEgySphinxNose_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomEgySphinxNose_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomEgySphinxNose_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomEgySphinxNose_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomEgySphinxNose_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomEgySphinxNose_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomEgySphinxNose_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomEgySphinxNose_7.png"
+		}
+	]
+}

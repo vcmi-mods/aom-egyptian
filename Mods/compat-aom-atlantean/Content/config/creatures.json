@@ -1,0 +1,242 @@
+{
+	"aom-atlantean:aomAutomaton": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomAutomatonKronos": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomAutomatonGaia": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCaladria": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCaladriaUranus": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCaladriaGaia": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomNereid": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomNereidKronos": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomNereidUranus": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCentimanus": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCentimanusKronos": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCentimanusUranus": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomTitan": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomTitanKronos": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomTitanGaia": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomPromethean": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomStymphalian": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomTartarian": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomArgus": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomPrometheanOffspring": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomServant": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomSatyr": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomDryad": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomLampades": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomManOWar": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCarnivora": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomPrometheanLava": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomSatyrGold": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomLampadesStar": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomBehemoth": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

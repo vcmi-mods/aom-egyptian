@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/egy/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomEgyRelicFeather_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomEgyRelicFeather_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomEgyRelicFeather_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomEgyRelicFeather_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomEgyRelicFeather_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomEgyRelicFeather_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomEgyRelicFeather_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomEgyRelicFeather_7.png"
+		}
+	]
+}

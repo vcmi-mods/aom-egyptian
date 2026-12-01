@@ -1,0 +1,397 @@
+{
+	"aomEgyExtra": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyExtra",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"once": {
+					"type": "boolean"
+				},
+				"every": {
+					"type": "number"
+				},
+				"log": {
+					"type": "number"
+				},
+				"spell": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Extra Damage}\nAfter attacking, deals\n${val}% of that damage again"
+	},
+	"aomEgySplash": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgySplash",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"log": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Splash}\nAfter attacking, other\nenemies next to the target\ntake ${val}% damage"
+	},
+	"aomEgyRite": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyRite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Rite}\nHeals the most wounded ally\nat the start of each round"
+	},
+	"aomEgyChain": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyChain",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"jumps": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Chain Lightning}\nAfter shooting, lightning\njumps to nearby enemies"
+	},
+	"aomEgyCurse": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyCurse",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Curse of the Mummy}\n${val}% of the living it\nkills rise as Minions"
+	},
+	"aomEgyFear": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyFear",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Camel Fear}\nAdjacent enemy cavalry\n-${val} Attack"
+	},
+	"aomEgySetLord": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgySetLord",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"big": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Lord of Beasts}\nRound 1: summons Beasts of\nSet"
+	},
+	"aomEgyRot": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyRot",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Rot}\nLoses ${val}% health at the\nstart of each round"
+	},
+	"aomEgyBeasts": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyBeasts",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"big": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Beasts of Set}\nRound 1: summons Beasts of\nSet"
+	},
+	"aomEgyRevive": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyRevive",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"force": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Son of Osiris}\nReturns once when destroyed"
+	},
+	"aomEgyRamAI": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyRamAI",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Wall Breaker (AI)}\nAI troops walk to the walls\nin sieges and ram them"
+	},
+	"aomEgyRam": {
+		"implements": "spellEffect",
+		"script": "spells/aomEgyRam",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": true
+		},
+		"description": "{Wall Breaker}\nIn sieges rams the gate,\nwalls, towers or keep beside\nit"
+	},
+	"aomEgyCarry": {
+		"implements": "spellEffect",
+		"script": "spells/aomEgyCarry",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": true
+		},
+		"description": "{Carry}\nBrings an allied stack to\nthe caster"
+	},
+	"aomEgyDamage": {
+		"implements": "spellEffect",
+		"script": "spells/aomEgyDamage",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomEgyTimed": {
+		"implements": "spellEffect",
+		"script": "spells/aomEgyTimed",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomEgySummon": {
+		"implements": "spellEffect",
+		"script": "spells/aomEgySummon",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomEgyRain": {
+		"implements": "spellEffect",
+		"script": "spells/aomEgyRain",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomEgyChance": {
+		"implements": "spellEffect",
+		"script": "spells/aomEgyChance",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomEgyDemigod": {
+		"implements": "spellEffect",
+		"script": "spells/aomEgyDemigod",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomEgyUraeus": {
+		"implements": "spellEffect",
+		"script": "spells/aomEgyUraeus",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomEgyRainLeft": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyRainLeft",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"left": {
+					"type": "number"
+				},
+				"val": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Rain of the Nile}\nRecovers health at the start\nof each round."
+	},
+	"aomEgyBurrow": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyBurrow",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"left": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Plague of Serpents}\nBurrows back into the sand\nafter a few rounds."
+	},
+	"aomEgyEmpower": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyEmpower",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Empowerment}\nEach round the hero empowers\nyour strongest troops."
+	},
+	"aomEgyJudge": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyJudge",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Judgement}\nFallen humans are weighed;\nfoes killed by myth units\nrise as Minions."
+	},
+	"aomEgyGodsRegen": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyGodsRegen",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Monument to the Gods}\nRecovers ${val}% health at\nthe start of each round"
+	},
+	"aomEgyPhoenixEgg": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyPhoenixEgg",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Phoenix Egg}\nHatches into Phoenixes in\nround ${val}"
+	},
+	"aomEgyAfterlifeGate": {
+		"implements": "spellEffect",
+		"script": "spells/aomEgyAfterlife",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomEgyAfterlife": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyAfterlife",
+		"patches": [],
+		"priority": 200,
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		},
+		"description": "{Gate of the Afterlife}\nRises where it fell the\nfirst time it is destroyed"
+	},
+	"aomEgySupply": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgySupply",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Caravan Supply}\nEach round refills the\narchers lowest on ammo,\nheals ${val}%"
+	},
+	"aomEgySandSnake": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgySandSnake",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Sand Ambush}{Entangle}\nFirst strike unanswered;\nbitten foes -${val} Speed\nthis round"
+	},
+	"aomEgyRocFx": {
+		"implements": "combatEvent",
+		"script": "combat/aomEgyRocFx",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"fx": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Roc Strike}\nShows an effect on the\ntarget when attacking"
+	}
+}

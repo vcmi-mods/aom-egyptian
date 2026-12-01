@@ -1,0 +1,254 @@
+{
+	"aomEgyEmpower": {
+		"name": "Empowerment",
+		"gainChance": {
+			"might": 0,
+			"magic": 0
+		},
+		"tags": {
+			"wisdom": false,
+			"special": false,
+			"onlyOnWaterMap": false,
+			"spellSchool": true,
+			"bannedForUniversity": true,
+			"bannedForWitchHut": true,
+			"bannedForScholar": true
+		},
+		"specialty": [],
+		"base": {
+			"effects": {
+				"mark": {
+					"type": "STACKS_SPEED",
+					"val": 0
+				},
+				"comboLeadership": {
+					"type": "AOM_EGY_EMP_LEAD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MORALE",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "leadership"
+						}
+					]
+				},
+				"comboTactics": {
+					"type": "AOM_EGY_EMP_TACT",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "BEFORE_BATTLE_REPOSITION",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "tactics"
+						}
+					]
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Empowerment}\n\nAt the start of each round the hero empowers\nyour 1 stack with the most total health:\n+2 Attack and Defense for one round.\n\n {#F800F8|Combos} \n {#002366|Pharaoh's Guard}: +1 more Attack and Defense when empowered.\n {#D7D7D7|Leadership}: empowered stacks +1 Morale.\n {#D7D7D7|Tactics}: one more stack empowered in round 1.\n {#D7D7D7|Judgement}: stacks returning from the weighing are empowered that round.",
+			"images": {
+				"small": "aom/egy/skills/aomEgyEmpower_basic_32",
+				"medium": "aom/egy/skills/aomEgyEmpower_basic_44",
+				"large": "aom/egy/skills/aomEgyEmpower_basic_82",
+				"scenarioBonus": "aom/egy/skills/aomEgyEmpower_basic_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_EGY_EMPOWER_LV",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Empowerment}\n\nAt the start of each round the hero empowers\nyour 1 stack with the most total health:\n+3 Attack and Defense, +1 Speed for one round.\n\n {#F800F8|Combos} \n {#002366|Pharaoh's Guard}: +1 more Attack and Defense when empowered.\n {#D7D7D7|Leadership}: empowered stacks +1 Morale.\n {#D7D7D7|Tactics}: one more stack empowered in round 1.\n {#D7D7D7|Judgement}: stacks returning from the weighing are empowered that round.",
+			"images": {
+				"small": "aom/egy/skills/aomEgyEmpower_advanced_32",
+				"medium": "aom/egy/skills/aomEgyEmpower_advanced_44",
+				"large": "aom/egy/skills/aomEgyEmpower_advanced_82",
+				"scenarioBonus": "aom/egy/skills/aomEgyEmpower_advanced_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_EGY_EMPOWER_LV",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Empowerment}\n\nAt the start of each round the hero empowers\nyour 2 stacks with the most total health:\n+4 Attack and Defense, +1 Speed for one round.\n\n {#F800F8|Combos} \n {#002366|Pharaoh's Guard}: +1 more Attack and Defense when empowered.\n {#D7D7D7|Leadership}: empowered stacks +1 Morale.\n {#D7D7D7|Tactics}: one more stack empowered in round 1.\n {#D7D7D7|Judgement}: stacks returning from the weighing are empowered that round.",
+			"images": {
+				"small": "aom/egy/skills/aomEgyEmpower_expert_32",
+				"medium": "aom/egy/skills/aomEgyEmpower_expert_44",
+				"large": "aom/egy/skills/aomEgyEmpower_expert_82",
+				"scenarioBonus": "aom/egy/skills/aomEgyEmpower_expert_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_EGY_EMPOWER_LV",
+					"val": 3,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		}
+	},
+	"aomEgyJudge": {
+		"name": "Judgement",
+		"gainChance": {
+			"might": 0,
+			"magic": 0
+		},
+		"tags": {
+			"wisdom": false,
+			"special": false,
+			"onlyOnWaterMap": false,
+			"spellSchool": true,
+			"bannedForUniversity": true,
+			"bannedForWitchHut": true,
+			"bannedForScholar": true
+		},
+		"specialty": [],
+		"base": {
+			"effects": {
+				"combocreature1": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack",
+					"val": 2,
+					"valueType": "ADDITIVE_VALUE",
+					"limiters": [
+						"allOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomEgyMummy",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"combocreature2": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence",
+					"val": 2,
+					"valueType": "ADDITIVE_VALUE",
+					"limiters": [
+						"allOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomEgyMummy",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"mark": {
+					"type": "STACKS_SPEED",
+					"val": 0
+				},
+				"judge": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomEgyJudge",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomEgyJudge"
+				},
+				"comboNecro": {
+					"type": "AOM_EGY_JUDGE_NECRO",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "UNDEAD_RAISE_PERCENTAGE",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "necromancy"
+						}
+					]
+				},
+				"comboAid": {
+					"type": "AOM_EGY_JUDGE_AID",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MANUAL_CONTROL",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "firstAid"
+						}
+					]
+				},
+				"comboEmpower": {
+					"type": "AOM_EGY_JUDGE_EMP",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_EGY_EMPOWER_LV",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "aomEgyEmpower"
+						}
+					]
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Judgement}\n\nWhen a level 1 or 2 stack of yours is destroyed,\nits heart is weighed: 20% pass (level 2 +5%) and\nreturn next round as Mummies (half the old health);\nwhen your myth units kill living enemies, 10% chance\nthat a third of the slain health rises as Minions.\n\n {#F800F8|Combos} \n {#002366|Mummy}: Mummies +2 Attack and Defense.\n {#D7D7D7|Necromancy}: 50% more Minions.\n {#D7D7D7|First Aid}: 25% more returning Mummies.\n {#D7D7D7|Empowerment}: returning stacks are empowered that round.",
+			"images": {
+				"small": "aom/egy/skills/aomEgyJudge_basic_32",
+				"medium": "aom/egy/skills/aomEgyJudge_basic_44",
+				"large": "aom/egy/skills/aomEgyJudge_basic_82",
+				"scenarioBonus": "aom/egy/skills/aomEgyJudge_basic_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_EGY_JUDGE_LV",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Judgement}\n\nWhen a level 1 or 2 stack of yours is destroyed,\nits heart is weighed: 35% pass (level 2 +5%) and\nreturn next round as Mummies (half the old health);\nwhen your myth units kill living enemies, 15% chance\nthat a third of the slain health rises as Minions.\n\n {#F800F8|Combos} \n {#002366|Mummy}: Mummies +2 Attack and Defense.\n {#D7D7D7|Necromancy}: 50% more Minions.\n {#D7D7D7|First Aid}: 25% more returning Mummies.\n {#D7D7D7|Empowerment}: returning stacks are empowered that round.",
+			"images": {
+				"small": "aom/egy/skills/aomEgyJudge_advanced_32",
+				"medium": "aom/egy/skills/aomEgyJudge_advanced_44",
+				"large": "aom/egy/skills/aomEgyJudge_advanced_82",
+				"scenarioBonus": "aom/egy/skills/aomEgyJudge_advanced_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_EGY_JUDGE_LV",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Judgement}\n\nWhen a level 1 or 2 stack of yours is destroyed,\nits heart is weighed: 50% pass (level 2 +5%) and\nreturn next round as Mummies (half the old health);\nwhen your myth units kill living enemies, 20% chance\nthat a third of the slain health rises as Minions.\nSons of Osiris can return twice.\n\n {#F800F8|Combos} \n {#002366|Mummy}: Mummies +2 Attack and Defense.\n {#D7D7D7|Necromancy}: 50% more Minions.\n {#D7D7D7|First Aid}: 25% more returning Mummies.\n {#D7D7D7|Empowerment}: returning stacks are empowered that round.",
+			"images": {
+				"small": "aom/egy/skills/aomEgyJudge_expert_32",
+				"medium": "aom/egy/skills/aomEgyJudge_expert_44",
+				"large": "aom/egy/skills/aomEgyJudge_expert_82",
+				"scenarioBonus": "aom/egy/skills/aomEgyJudge_expert_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_EGY_JUDGE_LV",
+					"val": 3,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		}
+	}
+}

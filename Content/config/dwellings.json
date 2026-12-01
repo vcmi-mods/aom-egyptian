@@ -1,0 +1,347 @@
+{
+	"core:creatureGeneratorCommon": {
+		"types": {
+			"aomEgyDwell1": {
+				"name": "Barracks",
+				"creatures": [
+					[
+						"aomEgySpearman"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-egyptian/aomEgyDwell1",
+				"sounds": {
+					"ambient": [
+						"LOOPPIKE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/egy/map/aomEgyDwell1.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomEgyDwell2": {
+				"name": "Migdol Stronghold",
+				"creatures": [
+					[
+						"aomEgySlinger"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-egyptian/aomEgyDwell2",
+				"sounds": {
+					"ambient": [
+						"LOOPARCH"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/egy/map/aomEgyDwell2.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomEgyDwell3": {
+				"name": "Temple of Anubis",
+				"creatures": [
+					[
+						"aomEgyAnubite"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-egyptian/aomEgyDwell3",
+				"sounds": {
+					"ambient": [
+						"LOOPDEAD"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/egy/map/aomEgyDwell3.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomEgyDwell4": {
+				"name": "Scorpion Burrow",
+				"creatures": [
+					[
+						"aomEgyScorpionMan"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-egyptian/aomEgyDwell4",
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/egy/map/aomEgyDwell4.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomEgyDwell5": {
+				"name": "Roc Eyrie",
+				"creatures": [
+					[
+						"aomEgyRoc"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-egyptian/aomEgyDwell5",
+				"sounds": {
+					"ambient": [
+						"LOOPBIRD"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/egy/map/aomEgyDwell5.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomEgyDwell6": {
+				"name": "Scarab Temple",
+				"creatures": [
+					[
+						"aomEgyScarab"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-egyptian/aomEgyDwell6",
+				"sounds": {
+					"ambient": [
+						"LOOPSTAR"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/egy/map/aomEgyDwell6.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomEgyDwell7": {
+				"name": "Temple of Horus",
+				"creatures": [
+					[
+						"aomEgyAvenger"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-egyptian/aomEgyDwell7",
+				"sounds": {
+					"ambient": [
+						"LOOPSTAR"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/egy/map/aomEgyDwell7.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomEgyDwell8": {
+				"name": "Solar Altar",
+				"creatures": [
+					[
+						"aomEgyRaHorus"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-egyptian/aomEgyDwell8",
+				"sounds": {
+					"ambient": [
+						"LOOPFIRE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/egy/map/aomEgyDwell8.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomEgyDwellMercenary": {
+				"name": "Mercenary Camp",
+				"creatures": [
+					[
+						"aomEgyMercenary"
+					],
+					[
+						"aomEgyMercCavalry"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-egyptian/aomEgyDwellMercenary",
+				"sounds": {
+					"ambient": [
+						"LOOPMERC"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/egy/map/aomEgyDwellMercenary.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			},
+			"aomEgyDwellCaravan": {
+				"name": "Caravanserai",
+				"creatures": [
+					[
+						"aomEgyCamelRider"
+					],
+					[
+						"aomEgyChariotArcher"
+					],
+					[
+						"aomEgyWarElephant"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-egyptian/aomEgyDwellCaravan",
+				"sounds": {
+					"ambient": [
+						"LOOPHORS"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/egy/map/aomEgyDwellCaravan.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			}
+		}
+	}
+}

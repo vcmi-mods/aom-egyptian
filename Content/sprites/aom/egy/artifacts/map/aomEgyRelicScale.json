@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/egy/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomEgyRelicScale_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomEgyRelicScale_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomEgyRelicScale_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomEgyRelicScale_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomEgyRelicScale_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomEgyRelicScale_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomEgyRelicScale_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomEgyRelicScale_7.png"
+		}
+	]
+}

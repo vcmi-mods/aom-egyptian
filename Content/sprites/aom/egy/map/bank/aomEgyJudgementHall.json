@@ -1,0 +1,9 @@
+{
+	"basepath": "aom/egy/map/bank/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomEgyJudgementHall.png"
+		}
+	]
+}

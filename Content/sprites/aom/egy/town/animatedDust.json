@@ -1,0 +1,137 @@
+{
+	"basepath": "aom/egy/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "animatedDust_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "animatedDust_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "animatedDust_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "animatedDust_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "animatedDust_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "animatedDust_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "animatedDust_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "animatedDust_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "animatedDust_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "animatedDust_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "animatedDust_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "animatedDust_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "animatedDust_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "animatedDust_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "animatedDust_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "animatedDust_15.png"
+		},
+		{
+			"frame": 16,
+			"file": "animatedDust_16.png"
+		},
+		{
+			"frame": 17,
+			"file": "animatedDust_17.png"
+		},
+		{
+			"frame": 18,
+			"file": "animatedDust_18.png"
+		},
+		{
+			"frame": 19,
+			"file": "animatedDust_19.png"
+		},
+		{
+			"frame": 20,
+			"file": "animatedDust_20.png"
+		},
+		{
+			"frame": 21,
+			"file": "animatedDust_21.png"
+		},
+		{
+			"frame": 22,
+			"file": "animatedDust_22.png"
+		},
+		{
+			"frame": 23,
+			"file": "animatedDust_23.png"
+		},
+		{
+			"frame": 24,
+			"file": "animatedDust_24.png"
+		},
+		{
+			"frame": 25,
+			"file": "animatedDust_25.png"
+		},
+		{
+			"frame": 26,
+			"file": "animatedDust_26.png"
+		},
+		{
+			"frame": 27,
+			"file": "animatedDust_27.png"
+		},
+		{
+			"frame": 28,
+			"file": "animatedDust_28.png"
+		},
+		{
+			"frame": 29,
+			"file": "animatedDust_29.png"
+		},
+		{
+			"frame": 30,
+			"file": "animatedDust_30.png"
+		},
+		{
+			"frame": 31,
+			"file": "animatedDust_31.png"
+		},
+		{
+			"frame": 32,
+			"file": "animatedDust_32.png"
+		}
+	]
+}

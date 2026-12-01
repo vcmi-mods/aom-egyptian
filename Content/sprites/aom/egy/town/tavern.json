@@ -1,0 +1,9 @@
+{
+	"basepath": "aom/egy/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "tavern_00.png"
+		}
+	]
+}

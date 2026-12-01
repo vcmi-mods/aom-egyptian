@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/egy/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomEgyPtahSceptre_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomEgyPtahSceptre_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomEgyPtahSceptre_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomEgyPtahSceptre_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomEgyPtahSceptre_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomEgyPtahSceptre_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomEgyPtahSceptre_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomEgyPtahSceptre_7.png"
+		}
+	]
+}

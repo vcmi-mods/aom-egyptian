@@ -1,0 +1,263 @@
+{
+	"AOM_EGY_MYTH": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_LOG": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "%s pounces for %d extra damage.",
+			"2": "%s's sting deals %d extra damage.",
+			"3": "%s's Sun Disk strikes %d enemy stacks for %d damage.",
+			"4": "%s trample %d enemy stacks for %d damage.",
+			"5": "%s perform the Rite and heal %s.",
+			"6": "%s's lightning jumps through %d enemy stacks for %d damage.",
+			"7": "Under %s's curse the fallen rise as %d %s.",
+			"8": "%s rot and lose %d health.",
+			"9": "%s call %d %s.",
+			"10": "%d %s return from the underworld.",
+			"11": "Horses fear camels: %s -%d Attack.",
+			"12": "Set calls %d %s.",
+			"13": "Rain of the Nile: each allied stack recovers %d health.",
+			"14": "%s become %d Sons of Osiris.",
+			"15": "Uraeus: %d stacks of Wadjets appear, %d in all.",
+			"16": "Empowerment: %s +%d Attack and Defense.",
+			"17": "%s pass the Weighing of the Heart and will return from the afterlife next round.",
+			"18": "%s fail the Weighing of the Heart.",
+			"19": "%d %s return from the afterlife.",
+			"20": "%s: %d of the slain rise as %s.",
+			"21": "%s burrow back into the sand.",
+			"22": "The Phoenix Egg hatches: %d %s take wing.",
+			"23": "Monument to the Gods: each allied stack recovers %d% of its maximum health.",
+			"24": "Gate of the Afterlife: %s return from the afterlife (%d), +2 Attack and Defense.",
+			"25": "The Gate of the Afterlife opens: the first time each of your %d stacks is destroyed this battle, %d% of it rises again.",
+			"26": "Caravan Supply: %s get %d arrows back and recover health.",
+			"28": "Caravan Supply: %s recover health.",
+			"27": "The Quicksand Serpent entangles %s: -%d Speed this round."
+		}
+	},
+	"AOM_EGY_POUNCE_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_STING_COUNT": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_CURSEHP": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_BEASTS_DONE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_TERRAIN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_TERRAIN_HERO": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_GOD_SET": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_GOD_RA": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_GOD_ISIS": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_SET_PACT": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_MON_PHARAOH": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_FEARED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_SETLORD_DONE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_HEROLV": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_RAM": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Wall Breaker}\nIn sieges, next to the walls\nrams gate, walls and towers",
+		"valueDescriptions": {
+			"100001": "%s ram the walls for %d damage."
+		},
+		"graphics": {
+			"icon": "aom/egy/abicons/ram.png"
+		}
+	},
+	"AOM_EGY_GOD": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_ECLIPSE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_DEMIGOD_DONE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_URAEUS_DONE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_REVIVED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_PHARAOH": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_EMPOWER_LV": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_EMP_ROUND": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_EMP_TACT": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_EMP_LEAD": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_MON_SOLDIER": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_BURROW": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Plague of Serpents}\nBurrows back in ${val}\nrounds",
+		"graphics": {
+			"icon": "aom/egy/abicons/serpentsLeft.png"
+		}
+	},
+	"AOM_EGY_EMPOWERED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Empowerment}\n+${val} Attack and Defense\nthis round",
+		"graphics": {
+			"icon": "aom/egy/abicons/empowered.png"
+		}
+	},
+	"AOM_EGY_JUDGE_LV": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_JUDGE_HP": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_JUDGEHP": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_JUDGE_AID": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_JUDGE_EMP": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_JUDGE_NECRO": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_MON_PRIEST": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_MON_GODS": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_GRAIL": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_EGG_LV": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_EGG_ROUND": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_EGG_DONE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_AFTERLIFE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_AFTERLIFE_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_AFTERLIFE_DONE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_AMBUSH_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_SHOTS_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_AMMO_N": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_SUPPLY_TRACK": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_DUAT_APEP": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_DUAT_STORM": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_DUAT_SOKAR": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_DUAT_HALL": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_EGY_PROSPER": {
+		"hidden": true,
+		"creatureNature": false
+	}
+}

@@ -1,0 +1,9646 @@
+{
+	"aomEgySpearman": {
+		"name": {
+			"singular": "Spearman",
+			"plural": "Spearmen"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 1,
+		"cost": {
+			"gold": 75
+		},
+		"speed": 5,
+		"hitPoints": 11,
+		"attack": 4,
+		"defense": 6,
+		"damage": {
+			"min": 2,
+			"max": 3
+		},
+		"doubleWide": false,
+		"growth": 12,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {},
+		"graphics": {
+			"animation": "aom/egy/aomEgySpearman/battle.json",
+			"map": "aom/egy/aomEgySpearman/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgySpearman/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgySpearman/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgySpearman/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgySpearman/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgySpearAxe",
+			"aomEgySpearMedjay"
+		],
+		"horde": 6,
+		"aiValue": 129,
+		"fightValue": 129,
+		"sound": {
+			"attack": "aom/egy/aomEgySpearman_attack.ogg",
+			"defend": "aom/egy/aomEgySpearman_defend.ogg",
+			"wince": "aom/egy/aomEgySpearman_wince.ogg",
+			"killed": "aom/egy/aomEgySpearman_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgySpearAxe": {
+		"name": {
+			"singular": "Bronze Axeman",
+			"plural": "Bronze Axemen"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 1,
+		"cost": {
+			"gold": 110
+		},
+		"speed": 5,
+		"hitPoints": 15,
+		"attack": 6,
+		"defense": 6,
+		"damage": {
+			"min": 2,
+			"max": 3
+		},
+		"doubleWide": false,
+		"growth": 12,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_double_damage_chance": {
+				"type": "DOUBLE_DAMAGE_CHANCE",
+				"val": 25,
+				"stacking": "aomEgySpearAxeExpDoubleDamageChance"
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgySpearAxe/battle.json",
+			"map": "aom/egy/aomEgySpearAxe/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgySpearAxe/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgySpearAxe/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgySpearAxe/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgySpearAxe/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgySpearMedjay"
+		],
+		"horde": 6,
+		"aiValue": 179,
+		"fightValue": 179,
+		"sound": {
+			"attack": "aom/egy/aomEgySpearAxe_attack.ogg",
+			"defend": "aom/egy/aomEgySpearAxe_defend.ogg",
+			"wince": "aom/egy/aomEgySpearAxe_wince.ogg",
+			"killed": "aom/egy/aomEgySpearAxe_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE",
+					"stacking": "aomEgySpearAxeExpDoubleDamageChance"
+				},
+				"values": [
+					27,
+					29,
+					31,
+					33,
+					35,
+					37,
+					39,
+					41,
+					43,
+					45
+				]
+			}
+		]
+	},
+	"aomEgySpearMedjay": {
+		"name": {
+			"singular": "Medjay Guard",
+			"plural": "Medjay Guards"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 1,
+		"cost": {
+			"gold": 110
+		},
+		"speed": 5,
+		"hitPoints": 14,
+		"attack": 5,
+		"defense": 10,
+		"damage": {
+			"min": 2,
+			"max": 3
+		},
+		"doubleWide": false,
+		"growth": 12,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_general_damage_reduction": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"val": 25,
+				"subtype": "damageTypeRanged"
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgySpearMedjay/battle.json",
+			"map": "aom/egy/aomEgySpearMedjay/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgySpearMedjay/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgySpearMedjay/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgySpearMedjay/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgySpearMedjay/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgySpearAxe"
+		],
+		"horde": 6,
+		"aiValue": 162,
+		"fightValue": 162,
+		"sound": {
+			"attack": "aom/egy/aomEgySpearMedjay_attack.ogg",
+			"defend": "aom/egy/aomEgySpearMedjay_defend.ogg",
+			"wince": "aom/egy/aomEgySpearMedjay_wince.ogg",
+			"killed": "aom/egy/aomEgySpearMedjay_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgySlinger": {
+		"name": {
+			"singular": "Slinger",
+			"plural": "Slingers"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 2,
+		"cost": {
+			"gold": 140
+		},
+		"speed": 5,
+		"hitPoints": 10,
+		"attack": 7,
+		"defense": 4,
+		"damage": {
+			"min": 2,
+			"max": 4
+		},
+		"doubleWide": false,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgySlinger/battle.json",
+			"map": "aom/egy/aomEgySlinger/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgySlinger/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgySlinger/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgySlinger/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgySlinger/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 3,
+				"projectile": "aom/egy/missile/egstone.json",
+				"offset": {
+					"upperX": 23,
+					"upperY": -57,
+					"middleX": 37,
+					"middleY": -40,
+					"lowerX": -10,
+					"lowerY": -33
+				}
+			}
+		},
+		"shots": 14,
+		"upgrades": [
+			"aomEgySlingerFlint",
+			"aomEgySlingerSand"
+		],
+		"aiValue": 179,
+		"fightValue": 163,
+		"sound": {
+			"attack": "aom/egy/aomEgySlinger_attack.ogg",
+			"shoot": "aom/egy/aomEgySlinger_shoot.ogg",
+			"defend": "aom/egy/aomEgySlinger_defend.ogg",
+			"wince": "aom/egy/aomEgySlinger_wince.ogg",
+			"killed": "aom/egy/aomEgySlinger_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"aomEgySlingerFlint": {
+		"name": {
+			"singular": "Flint Slinger",
+			"plural": "Flint Slingers"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 2,
+		"cost": {
+			"gold": 210
+		},
+		"speed": 5,
+		"hitPoints": 13,
+		"attack": 9,
+		"defense": 5,
+		"damage": {
+			"min": 4,
+			"max": 7
+		},
+		"doubleWide": false,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_enemy_defence_reduction": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 25,
+				"stacking": "aomEgySlingerFlintExpEnemyDefenceReduction"
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgySlingerFlint/battle.json",
+			"map": "aom/egy/aomEgySlingerFlint/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgySlingerFlint/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgySlingerFlint/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgySlingerFlint/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgySlingerFlint/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 3,
+				"projectile": "aom/egy/missile/egstoneF.json",
+				"offset": {
+					"upperX": 23,
+					"upperY": -57,
+					"middleX": 37,
+					"middleY": -40,
+					"lowerX": -10,
+					"lowerY": -33
+				}
+			}
+		},
+		"shots": 14,
+		"upgrades": [
+			"aomEgySlingerSand"
+		],
+		"aiValue": 309,
+		"fightValue": 281,
+		"sound": {
+			"attack": "aom/egy/aomEgySlingerFlint_attack.ogg",
+			"shoot": "aom/egy/aomEgySlingerFlint_shoot.ogg",
+			"defend": "aom/egy/aomEgySlingerFlint_defend.ogg",
+			"wince": "aom/egy/aomEgySlingerFlint_wince.ogg",
+			"killed": "aom/egy/aomEgySlingerFlint_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION",
+					"stacking": "aomEgySlingerFlintExpEnemyDefenceReduction"
+				},
+				"values": [
+					27,
+					29,
+					31,
+					33,
+					35,
+					37,
+					39,
+					41,
+					43,
+					45
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"aomEgySlingerSand": {
+		"name": {
+			"singular": "Sandstorm Slinger",
+			"plural": "Sandstorm Slingers"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 2,
+		"cost": {
+			"gold": 210
+		},
+		"speed": 6,
+		"hitPoints": 12,
+		"attack": 10,
+		"defense": 5,
+		"damage": {
+			"min": 3,
+			"max": 5
+		},
+		"doubleWide": false,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_no_distance_penalty": {
+				"type": "NO_DISTANCE_PENALTY",
+				"val": 0
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgySlingerSand/battle.json",
+			"map": "aom/egy/aomEgySlingerSand/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgySlingerSand/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgySlingerSand/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgySlingerSand/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgySlingerSand/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 3,
+				"projectile": "aom/egy/missile/egstoneS.json",
+				"offset": {
+					"upperX": 23,
+					"upperY": -57,
+					"middleX": 37,
+					"middleY": -40,
+					"lowerX": -10,
+					"lowerY": -33
+				}
+			}
+		},
+		"shots": 20,
+		"upgrades": [
+			"aomEgySlingerFlint"
+		],
+		"aiValue": 273,
+		"fightValue": 249,
+		"sound": {
+			"attack": "aom/egy/aomEgySlingerSand_attack.ogg",
+			"shoot": "aom/egy/aomEgySlingerSand_shoot.ogg",
+			"defend": "aom/egy/aomEgySlingerSand_defend.ogg",
+			"wince": "aom/egy/aomEgySlingerSand_wince.ogg",
+			"killed": "aom/egy/aomEgySlingerSand_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"aomEgyAnubite": {
+		"name": {
+			"singular": "Anubite",
+			"plural": "Anubites"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 3,
+		"cost": {
+			"gold": 250
+		},
+		"speed": 9,
+		"hitPoints": 20,
+		"attack": 8,
+		"defense": 6,
+		"damage": {
+			"min": 4,
+			"max": 6
+		},
+		"doubleWide": false,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_jousting": {
+				"type": "JOUSTING",
+				"val": 5
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyExtra",
+				"val": 30,
+				"description": "{Pounce}\nFirst attack in each battle\ndeals +30% damage",
+				"icon": "aom/egy/abicons/pounce.png",
+				"addInfo": {
+					"once": true,
+					"log": 1
+				}
+			},
+			"b2_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyAnubite/battle.json",
+			"map": "aom/egy/aomEgyAnubite/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyAnubite/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyAnubite/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyAnubite/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyAnubite/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyAnubiteNight",
+			"aomEgyAnubiteObsidian"
+		],
+		"aiValue": 400,
+		"fightValue": 331,
+		"sound": {
+			"attack": "aom/egy/aomEgyAnubite_attack.ogg",
+			"defend": "aom/egy/aomEgyAnubite_defend.ogg",
+			"wince": "aom/egy/aomEgyAnubite_wince.ogg",
+			"killed": "aom/egy/aomEgyAnubite_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyAnubiteNight": {
+		"name": {
+			"singular": "Night Anubite",
+			"plural": "Night Anubites"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 3,
+		"cost": {
+			"gold": 330
+		},
+		"speed": 11,
+		"hitPoints": 24,
+		"attack": 12,
+		"defense": 6,
+		"damage": {
+			"min": 5,
+			"max": 7
+		},
+		"doubleWide": false,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_jousting": {
+				"type": "JOUSTING",
+				"val": 8
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyExtra",
+				"val": 30,
+				"description": "{Pounce}\nFirst attack in each battle\ndeals +30% damage",
+				"icon": "aom/egy/abicons/pounce.png",
+				"addInfo": {
+					"once": true,
+					"log": 1
+				}
+			},
+			"b2_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyAnubiteNight/battle.json",
+			"map": "aom/egy/aomEgyAnubiteNight/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyAnubiteNight/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyAnubiteNight/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyAnubiteNight/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyAnubiteNight/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyAnubiteObsidian"
+		],
+		"aiValue": 540,
+		"fightValue": 447,
+		"sound": {
+			"attack": "aom/egy/aomEgyAnubiteNight_attack.ogg",
+			"defend": "aom/egy/aomEgyAnubiteNight_defend.ogg",
+			"wince": "aom/egy/aomEgyAnubiteNight_wince.ogg",
+			"killed": "aom/egy/aomEgyAnubiteNight_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyAnubiteObsidian": {
+		"name": {
+			"singular": "Obsidian Anubite",
+			"plural": "Obsidian Anubites"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 3,
+		"cost": {
+			"gold": 330
+		},
+		"speed": 9,
+		"hitPoints": 26,
+		"attack": 10,
+		"defense": 9,
+		"damage": {
+			"min": 5,
+			"max": 7
+		},
+		"doubleWide": false,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_jousting": {
+				"type": "JOUSTING",
+				"val": 5
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyExtra",
+				"val": 30,
+				"description": "{Pounce}\nFirst attack in each battle\ndeals +30% damage",
+				"icon": "aom/egy/abicons/pounce.png",
+				"addInfo": {
+					"once": true,
+					"log": 1
+				}
+			},
+			"b2_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyAnubiteObsidian/battle.json",
+			"map": "aom/egy/aomEgyAnubiteObsidian/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyAnubiteObsidian/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyAnubiteObsidian/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyAnubiteObsidian/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyAnubiteObsidian/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyAnubiteNight"
+		],
+		"aiValue": 558,
+		"fightValue": 462,
+		"sound": {
+			"attack": "aom/egy/aomEgyAnubiteObsidian_attack.ogg",
+			"defend": "aom/egy/aomEgyAnubiteObsidian_defend.ogg",
+			"wince": "aom/egy/aomEgyAnubiteObsidian_wince.ogg",
+			"killed": "aom/egy/aomEgyAnubiteObsidian_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyScorpionMan": {
+		"name": {
+			"singular": "Scorpion Man",
+			"plural": "Scorpion Men"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 4,
+		"cost": {
+			"gold": 340
+		},
+		"speed": 6,
+		"hitPoints": 46,
+		"attack": 11,
+		"defense": 9,
+		"damage": {
+			"min": 6,
+			"max": 9
+		},
+		"doubleWide": true,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_spell_after_attack": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "poison",
+				"val": 30,
+				"addInfo": [
+					0
+				],
+				"description": "{Poison}\n30% chance to poison the\ntarget after attacking",
+				"icon": "aom/egy/abicons/poison.png"
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyExtra",
+				"val": 50,
+				"description": "{Venom Tail}\nEvery third attack stings:\n+50% damage and Venom",
+				"icon": "aom/egy/abicons/sting.png",
+				"addInfo": {
+					"every": 3,
+					"log": 2,
+					"spell": "aom-egyptian:aomEgyVenom"
+				}
+			},
+			"b2_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyScorpionMan/battle.json",
+			"map": "aom/egy/aomEgyScorpionMan/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyScorpionMan/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyScorpionMan/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyScorpionMan/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyScorpionMan/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyScorpionVenom",
+			"aomEgyScorpionCarapace"
+		],
+		"aiValue": 565,
+		"fightValue": 471,
+		"sound": {
+			"attack": "aom/egy/aomEgyScorpionMan_attack.ogg",
+			"defend": "aom/egy/aomEgyScorpionMan_defend.ogg",
+			"wince": "aom/egy/aomEgyScorpionMan_wince.ogg",
+			"killed": "aom/egy/aomEgyScorpionMan_killed.ogg",
+			"move": "aom/egy/aomEgyScorpionMan_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyScorpionVenom": {
+		"name": {
+			"singular": "Venom Scorpion Man",
+			"plural": "Venom Scorpion Men"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 4,
+		"cost": {
+			"gold": 430
+		},
+		"speed": 6,
+		"hitPoints": 60,
+		"attack": 15,
+		"defense": 9,
+		"damage": {
+			"min": 8,
+			"max": 11
+		},
+		"doubleWide": true,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_spell_after_attack": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "poison",
+				"val": 50,
+				"addInfo": [
+					0
+				],
+				"description": "{Poison}\n50% chance to poison the\ntarget after attacking",
+				"icon": "aom/egy/abicons/poison.png"
+			},
+			"b1_spell_after_attack": {
+				"type": "SPELL_AFTER_ATTACK",
+				"val": 20,
+				"subtype": "weakness",
+				"addInfo": [
+					0
+				]
+			},
+			"b2_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyExtra",
+				"val": 50,
+				"description": "{Venom Tail}\nEvery third attack stings:\n+50% damage and Venom",
+				"icon": "aom/egy/abicons/sting.png",
+				"addInfo": {
+					"every": 3,
+					"log": 2,
+					"spell": "aom-egyptian:aomEgyVenom"
+				}
+			},
+			"b3_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyScorpionVenom/battle.json",
+			"map": "aom/egy/aomEgyScorpionVenom/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyScorpionVenom/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyScorpionVenom/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyScorpionVenom/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyScorpionVenom/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyScorpionCarapace"
+		],
+		"aiValue": 837,
+		"fightValue": 698,
+		"sound": {
+			"attack": "aom/egy/aomEgyScorpionVenom_attack.ogg",
+			"defend": "aom/egy/aomEgyScorpionVenom_defend.ogg",
+			"wince": "aom/egy/aomEgyScorpionVenom_wince.ogg",
+			"killed": "aom/egy/aomEgyScorpionVenom_killed.ogg",
+			"move": "aom/egy/aomEgyScorpionVenom_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyScorpionCarapace": {
+		"name": {
+			"singular": "Ironshell Scorpion",
+			"plural": "Ironshell Scorpions"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 4,
+		"cost": {
+			"gold": 430
+		},
+		"speed": 5,
+		"hitPoints": 57,
+		"attack": 12,
+		"defense": 13,
+		"damage": {
+			"min": 7,
+			"max": 9
+		},
+		"doubleWide": true,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_spell_after_attack": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "poison",
+				"val": 30,
+				"addInfo": [
+					0
+				],
+				"description": "{Poison}\n30% chance to poison the\ntarget after attacking",
+				"icon": "aom/egy/abicons/poison.png"
+			},
+			"b1_additional_retaliation": {
+				"type": "ADDITIONAL_RETALIATION",
+				"val": 1
+			},
+			"b2_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyExtra",
+				"val": 50,
+				"description": "{Venom Tail}\nEvery third attack stings:\n+50% damage and Venom",
+				"icon": "aom/egy/abicons/sting.png",
+				"addInfo": {
+					"every": 3,
+					"log": 2,
+					"spell": "aom-egyptian:aomEgyVenom"
+				}
+			},
+			"b3_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyScorpionCarapace/battle.json",
+			"map": "aom/egy/aomEgyScorpionCarapace/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyScorpionCarapace/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyScorpionCarapace/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyScorpionCarapace/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyScorpionCarapace/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyScorpionVenom"
+		],
+		"aiValue": 781,
+		"fightValue": 651,
+		"sound": {
+			"attack": "aom/egy/aomEgyScorpionCarapace_attack.ogg",
+			"defend": "aom/egy/aomEgyScorpionCarapace_defend.ogg",
+			"wince": "aom/egy/aomEgyScorpionCarapace_wince.ogg",
+			"killed": "aom/egy/aomEgyScorpionCarapace_killed.ogg",
+			"move": "aom/egy/aomEgyScorpionCarapace_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyRoc": {
+		"name": {
+			"singular": "Roc",
+			"plural": "Rocs"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 5,
+		"cost": {
+			"gold": 580
+		},
+		"speed": 12,
+		"hitPoints": 58,
+		"attack": 13,
+		"defense": 11,
+		"damage": {
+			"min": 11,
+			"max": 15
+		},
+		"doubleWide": true,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"b0_spellcaster": {
+				"type": "SPELLCASTER",
+				"val": 3,
+				"subtype": "aomEgyCarry",
+				"description": "{Carry}\nTwice per battle: fetches an\nally and casts Air Shield",
+				"icon": "aom/egy/abicons/carry.png"
+			},
+			"b1_casts": {
+				"type": "CASTS",
+				"val": 1,
+				"hidden": true
+			},
+			"b2_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"rocFx": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyRocFx",
+				"val": 1,
+				"hidden": true,
+				"addInfo": {
+					"fx": 1
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyRoc/battle.json",
+			"map": "aom/egy/aomEgyRoc/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyRoc/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyRoc/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyRoc/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyRoc/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyRocStorm",
+			"aomEgyRocOracle"
+		],
+		"aiValue": 1069,
+		"fightValue": 1043,
+		"sound": {
+			"attack": "aom/egy/aomEgyRoc_attack.ogg",
+			"defend": "aom/egy/aomEgyRoc_defend.ogg",
+			"wince": "aom/egy/aomEgyRoc_wince.ogg",
+			"killed": "aom/egy/aomEgyRoc_killed.ogg",
+			"move": "aom/egy/aomEgyRoc_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			}
+		]
+	},
+	"aomEgyRocStorm": {
+		"name": {
+			"singular": "Sandstorm Roc",
+			"plural": "Sandstorm Rocs"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 5,
+		"cost": {
+			"gold": 740
+		},
+		"speed": 14,
+		"hitPoints": 62,
+		"attack": 16,
+		"defense": 11,
+		"damage": {
+			"min": 14,
+			"max": 19
+		},
+		"doubleWide": true,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"b0_return_after_strike": {
+				"type": "RETURN_AFTER_STRIKE",
+				"val": 0
+			},
+			"b1_spellcaster": {
+				"type": "SPELLCASTER",
+				"val": 3,
+				"subtype": "aomEgyCarry",
+				"description": "{Carry}\nTwice per battle: fetches an\nally and casts Air Shield",
+				"icon": "aom/egy/abicons/carry.png"
+			},
+			"b2_casts": {
+				"type": "CASTS",
+				"val": 1,
+				"hidden": true
+			},
+			"b3_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"rocFx": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyRocFx",
+				"val": 1,
+				"hidden": true,
+				"addInfo": {
+					"fx": 2
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyRocStorm/battle.json",
+			"map": "aom/egy/aomEgyRocStorm/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyRocStorm/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyRocStorm/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyRocStorm/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyRocStorm/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyRocOracle"
+		],
+		"aiValue": 1364,
+		"fightValue": 1331,
+		"sound": {
+			"attack": "aom/egy/aomEgyRocStorm_attack.ogg",
+			"defend": "aom/egy/aomEgyRocStorm_defend.ogg",
+			"wince": "aom/egy/aomEgyRocStorm_wince.ogg",
+			"killed": "aom/egy/aomEgyRocStorm_killed.ogg",
+			"move": "aom/egy/aomEgyRocStorm_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			}
+		]
+	},
+	"aomEgyRocOracle": {
+		"name": {
+			"singular": "Oracle Roc",
+			"plural": "Oracle Rocs"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 5,
+		"cost": {
+			"gold": 740
+		},
+		"speed": 12,
+		"hitPoints": 70,
+		"attack": 14,
+		"defense": 14,
+		"damage": {
+			"min": 12,
+			"max": 16
+		},
+		"doubleWide": true,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"b0_spellcaster": {
+				"type": "SPELLCASTER",
+				"val": 3,
+				"subtype": "aomEgyCarryShield",
+				"description": "{Carry}\nTwice per battle: fetches an\nally and casts Air Shield",
+				"icon": "aom/egy/abicons/carry.png"
+			},
+			"b1_casts": {
+				"type": "CASTS",
+				"val": 2,
+				"hidden": true
+			},
+			"b2_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"rocFx": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyRocFx",
+				"val": 1,
+				"hidden": true,
+				"addInfo": {
+					"fx": 3
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyRocOracle/battle.json",
+			"map": "aom/egy/aomEgyRocOracle/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyRocOracle/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyRocOracle/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyRocOracle/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyRocOracle/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyRocStorm"
+		],
+		"aiValue": 1313,
+		"fightValue": 1281,
+		"sound": {
+			"attack": "aom/egy/aomEgyRocOracle_attack.ogg",
+			"defend": "aom/egy/aomEgyRocOracle_defend.ogg",
+			"wince": "aom/egy/aomEgyRocOracle_wince.ogg",
+			"killed": "aom/egy/aomEgyRocOracle_killed.ogg",
+			"move": "aom/egy/aomEgyRocOracle_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			}
+		]
+	},
+	"aomEgyScarab": {
+		"name": {
+			"singular": "Scarab",
+			"plural": "Scarabs"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 5,
+		"cost": {
+			"gold": 580
+		},
+		"speed": 4,
+		"hitPoints": 75,
+		"attack": 12,
+		"defense": 17,
+		"damage": {
+			"min": 11,
+			"max": 15
+		},
+		"doubleWide": true,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_aom_egy_ram": {
+				"type": "AOM_EGY_RAM",
+				"val": 150,
+				"description": "{Wall Breaker}\nIn sieges, next to the walls\nrams gate, walls and towers",
+				"icon": "aom/egy/abicons/ram.png"
+			},
+			"b1_spellcaster": {
+				"type": "SPELLCASTER",
+				"val": 3,
+				"subtype": "aomEgyRamStrike",
+				"hidden": true
+			},
+			"b2_casts": {
+				"type": "CASTS",
+				"val": 99,
+				"hidden": true
+			},
+			"b3_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"val": 1,
+				"subtype": "aomEgyRamAI",
+				"hidden": true
+			},
+			"b4_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyScarab/battle.json",
+			"map": "aom/egy/aomEgyScarab/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyScarab/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyScarab/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyScarab/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyScarab/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyScarabGold",
+			"aomEgyScarabCrusher"
+		],
+		"aiValue": 914,
+		"fightValue": 892,
+		"sound": {
+			"attack": "aom/egy/aomEgyScarab_attack.ogg",
+			"defend": "aom/egy/aomEgyScarab_defend.ogg",
+			"wince": "aom/egy/aomEgyScarab_wince.ogg",
+			"killed": "aom/egy/aomEgyScarab_killed.ogg",
+			"move": "aom/egy/aomEgyScarab_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyScarabGold": {
+		"name": {
+			"singular": "Gold Scarab",
+			"plural": "Gold Scarabs"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 5,
+		"cost": {
+			"gold": 740
+		},
+		"speed": 4,
+		"hitPoints": 92,
+		"attack": 14,
+		"defense": 19,
+		"damage": {
+			"min": 12,
+			"max": 16
+		},
+		"doubleWide": true,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_general_damage_reduction": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"val": 20,
+				"subtype": "damageTypeAll"
+			},
+			"b1_aom_egy_ram": {
+				"type": "AOM_EGY_RAM",
+				"val": 150,
+				"description": "{Wall Breaker}\nIn sieges, next to the walls\nrams gate, walls and towers",
+				"icon": "aom/egy/abicons/ram.png"
+			},
+			"b2_spellcaster": {
+				"type": "SPELLCASTER",
+				"val": 3,
+				"subtype": "aomEgyRamStrike",
+				"hidden": true
+			},
+			"b3_casts": {
+				"type": "CASTS",
+				"val": 99,
+				"hidden": true
+			},
+			"b4_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"val": 1,
+				"subtype": "aomEgyRamAI",
+				"hidden": true
+			},
+			"b5_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyScarabGold/battle.json",
+			"map": "aom/egy/aomEgyScarabGold/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyScarabGold/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyScarabGold/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyScarabGold/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyScarabGold/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyScarabCrusher"
+		],
+		"aiValue": 1286,
+		"fightValue": 1255,
+		"sound": {
+			"attack": "aom/egy/aomEgyScarabGold_attack.ogg",
+			"defend": "aom/egy/aomEgyScarabGold_defend.ogg",
+			"wince": "aom/egy/aomEgyScarabGold_wince.ogg",
+			"killed": "aom/egy/aomEgyScarabGold_killed.ogg",
+			"move": "aom/egy/aomEgyScarabGold_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyScarabCrusher": {
+		"name": {
+			"singular": "Rockcrusher Scarab",
+			"plural": "Rockcrusher Scarabs"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 5,
+		"cost": {
+			"gold": 740
+		},
+		"speed": 5,
+		"hitPoints": 76,
+		"attack": 15,
+		"defense": 17,
+		"damage": {
+			"min": 15,
+			"max": 21
+		},
+		"doubleWide": true,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_enemy_defence_reduction": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 30
+			},
+			"b1_aom_egy_ram": {
+				"type": "AOM_EGY_RAM",
+				"val": 150,
+				"description": "{Wall Breaker}\nIn sieges, next to the walls\nrams gate, walls and towers",
+				"icon": "aom/egy/abicons/ram.png"
+			},
+			"b2_spellcaster": {
+				"type": "SPELLCASTER",
+				"val": 3,
+				"subtype": "aomEgyRamStrike",
+				"hidden": true
+			},
+			"b3_casts": {
+				"type": "CASTS",
+				"val": 99,
+				"hidden": true
+			},
+			"b4_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"val": 1,
+				"subtype": "aomEgyRamAI",
+				"hidden": true
+			},
+			"b5_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyScarabCrusher/battle.json",
+			"map": "aom/egy/aomEgyScarabCrusher/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyScarabCrusher/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyScarabCrusher/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyScarabCrusher/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyScarabCrusher/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyScarabGold"
+		],
+		"aiValue": 1376,
+		"fightValue": 1343,
+		"sound": {
+			"attack": "aom/egy/aomEgyScarabCrusher_attack.ogg",
+			"defend": "aom/egy/aomEgyScarabCrusher_defend.ogg",
+			"wince": "aom/egy/aomEgyScarabCrusher_wince.ogg",
+			"killed": "aom/egy/aomEgyScarabCrusher_killed.ogg",
+			"move": "aom/egy/aomEgyScarabCrusher_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyAvenger": {
+		"name": {
+			"singular": "Avenger",
+			"plural": "Avengers"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 6,
+		"cost": {
+			"gold": 950
+		},
+		"speed": 8,
+		"hitPoints": 100,
+		"attack": 15,
+		"defense": 13,
+		"damage": {
+			"min": 15,
+			"max": 20
+		},
+		"doubleWide": false,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_attacks_all_adjacent": {
+				"type": "ATTACKS_ALL_ADJACENT",
+				"val": 0
+			},
+			"b1_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyAvenger/battle.json",
+			"map": "aom/egy/aomEgyAvenger/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyAvenger/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyAvenger/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyAvenger/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyAvenger/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyAvengerBlade",
+			"aomEgyAvengerFalcon"
+		],
+		"aiValue": 1806,
+		"fightValue": 1542,
+		"sound": {
+			"attack": "aom/egy/aomEgyAvenger_attack.ogg",
+			"defend": "aom/egy/aomEgyAvenger_defend.ogg",
+			"wince": "aom/egy/aomEgyAvenger_wince.ogg",
+			"killed": "aom/egy/aomEgyAvenger_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			}
+		]
+	},
+	"aomEgyAvengerBlade": {
+		"name": {
+			"singular": "Whirlblade Avenger",
+			"plural": "Whirlblade Avengers"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 6,
+		"cost": {
+			"gold": 1350,
+			"sulfur": 1
+		},
+		"speed": 9,
+		"hitPoints": 148,
+		"attack": 20,
+		"defense": 16,
+		"damage": {
+			"min": 17,
+			"max": 24
+		},
+		"doubleWide": false,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_attacks_all_adjacent": {
+				"type": "ATTACKS_ALL_ADJACENT",
+				"val": 0
+			},
+			"b1_additional_retaliation": {
+				"type": "ADDITIONAL_RETALIATION",
+				"val": 1
+			},
+			"b2_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyAvengerBlade/battle.json",
+			"map": "aom/egy/aomEgyAvengerBlade/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyAvengerBlade/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyAvengerBlade/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyAvengerBlade/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyAvengerBlade/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyAvengerFalcon"
+		],
+		"aiValue": 2862,
+		"fightValue": 2445,
+		"sound": {
+			"attack": "aom/egy/aomEgyAvengerBlade_attack.ogg",
+			"defend": "aom/egy/aomEgyAvengerBlade_defend.ogg",
+			"wince": "aom/egy/aomEgyAvengerBlade_wince.ogg",
+			"killed": "aom/egy/aomEgyAvengerBlade_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			}
+		]
+	},
+	"aomEgyAvengerFalcon": {
+		"name": {
+			"singular": "Falcon Avenger",
+			"plural": "Falcon Avengers"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 6,
+		"cost": {
+			"gold": 1350,
+			"sulfur": 1
+		},
+		"speed": 11,
+		"hitPoints": 144,
+		"attack": 19,
+		"defense": 17,
+		"damage": {
+			"min": 17,
+			"max": 23
+		},
+		"doubleWide": false,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"b0_attacks_all_adjacent": {
+				"type": "ATTACKS_ALL_ADJACENT",
+				"val": 0
+			},
+			"b1_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyAvengerFalcon/battle.json",
+			"map": "aom/egy/aomEgyAvengerFalcon/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyAvengerFalcon/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyAvengerFalcon/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyAvengerFalcon/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyAvengerFalcon/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyAvengerBlade"
+		],
+		"aiValue": 3002,
+		"fightValue": 2564,
+		"sound": {
+			"attack": "aom/egy/aomEgyAvengerFalcon_attack.ogg",
+			"defend": "aom/egy/aomEgyAvengerFalcon_defend.ogg",
+			"wince": "aom/egy/aomEgyAvengerFalcon_wince.ogg",
+			"killed": "aom/egy/aomEgyAvengerFalcon_killed.ogg",
+			"move": "aom/egy/aomEgyAvengerFalcon_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			}
+		]
+	},
+	"aomEgyRaHorus": {
+		"name": {
+			"singular": "Ra-Horus",
+			"plural": "Ra-Horus"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 7,
+		"cost": {
+			"gold": 3000,
+			"crystal": 1
+		},
+		"speed": 8,
+		"hitPoints": 210,
+		"attack": 24,
+		"defense": 20,
+		"damage": {
+			"min": 34,
+			"max": 46
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_mind_immunity": {
+				"type": "MIND_IMMUNITY",
+				"val": 0
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgySplash",
+				"val": 30,
+				"description": "{Sun Disk}\nAfter attacking, enemies\nnext to the target take 30%\nsplash",
+				"icon": "aom/egy/abicons/sunDisk.png",
+				"addInfo": {
+					"log": 3
+				}
+			},
+			"b2_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyRaHorus/battle.json",
+			"map": "aom/egy/aomEgyRaHorus/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyRaHorus/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyRaHorus/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyRaHorus/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyRaHorus/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyRaHorusNoon",
+			"aomEgyRaHorusDusk"
+		],
+		"aiValue": 5186,
+		"fightValue": 3822,
+		"sound": {
+			"attack": "aom/egy/aomEgyRaHorus_attack.ogg",
+			"defend": "aom/egy/aomEgyRaHorus_defend.ogg",
+			"wince": "aom/egy/aomEgyRaHorus_wince.ogg",
+			"killed": "aom/egy/aomEgyRaHorus_killed.ogg",
+			"move": "aom/egy/aomEgyRaHorus_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "FEARFUL",
+					"valueType": "AT_MOST",
+					"val": 0,
+					"description": "{Fearless}\nImmune to fear"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"aomEgyRaHorusNoon": {
+		"name": {
+			"singular": "Noon Ra-Horus",
+			"plural": "Noon Ra-Horus"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 7,
+		"cost": {
+			"gold": 5000,
+			"crystal": 3
+		},
+		"speed": 9,
+		"hitPoints": 300,
+		"attack": 30,
+		"defense": 24,
+		"damage": {
+			"min": 44,
+			"max": 60
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_mind_immunity": {
+				"type": "MIND_IMMUNITY",
+				"val": 0
+			},
+			"b1_no_melee_penalty": {
+				"type": "NO_MELEE_PENALTY",
+				"val": 0
+			},
+			"sunDisk": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgySplash",
+				"val": 30,
+				"description": "{Sun Disk}\nAfter attacking, enemies\nnext to the target take 30%\nsplash",
+				"icon": "aom/egy/abicons/sunDisk.png",
+				"addInfo": {
+					"log": 3
+				}
+			},
+			"b2_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyRaHorusNoon/battle.json",
+			"map": "aom/egy/aomEgyRaHorusNoon/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyRaHorusNoon/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyRaHorusNoon/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyRaHorusNoon/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyRaHorusNoon/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 17,
+				"projectile": "aom/egy/missile/egbeam.json",
+				"offset": {
+					"upperX": 41,
+					"upperY": -86,
+					"middleX": 134,
+					"middleY": -48,
+					"lowerX": 38,
+					"lowerY": -10
+				}
+			}
+		},
+		"shots": 12,
+		"upgrades": [
+			"aomEgyRaHorusDusk"
+		],
+		"aiValue": 10654,
+		"fightValue": 7853,
+		"sound": {
+			"attack": "aom/egy/aomEgyRaHorusNoon_attack.ogg",
+			"defend": "aom/egy/aomEgyRaHorusNoon_defend.ogg",
+			"wince": "aom/egy/aomEgyRaHorusNoon_wince.ogg",
+			"killed": "aom/egy/aomEgyRaHorusNoon_killed.ogg",
+			"move": "aom/egy/aomEgyRaHorusNoon_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"aomEgyRaHorusDusk": {
+		"name": {
+			"singular": "Dusk Ra-Horus",
+			"plural": "Dusk Ra-Horus"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 7,
+		"cost": {
+			"gold": 5000,
+			"crystal": 3
+		},
+		"speed": 8,
+		"hitPoints": 335,
+		"attack": 28,
+		"defense": 28,
+		"damage": {
+			"min": 40,
+			"max": 55
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_mind_immunity": {
+				"type": "MIND_IMMUNITY",
+				"val": 0
+			},
+			"b1_spell_school_immunity": {
+				"type": "SPELL_SCHOOL_IMMUNITY",
+				"val": 0,
+				"subtype": "fire"
+			},
+			"b2_unlimited_retaliations": {
+				"type": "UNLIMITED_RETALIATIONS",
+				"val": 0
+			},
+			"sunDisk": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgySplash",
+				"val": 30,
+				"description": "{Sun Disk}\nAfter attacking, enemies\nnext to the target take 30%\nsplash",
+				"icon": "aom/egy/abicons/sunDisk.png",
+				"addInfo": {
+					"log": 3
+				}
+			},
+			"b3_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyRaHorusDusk/battle.json",
+			"map": "aom/egy/aomEgyRaHorusDusk/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyRaHorusDusk/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyRaHorusDusk/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyRaHorusDusk/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyRaHorusDusk/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"upgrades": [
+			"aomEgyRaHorusNoon"
+		],
+		"aiValue": 11247,
+		"fightValue": 8289,
+		"sound": {
+			"attack": "aom/egy/aomEgyRaHorusDusk_attack.ogg",
+			"defend": "aom/egy/aomEgyRaHorusDusk_defend.ogg",
+			"wince": "aom/egy/aomEgyRaHorusDusk_wince.ogg",
+			"killed": "aom/egy/aomEgyRaHorusDusk_killed.ogg",
+			"move": "aom/egy/aomEgyRaHorusDusk_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "FEARFUL",
+					"valueType": "AT_MOST",
+					"val": 0,
+					"description": "{Fearless}\nImmune to fear"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"aomEgyMercenary": {
+		"name": {
+			"singular": "Mercenary",
+			"plural": "Mercenaries"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 1,
+		"cost": {
+			"gold": 110
+		},
+		"speed": 5,
+		"hitPoints": 13,
+		"attack": 7,
+		"defense": 4,
+		"damage": {
+			"min": 2,
+			"max": 5
+		},
+		"doubleWide": false,
+		"growth": 14,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_charge_immunity": {
+				"type": "CHARGE_IMMUNITY",
+				"val": 0
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyMercenary/battle.json",
+			"map": "aom/egy/aomEgyMercenary/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyMercenary/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyMercenary/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyMercenary/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyMercenary/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 147,
+		"fightValue": 147,
+		"sound": {
+			"attack": "aom/egy/aomEgyMercenary_attack.ogg",
+			"defend": "aom/egy/aomEgyMercenary_defend.ogg",
+			"wince": "aom/egy/aomEgyMercenary_wince.ogg",
+			"killed": "aom/egy/aomEgyMercenary_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyHyenaOfSet": {
+		"name": {
+			"singular": "Hyena of Set",
+			"plural": "Hyenas of Set"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 1,
+		"cost": {
+			"gold": 85
+		},
+		"speed": 7,
+		"hitPoints": 10,
+		"attack": 6,
+		"defense": 3,
+		"damage": {
+			"min": 2,
+			"max": 4
+		},
+		"doubleWide": false,
+		"growth": 14,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {},
+		"graphics": {
+			"animation": "aom/egy/aomEgyHyenaOfSet/battle.json",
+			"map": "aom/egy/aomEgyHyenaOfSet/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyHyenaOfSet/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyHyenaOfSet/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyHyenaOfSet/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyHyenaOfSet/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 124,
+		"fightValue": 124,
+		"sound": {
+			"attack": "aom/egy/aomEgyHyenaOfSet_attack.ogg",
+			"defend": "aom/egy/aomEgyHyenaOfSet_defend.ogg",
+			"wince": "aom/egy/aomEgyHyenaOfSet_wince.ogg",
+			"killed": "aom/egy/aomEgyHyenaOfSet_killed.ogg",
+			"move": "aom/egy/aomEgyHyenaOfSet_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyCamelRider": {
+		"name": {
+			"singular": "Camel Rider",
+			"plural": "Camel Riders"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 2,
+		"cost": {
+			"gold": 200
+		},
+		"speed": 10,
+		"hitPoints": 18,
+		"attack": 8,
+		"defense": 5,
+		"damage": {
+			"min": 3,
+			"max": 6
+		},
+		"doubleWide": true,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_hates_trait": {
+				"type": "HATES_TRAIT",
+				"val": 50,
+				"subtype": "SHOOTER"
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyFear",
+				"val": 2,
+				"description": "{Camel Fear}\nHorses fear camels: adjacent\nenemy cavalry -2 attack",
+				"icon": "aom/egy/abicons/camel.png"
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "blackKnight",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyCamelRider/battle.json",
+			"map": "aom/egy/aomEgyCamelRider/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyCamelRider/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyCamelRider/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyCamelRider/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyCamelRider/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 310,
+		"fightValue": 282,
+		"sound": {
+			"attack": "aom/egy/aomEgyCamelRider_attack.ogg",
+			"defend": "aom/egy/aomEgyCamelRider_defend.ogg",
+			"wince": "aom/egy/aomEgyCamelRider_wince.ogg",
+			"killed": "aom/egy/aomEgyCamelRider_killed.ogg",
+			"move": "aom/egy/aomEgyCamelRider_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyMercCavalry": {
+		"name": {
+			"singular": "Mercenary Cavalry",
+			"plural": "Mercenary Cavalry"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 2,
+		"cost": {
+			"gold": 210
+		},
+		"speed": 8,
+		"hitPoints": 20,
+		"attack": 8,
+		"defense": 6,
+		"damage": {
+			"min": 3,
+			"max": 6
+		},
+		"doubleWide": true,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_jousting": {
+				"type": "JOUSTING",
+				"val": 5
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "blackKnight",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyMercCavalry/battle.json",
+			"map": "aom/egy/aomEgyMercCavalry/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyMercCavalry/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyMercCavalry/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyMercCavalry/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyMercCavalry/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 289,
+		"fightValue": 263,
+		"sound": {
+			"attack": "aom/egy/aomEgyMercCavalry_attack.ogg",
+			"defend": "aom/egy/aomEgyMercCavalry_defend.ogg",
+			"wince": "aom/egy/aomEgyMercCavalry_wince.ogg",
+			"killed": "aom/egy/aomEgyMercCavalry_killed.ogg",
+			"move": "aom/egy/aomEgyMercCavalry_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyMinion": {
+		"name": {
+			"singular": "Minion",
+			"plural": "Minions"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 2,
+		"cost": {
+			"gold": 140
+		},
+		"speed": 6,
+		"hitPoints": 26,
+		"attack": 8,
+		"defense": 5,
+		"damage": {
+			"min": 3,
+			"max": 7
+		},
+		"doubleWide": false,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_undead": {
+				"type": "UNDEAD",
+				"val": 0
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyRot",
+				"val": 10,
+				"description": "{Rot}\nLoses 10% of current health\nat the start of each round",
+				"icon": "aom/egy/abicons/rot.png"
+			},
+			"b2_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyMinion/battle.json",
+			"map": "aom/egy/aomEgyMinion/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyMinion/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyMinion/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyMinion/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyMinion/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 200,
+		"fightValue": 182,
+		"sound": {
+			"attack": "aom/egy/aomEgyMinion_attack.ogg",
+			"defend": "aom/egy/aomEgyMinion_defend.ogg",
+			"wince": "aom/egy/aomEgyMinion_wince.ogg",
+			"killed": "aom/egy/aomEgyMinion_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"special": true,
+		"excludeFromRandomization": true
+	},
+	"aomEgyChariotArcher": {
+		"name": {
+			"singular": "Chariot Archer",
+			"plural": "Chariot Archers"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 3,
+		"cost": {
+			"gold": 360
+		},
+		"speed": 8,
+		"hitPoints": 26,
+		"attack": 10,
+		"defense": 6,
+		"damage": {
+			"min": 5,
+			"max": 8
+		},
+		"doubleWide": true,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_no_melee_penalty": {
+				"type": "NO_MELEE_PENALTY",
+				"val": 0
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyChariotArcher/battle.json",
+			"map": "aom/egy/aomEgyChariotArcher/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyChariotArcher/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyChariotArcher/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyChariotArcher/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyChariotArcher/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 6,
+				"projectile": "aom/egy/missile/egarrowC.json",
+				"offset": {
+					"upperX": 24,
+					"upperY": -51,
+					"middleX": 4,
+					"middleY": -54,
+					"lowerX": 11,
+					"lowerY": -61
+				}
+			}
+		},
+		"shots": 12,
+		"aiValue": 554,
+		"fightValue": 459,
+		"sound": {
+			"attack": "aom/egy/aomEgyChariotArcher_attack.ogg",
+			"shoot": "aom/egy/aomEgyChariotArcher_shoot.ogg",
+			"defend": "aom/egy/aomEgyChariotArcher_defend.ogg",
+			"wince": "aom/egy/aomEgyChariotArcher_wince.ogg",
+			"killed": "aom/egy/aomEgyChariotArcher_killed.ogg",
+			"move": "aom/egy/aomEgyChariotArcher_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"aomEgySphinx": {
+		"name": {
+			"singular": "Sphinx",
+			"plural": "Sphinxes"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 3,
+		"cost": {
+			"gold": 350
+		},
+		"speed": 8,
+		"hitPoints": 34,
+		"attack": 10,
+		"defense": 9,
+		"damage": {
+			"min": 6,
+			"max": 9
+		},
+		"doubleWide": true,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_attacks_all_adjacent": {
+				"type": "ATTACKS_ALL_ADJACENT",
+				"val": 0
+			},
+			"b1_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgySphinx/battle.json",
+			"map": "aom/egy/aomEgySphinx/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgySphinx/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgySphinx/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgySphinx/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgySphinx/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 548,
+		"fightValue": 454,
+		"sound": {
+			"attack": "aom/egy/aomEgySphinx_attack.ogg",
+			"defend": "aom/egy/aomEgySphinx_defend.ogg",
+			"wince": "aom/egy/aomEgySphinx_wince.ogg",
+			"killed": "aom/egy/aomEgySphinx_killed.ogg",
+			"move": "aom/egy/aomEgySphinx_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyCrocodileOfSet": {
+		"name": {
+			"singular": "Crocodile of Set",
+			"plural": "Crocodiles of Set"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 3,
+		"cost": {
+			"gold": 300
+		},
+		"speed": 6,
+		"hitPoints": 41,
+		"attack": 12,
+		"defense": 7,
+		"damage": {
+			"min": 7,
+			"max": 10
+		},
+		"doubleWide": true,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {},
+		"graphics": {
+			"animation": "aom/egy/aomEgyCrocodileOfSet/battle.json",
+			"map": "aom/egy/aomEgyCrocodileOfSet/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyCrocodileOfSet/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyCrocodileOfSet/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyCrocodileOfSet/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyCrocodileOfSet/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 509,
+		"fightValue": 421,
+		"sound": {
+			"attack": "aom/egy/aomEgyCrocodileOfSet_attack.ogg",
+			"defend": "aom/egy/aomEgyCrocodileOfSet_defend.ogg",
+			"wince": "aom/egy/aomEgyCrocodileOfSet_wince.ogg",
+			"killed": "aom/egy/aomEgyCrocodileOfSet_killed.ogg",
+			"move": "aom/egy/aomEgyCrocodileOfSet_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyPetsuchos": {
+		"name": {
+			"singular": "Petsuchos",
+			"plural": "Petsuchoi"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 4,
+		"cost": {
+			"gold": 470
+		},
+		"speed": 5,
+		"hitPoints": 48,
+		"attack": 12,
+		"defense": 8,
+		"damage": {
+			"min": 7,
+			"max": 10
+		},
+		"doubleWide": true,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_enemy_defence_reduction": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 30,
+				"stacking": "aomEgyPetsuchosExpEnemyDefenceReduction"
+			},
+			"b1_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyPetsuchos/battle.json",
+			"map": "aom/egy/aomEgyPetsuchos/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyPetsuchos/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyPetsuchos/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyPetsuchos/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyPetsuchos/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 9,
+				"projectile": "aom/egy/missile/egbeam.json",
+				"offset": {
+					"upperX": 25,
+					"upperY": -39,
+					"middleX": 51,
+					"middleY": -29,
+					"lowerX": 26,
+					"lowerY": -18
+				}
+			}
+		},
+		"shots": 12,
+		"aiValue": 797,
+		"fightValue": 664,
+		"sound": {
+			"attack": "aom/egy/aomEgyPetsuchos_attack.ogg",
+			"shoot": "aom/egy/aomEgyPetsuchos_shoot.ogg",
+			"defend": "aom/egy/aomEgyPetsuchos_defend.ogg",
+			"wince": "aom/egy/aomEgyPetsuchos_wince.ogg",
+			"killed": "aom/egy/aomEgyPetsuchos_killed.ogg",
+			"move": "aom/egy/aomEgyPetsuchos_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION",
+					"stacking": "aomEgyPetsuchosExpEnemyDefenceReduction"
+				},
+				"values": [
+					32,
+					34,
+					36,
+					38,
+					40,
+					42,
+					44,
+					46,
+					48,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"aomEgyHippoOfSet": {
+		"name": {
+			"singular": "Hippo of Set",
+			"plural": "Hippos of Set"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 4,
+		"cost": {
+			"gold": 420
+		},
+		"speed": 5,
+		"hitPoints": 76,
+		"attack": 11,
+		"defense": 11,
+		"damage": {
+			"min": 8,
+			"max": 11
+		},
+		"doubleWide": true,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {},
+		"graphics": {
+			"animation": "aom/egy/aomEgyHippoOfSet/battle.json",
+			"map": "aom/egy/aomEgyHippoOfSet/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyHippoOfSet/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyHippoOfSet/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyHippoOfSet/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyHippoOfSet/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 798,
+		"fightValue": 665,
+		"sound": {
+			"attack": "aom/egy/aomEgyHippoOfSet_attack.ogg",
+			"defend": "aom/egy/aomEgyHippoOfSet_defend.ogg",
+			"wince": "aom/egy/aomEgyHippoOfSet_wince.ogg",
+			"killed": "aom/egy/aomEgyHippoOfSet_killed.ogg",
+			"move": "aom/egy/aomEgyHippoOfSet_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyMummy": {
+		"name": {
+			"singular": "Mummy",
+			"plural": "Mummies"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 780
+		},
+		"speed": 5,
+		"hitPoints": 80,
+		"attack": 16,
+		"defense": 12,
+		"damage": {
+			"min": 13,
+			"max": 19
+		},
+		"doubleWide": false,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_undead": {
+				"type": "UNDEAD",
+				"val": 0
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyCurse",
+				"val": 20,
+				"description": "{Curse of the Mummy}\n20% of the living it kills\nrise as Minions",
+				"icon": "aom/egy/abicons/curse.png"
+			},
+			"b2_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyMummy/battle.json",
+			"map": "aom/egy/aomEgyMummy/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyMummy/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyMummy/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyMummy/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyMummy/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 5,
+				"projectile": "aom/egy/missile/egflies3.json",
+				"offset": {
+					"upperX": -23,
+					"upperY": -52,
+					"middleX": -4,
+					"middleY": -60,
+					"lowerX": 21,
+					"lowerY": -55
+				}
+			}
+		},
+		"shots": 10,
+		"aiValue": 1427,
+		"fightValue": 1393,
+		"sound": {
+			"attack": "aom/egy/aomEgyMummy_attack.ogg",
+			"shoot": "aom/egy/aomEgyMummy_shoot.ogg",
+			"defend": "aom/egy/aomEgyMummy_defend.ogg",
+			"wince": "aom/egy/aomEgyMummy_wince.ogg",
+			"killed": "aom/egy/aomEgyMummy_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"aomEgyWarElephant": {
+		"name": {
+			"singular": "War Elephant",
+			"plural": "War Elephants"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 760
+		},
+		"speed": 4,
+		"hitPoints": 105,
+		"attack": 16,
+		"defense": 14,
+		"damage": {
+			"min": 16,
+			"max": 22
+		},
+		"doubleWide": true,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_jousting": {
+				"type": "JOUSTING",
+				"val": 5
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgySplash",
+				"val": 30,
+				"description": "{Trample}\nAfter attacking, enemies\nnext to the target take 30%\nsplash",
+				"icon": "aom/egy/abicons/trample.png",
+				"addInfo": {
+					"log": 4
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyWarElephant/battle.json",
+			"map": "aom/egy/aomEgyWarElephant/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyWarElephant/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyWarElephant/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyWarElephant/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyWarElephant/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 1251,
+		"fightValue": 1221,
+		"sound": {
+			"attack": "aom/egy/aomEgyWarElephant_attack.ogg",
+			"defend": "aom/egy/aomEgyWarElephant_defend.ogg",
+			"wince": "aom/egy/aomEgyWarElephant_wince.ogg",
+			"killed": "aom/egy/aomEgyWarElephant_killed.ogg",
+			"move": "aom/egy/aomEgyWarElephant_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyRhinoOfSet": {
+		"name": {
+			"singular": "Rhino of Set",
+			"plural": "Rhinos of Set"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 750
+		},
+		"speed": 7,
+		"hitPoints": 78,
+		"attack": 16,
+		"defense": 10,
+		"damage": {
+			"min": 13,
+			"max": 18
+		},
+		"doubleWide": true,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_jousting": {
+				"type": "JOUSTING",
+				"val": 8
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyRhinoOfSet/battle.json",
+			"map": "aom/egy/aomEgyRhinoOfSet/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyRhinoOfSet/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyRhinoOfSet/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyRhinoOfSet/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyRhinoOfSet/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 1328,
+		"fightValue": 1296,
+		"sound": {
+			"attack": "aom/egy/aomEgyRhinoOfSet_attack.ogg",
+			"defend": "aom/egy/aomEgyRhinoOfSet_defend.ogg",
+			"wince": "aom/egy/aomEgyRhinoOfSet_wince.ogg",
+			"killed": "aom/egy/aomEgyRhinoOfSet_killed.ogg",
+			"move": "aom/egy/aomEgyRhinoOfSet_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyPhoenix": {
+		"name": {
+			"singular": "Phoenix",
+			"plural": "Phoenixes"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 6,
+		"cost": {
+			"gold": 1500
+		},
+		"speed": 12,
+		"hitPoints": 135,
+		"attack": 18,
+		"defense": 14,
+		"damage": {
+			"min": 20,
+			"max": 26
+		},
+		"doubleWide": true,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"b0_two_hex_attack_breath": {
+				"type": "TWO_HEX_ATTACK_BREATH",
+				"val": 0
+			},
+			"b1_spell_school_immunity": {
+				"type": "SPELL_SCHOOL_IMMUNITY",
+				"val": 0,
+				"subtype": "fire"
+			},
+			"b2_rebirth": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "rebirth",
+				"val": 50,
+				"description": "{Rebirth}\nRises once when destroyed,\nat half its number",
+				"icon": "aom/egy/abicons/rebirth.png"
+			},
+			"b3_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyPhoenix/battle.json",
+			"map": "aom/egy/aomEgyPhoenix/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyPhoenix/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyPhoenix/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyPhoenix/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyPhoenix/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 2927,
+		"fightValue": 2500,
+		"sound": {
+			"attack": "aom/egy/aomEgyPhoenix_attack.ogg",
+			"defend": "aom/egy/aomEgyPhoenix_defend.ogg",
+			"wince": "aom/egy/aomEgyPhoenix_wince.ogg",
+			"killed": "aom/egy/aomEgyPhoenix_killed.ogg",
+			"move": "aom/egy/aomEgyPhoenix_move.ogg"
+		},
+		"special": true,
+		"excludeFromRandomization": true
+	},
+	"aomEgyElephantOfSet": {
+		"name": {
+			"singular": "Elephant of Set",
+			"plural": "Elephants of Set"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 6,
+		"cost": {
+			"gold": 1400
+		},
+		"speed": 5,
+		"hitPoints": 170,
+		"attack": 17,
+		"defense": 15,
+		"damage": {
+			"min": 20,
+			"max": 27
+		},
+		"doubleWide": true,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {},
+		"graphics": {
+			"animation": "aom/egy/aomEgyElephantOfSet/battle.json",
+			"map": "aom/egy/aomEgyElephantOfSet/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyElephantOfSet/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyElephantOfSet/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyElephantOfSet/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyElephantOfSet/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 2316,
+		"fightValue": 1978,
+		"sound": {
+			"attack": "aom/egy/aomEgyElephantOfSet_attack.ogg",
+			"defend": "aom/egy/aomEgyElephantOfSet_defend.ogg",
+			"wince": "aom/egy/aomEgyElephantOfSet_wince.ogg",
+			"killed": "aom/egy/aomEgyElephantOfSet_killed.ogg",
+			"move": "aom/egy/aomEgyElephantOfSet_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			}
+		]
+	},
+	"aomEgyWarTurtle": {
+		"name": {
+			"singular": "War Turtle",
+			"plural": "War Turtles"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 6,
+		"cost": {
+			"gold": 1450
+		},
+		"speed": 4,
+		"hitPoints": 175,
+		"attack": 15,
+		"defense": 19,
+		"damage": {
+			"min": 18,
+			"max": 24
+		},
+		"doubleWide": true,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_additional_retaliation": {
+				"type": "ADDITIONAL_RETALIATION",
+				"val": 1
+			},
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyWarTurtle/battle.json",
+			"map": "aom/egy/aomEgyWarTurtle/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyWarTurtle/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyWarTurtle/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyWarTurtle/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyWarTurtle/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 2751,
+		"fightValue": 2349,
+		"sound": {
+			"attack": "aom/egy/aomEgyWarTurtle_attack.ogg",
+			"defend": "aom/egy/aomEgyWarTurtle_defend.ogg",
+			"wince": "aom/egy/aomEgyWarTurtle_wince.ogg",
+			"killed": "aom/egy/aomEgyWarTurtle_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			}
+		]
+	},
+	"aomEgyLeviathan": {
+		"name": {
+			"singular": "Leviathan",
+			"plural": "Leviathans"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 7,
+		"cost": {
+			"gold": 4000,
+			"crystal": 2
+		},
+		"speed": 7,
+		"hitPoints": 380,
+		"attack": 28,
+		"defense": 26,
+		"damage": {
+			"min": 40,
+			"max": 55
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_attacks_all_adjacent": {
+				"type": "ATTACKS_ALL_ADJACENT",
+				"val": 0
+			},
+			"b1_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "boneDragon",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyLeviathan/battle.json",
+			"map": "aom/egy/aomEgyLeviathan/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyLeviathan/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyLeviathan/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyLeviathan/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyLeviathan/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 8236,
+		"fightValue": 6070,
+		"sound": {
+			"attack": "aom/egy/aomEgyLeviathan_attack.ogg",
+			"defend": "aom/egy/aomEgyLeviathan_defend.ogg",
+			"wince": "aom/egy/aomEgyLeviathan_wince.ogg",
+			"killed": "aom/egy/aomEgyLeviathan_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "FEARFUL",
+					"valueType": "AT_MOST",
+					"val": 0,
+					"description": "{Fearless}\nImmune to fear"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"aomEgyPharaoh": {
+		"name": {
+			"singular": "Pharaoh's Guard",
+			"plural": "Pharaoh's Guards"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 1,
+		"cost": {
+			"gold": 300
+		},
+		"speed": 6,
+		"hitPoints": 30,
+		"attack": 10,
+		"defense": 9,
+		"damage": {
+			"min": 5,
+			"max": 8
+		},
+		"doubleWide": false,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_hates_trait": {
+				"type": "HATES_TRAIT",
+				"val": 50,
+				"subtype": "AOM_EGY_MYTH",
+				"description": "{God-King}\n+50% damage to myth units",
+				"icon": "aom/egy/abicons/godKing.png"
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyBeasts",
+				"val": 50,
+				"description": "{Beasts of Set}\nRound 1: summons Beasts of\nSet by battlefield terrain",
+				"icon": "aom/egy/abicons/setBeasts.png",
+				"addInfo": {
+					"big": 20
+				}
+			},
+			"b2_aom_egy_terrain": {
+				"type": "AOM_EGY_TERRAIN",
+				"val": 1,
+				"hidden": true,
+				"limiters": [
+					{
+						"type": "CREATURE_TERRAIN_LIMITER",
+						"parameters": [
+							"swamp"
+						]
+					}
+				]
+			},
+			"b3_aom_egy_terrain": {
+				"type": "AOM_EGY_TERRAIN",
+				"val": 1,
+				"hidden": true,
+				"limiters": [
+					{
+						"type": "CREATURE_TERRAIN_LIMITER",
+						"parameters": [
+							"water"
+						]
+					}
+				]
+			},
+			"b4_aom_egy_terrain": {
+				"type": "AOM_EGY_TERRAIN",
+				"val": 2,
+				"hidden": true,
+				"limiters": [
+					{
+						"type": "CREATURE_TERRAIN_LIMITER",
+						"parameters": [
+							"grass"
+						]
+					}
+				]
+			},
+			"b5_aom_egy_terrain": {
+				"type": "AOM_EGY_TERRAIN",
+				"val": 2,
+				"hidden": true,
+				"limiters": [
+					{
+						"type": "CREATURE_TERRAIN_LIMITER",
+						"parameters": [
+							"dirt"
+						]
+					}
+				]
+			},
+			"b6_aom_egy_terrain": {
+				"type": "AOM_EGY_TERRAIN",
+				"val": 2,
+				"hidden": true,
+				"limiters": [
+					{
+						"type": "CREATURE_TERRAIN_LIMITER",
+						"parameters": [
+							"snow"
+						]
+					}
+				]
+			},
+			"b7_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyRevive",
+				"val": 50,
+				"description": "{Son of Osiris}\nWith the Pharaoh Monument,\nreturns once when destroyed",
+				"icon": "aom/egy/abicons/osiris.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyPharaoh/battle.json",
+			"map": "aom/egy/aomEgyPharaoh/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyPharaoh/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyPharaoh/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyPharaoh/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyPharaoh/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 3,
+				"projectile": "aom/egy/missile/egpriest.json",
+				"offset": {
+					"upperX": 22,
+					"upperY": -43,
+					"middleX": 30,
+					"middleY": -28,
+					"lowerX": -12,
+					"lowerY": -23
+				}
+			}
+		},
+		"shots": 12,
+		"aiValue": 597,
+		"fightValue": 597,
+		"sound": {
+			"attack": "aom/egy/aomEgyPharaoh_attack.ogg",
+			"defend": "aom/egy/aomEgyPharaoh_defend.ogg",
+			"wince": "aom/egy/aomEgyPharaoh_wince.ogg",
+			"killed": "aom/egy/aomEgyPharaoh_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		],
+		"excludeFromRandomization": true
+	},
+	"aomEgyPriest": {
+		"name": {
+			"singular": "Temple Priest",
+			"plural": "Temple Priests"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 2,
+		"cost": {
+			"gold": 400
+		},
+		"speed": 6,
+		"hitPoints": 32,
+		"attack": 11,
+		"defense": 10,
+		"damage": {
+			"min": 4,
+			"max": 7
+		},
+		"doubleWide": false,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyRite",
+				"val": 4,
+				"description": "{Rite}\nEach round heals the most\nwounded ally, 4 per priest",
+				"icon": "aom/egy/abicons/rite.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyPriest/battle.json",
+			"map": "aom/egy/aomEgyPriest/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyPriest/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyPriest/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyPriest/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyPriest/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 4,
+				"projectile": "aom/egy/missile/egpriest.json",
+				"offset": {
+					"upperX": 18,
+					"upperY": -57,
+					"middleX": 27,
+					"middleY": -44,
+					"lowerX": -9,
+					"lowerY": -38
+				}
+			}
+		},
+		"shots": 10,
+		"aiValue": 480,
+		"fightValue": 437,
+		"sound": {
+			"attack": "aom/egy/aomEgyPriest_attack.ogg",
+			"defend": "aom/egy/aomEgyPriest_defend.ogg",
+			"wince": "aom/egy/aomEgyPriest_wince.ogg",
+			"killed": "aom/egy/aomEgyPriest_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		],
+		"excludeFromRandomization": true
+	},
+	"aomEgySonOfOsiris": {
+		"name": {
+			"singular": "Son of Osiris",
+			"plural": "Sons of Osiris"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 4,
+		"cost": {
+			"gold": 800
+		},
+		"speed": 7,
+		"hitPoints": 70,
+		"attack": 16,
+		"defense": 15,
+		"damage": {
+			"min": 9,
+			"max": 14
+		},
+		"doubleWide": false,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyChain",
+				"val": 50,
+				"description": "{Chain Lightning}\nAfter shooting, lightning\nhits two more enemies,\nweakening",
+				"icon": "aom/egy/abicons/chain.png",
+				"addInfo": {
+					"jumps": 2
+				}
+			},
+			"b1_hates_trait": {
+				"type": "HATES_TRAIT",
+				"val": 50,
+				"subtype": "AOM_EGY_MYTH",
+				"description": "{God-King}\n+50% damage to myth units",
+				"icon": "aom/egy/abicons/godKing.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgySonOfOsiris/battle.json",
+			"map": "aom/egy/aomEgySonOfOsiris/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgySonOfOsiris/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgySonOfOsiris/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgySonOfOsiris/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgySonOfOsiris/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 16,
+				"projectile": "aom/egy/missile/egosiris.json",
+				"offset": {
+					"upperX": -5,
+					"upperY": -70,
+					"middleX": 42,
+					"middleY": -59,
+					"lowerX": 19,
+					"lowerY": -41
+				}
+			}
+		},
+		"shots": 12,
+		"aiValue": 1417,
+		"fightValue": 1180,
+		"sound": {
+			"attack": "aom/egy/aomEgySonOfOsiris_attack.ogg",
+			"defend": "aom/egy/aomEgySonOfOsiris_defend.ogg",
+			"wince": "aom/egy/aomEgySonOfOsiris_wince.ogg",
+			"killed": "aom/egy/aomEgySonOfOsiris_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"special": true,
+		"excludeFromRandomization": true
+	},
+	"aomEgySiegeTower": {
+		"name": {
+			"singular": "Siege Tower",
+			"plural": "Siege Towers"
+		},
+		"description": "",
+		"faction": "aomEgyptian",
+		"level": 3,
+		"cost": {
+			"gold": 600
+		},
+		"speed": 3,
+		"hitPoints": 120,
+		"attack": 8,
+		"defense": 16,
+		"damage": {
+			"min": 4,
+			"max": 8
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_mechanical": {
+				"type": "MECHANICAL",
+				"val": 0
+			},
+			"b1_no_morale": {
+				"type": "NO_MORALE",
+				"val": 0
+			},
+			"b2_additional_attack": {
+				"type": "ADDITIONAL_ATTACK",
+				"val": 1,
+				"description": "{Double Shot}\nShoots twice",
+				"icon": "aom/egy/abicons/twoArrows.png"
+			},
+			"b3_hates_trait": {
+				"type": "HATES_TRAIT",
+				"val": 100,
+				"subtype": "SIEGE_WEAPON",
+				"description": "{Siege Breaker}\n+100% damage to war machines",
+				"icon": "aom/egy/abicons/antiSiege.png"
+			},
+			"b4_aom_egy_ram": {
+				"type": "AOM_EGY_RAM",
+				"val": 150,
+				"description": "{Wall Breaker}\nIn sieges, next to the walls\nrams gate, walls and towers",
+				"icon": "aom/egy/abicons/ram.png"
+			},
+			"b5_spellcaster": {
+				"type": "SPELLCASTER",
+				"val": 3,
+				"subtype": "aomEgyRamStrike",
+				"hidden": true
+			},
+			"b6_casts": {
+				"type": "CASTS",
+				"val": 99,
+				"hidden": true
+			},
+			"b7_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"val": 1,
+				"subtype": "aomEgyRamAI",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgySiegeTower/battle.json",
+			"map": "aom/egy/aomEgySiegeTower/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgySiegeTower/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgySiegeTower/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgySiegeTower/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgySiegeTower/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 6,
+				"projectile": "aom/egy/missile/egarrowC.json",
+				"offset": {
+					"upperX": 25,
+					"upperY": -84,
+					"middleX": 48,
+					"middleY": -75,
+					"lowerX": 25,
+					"lowerY": -65
+				}
+			}
+		},
+		"shots": 16,
+		"aiValue": 1090,
+		"fightValue": 903,
+		"sound": {
+			"attack": "aom/egy/aomEgySiegeTower_attack.ogg",
+			"shoot": "aom/egy/aomEgySiegeTower_shoot.ogg",
+			"defend": "aom/egy/aomEgySiegeTower_defend.ogg",
+			"wince": "aom/egy/aomEgySiegeTower_wince.ogg",
+			"killed": "aom/egy/aomEgySiegeTower_killed.ogg",
+			"move": "aom/egy/aomEgySiegeTower_move.ogg"
+		},
+		"special": true,
+		"excludeFromRandomization": true
+	},
+	"aomEgySerpent": {
+		"name": {
+			"singular": "Serpent",
+			"plural": "Serpents"
+		},
+		"description": "A venomous snake that Anubis calls out of the sand. Enemies it bites may be poisoned.",
+		"faction": "neutral",
+		"level": 2,
+		"cost": {
+			"gold": 100
+		},
+		"speed": 6,
+		"hitPoints": 12,
+		"attack": 7,
+		"defense": 5,
+		"damage": {
+			"min": 2,
+			"max": 4
+		},
+		"growth": 1,
+		"special": true,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"poison": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "poison",
+				"val": 20,
+				"addInfo": [
+					1,
+					1
+				]
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgySerpent/battle.json",
+			"map": "aom/egy/aomEgySerpent/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgySerpent/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgySerpent/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgySerpent/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgySerpent/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "aom/egy/aomEgySerpent_attack.wav",
+			"defend": "aom/egy/aomEgySerpent_defend.wav",
+			"wince": "aom/egy/aomEgySerpent_wince.wav",
+			"killed": "aom/egy/aomEgySerpent_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"aiValue": 150,
+		"fightValue": 137,
+		"doubleWide": false
+	},
+	"aomEgyWadjet": {
+		"name": {
+			"singular": "Wadjet",
+			"plural": "Wadjets"
+		},
+		"description": "The guardian cobra goddess of Lower Egypt, the sacred serpent on the Pharaoh's crown. She spits venom from afar: struck enemies lose defense and may be poisoned.",
+		"faction": "neutral",
+		"level": 4,
+		"cost": {
+			"gold": 400
+		},
+		"speed": 6,
+		"hitPoints": 30,
+		"attack": 11,
+		"defense": 9,
+		"damage": {
+			"min": 4,
+			"max": 7
+		},
+		"shots": 8,
+		"growth": 1,
+		"special": true,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"venom": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "disruptingRay",
+				"val": 100,
+				"addInfo": [
+					1,
+					1
+				]
+			},
+			"poison": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "poison",
+				"val": 50,
+				"addInfo": [
+					1,
+					1
+				]
+			},
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyWadjet/battle.json",
+			"map": "aom/egy/aomEgyWadjet/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyWadjet/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyWadjet/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyWadjet/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyWadjet/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 7,
+				"projectile": "aom/egy/missile/egwadjet.json",
+				"offset": {
+					"upperX": 1,
+					"upperY": -31,
+					"middleX": 73,
+					"middleY": -19,
+					"lowerX": 9,
+					"lowerY": 1
+				}
+			}
+		},
+		"sound": {
+			"shoot": "aom/egy/aomEgyWadjet_shoot.wav",
+			"attack": "aom/egy/aomEgyWadjet_attack.wav",
+			"defend": "aom/egy/aomEgyWadjet_defend.wav",
+			"wince": "aom/egy/aomEgyWadjet_wince.wav",
+			"killed": "aom/egy/aomEgyWadjet_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"aiValue": 600,
+		"fightValue": 500,
+		"doubleWide": false
+	},
+	"aomEgyLeviathanBoss": {
+		"name": {
+			"singular": "Apep",
+			"plural": "Apep"
+		},
+		"description": "The serpent of chaos, waiting every night at the gates of the Duat to swallow the sun barque. Every night the followers of Ra cut it to pieces, and the next night it lies coiled at the gate again.",
+		"faction": "neutral",
+		"level": 7,
+		"cost": {
+			"gold": 20000
+		},
+		"speed": 7,
+		"hitPoints": 760,
+		"attack": 32,
+		"defense": 30,
+		"damage": {
+			"min": 60,
+			"max": 82
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 1
+		},
+		"abilities": {
+			"b0_attacks_all_adjacent": {
+				"type": "ATTACKS_ALL_ADJACENT",
+				"val": 0
+			},
+			"b1_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"boss_apep": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 30,
+				"description": "{Sun Devourer}\nIgnores 30% of the target's\ndefense",
+				"icon": "aom/egy/abicons/bossScale.png"
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "boneDragon",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyLeviathanBoss/battle.json",
+			"map": "aom/egy/aomEgyLeviathanBoss/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyLeviathanBoss/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyLeviathanBoss/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyLeviathanBoss/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyLeviathanBoss/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"special": true,
+		"excludeFromRandomization": true,
+		"aiValue": 20713,
+		"fightValue": 15265,
+		"sound": {
+			"attack": "aom/egy/aomEgyLeviathan_attack.ogg",
+			"defend": "aom/egy/aomEgyLeviathan_defend.ogg",
+			"wince": "aom/egy/aomEgyLeviathan_wince.ogg",
+			"killed": "aom/egy/aomEgyLeviathan_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		}
+	},
+	"aomEgySphinxBoss": {
+		"name": {
+			"singular": "Sandstorm Sphinx",
+			"plural": "Sandstorm Sphinxes"
+		},
+		"description": "Set left a sphinx in the heart of the sandstorm to guard his shrine. It whirls in the red sand, and most arrows shot at it are blown aside.",
+		"faction": "neutral",
+		"level": 3,
+		"cost": {
+			"gold": 1450
+		},
+		"speed": 9,
+		"hitPoints": 170,
+		"attack": 16,
+		"defense": 15,
+		"damage": {
+			"min": 15,
+			"max": 22
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 1
+		},
+		"abilities": {
+			"b0_attacks_all_adjacent": {
+				"type": "ATTACKS_ALL_ADJACENT",
+				"val": 0
+			},
+			"b1_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"boss_storm": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"val": 50,
+				"subtype": "damageTypeRanged",
+				"description": "{Eye of the Storm}\nTakes half ranged damage",
+				"icon": "aom/egy/abicons/bossSand.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgySphinxBoss/battle.json",
+			"map": "aom/egy/aomEgySphinxBoss/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgySphinxBoss/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgySphinxBoss/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgySphinxBoss/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgySphinxBoss/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"special": true,
+		"excludeFromRandomization": true,
+		"aiValue": 3154,
+		"fightValue": 2612,
+		"sound": {
+			"attack": "aom/egy/aomEgySphinx_attack.ogg",
+			"defend": "aom/egy/aomEgySphinx_defend.ogg",
+			"wince": "aom/egy/aomEgySphinx_wince.ogg",
+			"killed": "aom/egy/aomEgySphinx_killed.ogg",
+			"move": "aom/egy/aomEgySphinx_move.ogg"
+		}
+	},
+	"aomEgyPetsuchosBoss": {
+		"name": {
+			"singular": "Son of Sobek",
+			"plural": "Sons of Sobek"
+		},
+		"description": "A child of the crocodile god Sobek, studded with jewels, lying on a sandbank of the river of the dead. Every night the sun barque runs aground here and has to be dragged across.",
+		"faction": "neutral",
+		"level": 4,
+		"cost": {
+			"gold": 2350
+		},
+		"speed": 6,
+		"hitPoints": 240,
+		"attack": 18,
+		"defense": 14,
+		"damage": {
+			"min": 18,
+			"max": 25
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 1
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_enemy_defence_reduction": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 30
+			},
+			"b1_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"boss_sobek": {
+				"type": "HP_REGENERATION",
+				"val": 100,
+				"description": "{Lord of the Nile}\nRegenerates 100 health each\nround",
+				"icon": "aom/egy/abicons/bossMask.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyPetsuchosBoss/battle.json",
+			"map": "aom/egy/aomEgyPetsuchosBoss/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyPetsuchosBoss/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyPetsuchosBoss/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyPetsuchosBoss/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyPetsuchosBoss/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 9,
+				"projectile": "aom/egy/missile/egbeam.json",
+				"offset": {
+					"upperX": 25,
+					"upperY": -39,
+					"middleX": 51,
+					"middleY": -29,
+					"lowerX": 26,
+					"lowerY": -18
+				}
+			}
+		},
+		"shots": 12,
+		"special": true,
+		"excludeFromRandomization": true,
+		"aiValue": 4587,
+		"fightValue": 3821,
+		"sound": {
+			"attack": "aom/egy/aomEgyPetsuchos_attack.ogg",
+			"shoot": "aom/egy/aomEgyPetsuchos_shoot.ogg",
+			"defend": "aom/egy/aomEgyPetsuchos_defend.ogg",
+			"wince": "aom/egy/aomEgyPetsuchos_wince.ogg",
+			"killed": "aom/egy/aomEgyPetsuchos_killed.ogg",
+			"move": "aom/egy/aomEgyPetsuchos_move.ogg"
+		}
+	},
+	"aomEgyMummyBoss": {
+		"name": {
+			"singular": "Scribe of the Dead",
+			"plural": "Scribes of the Dead"
+		},
+		"description": "The scribe of the Hall of Judgement, who records the weighing of the heart. Thousands of years dead, he still holds the pen; whoever has a heart heavier than the feather is struck from the Book of Life.",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 3900
+		},
+		"speed": 6,
+		"hitPoints": 320,
+		"attack": 23,
+		"defense": 19,
+		"damage": {
+			"min": 26,
+			"max": 38
+		},
+		"doubleWide": false,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 1
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_undead": {
+				"type": "UNDEAD",
+				"val": 0
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgyCurse",
+				"val": 20,
+				"description": "{Curse of the Mummy}\n20% of the living it kills\nrise as Minions",
+				"icon": "aom/egy/abicons/curse.png"
+			},
+			"b2_aom_egy_myth": {
+				"type": "AOM_EGY_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"boss_scale": {
+				"type": "SPELL_AFTER_ATTACK",
+				"val": 25,
+				"addInfo": 3,
+				"subtype": "curse",
+				"description": "{Scales of the Heart}\n25% chance to cast expert\nCurse after attacking",
+				"icon": "aom/egy/abicons/bossFeather.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/egy/aomEgyMummyBoss/battle.json",
+			"map": "aom/egy/aomEgyMummyBoss/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyMummyBoss/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyMummyBoss/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyMummyBoss/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyMummyBoss/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 5,
+				"projectile": "aom/egy/missile/egflies3.json",
+				"offset": {
+					"upperX": -23,
+					"upperY": -52,
+					"middleX": -4,
+					"middleY": -60,
+					"lowerX": 21,
+					"lowerY": -55
+				}
+			}
+		},
+		"shots": 10,
+		"special": true,
+		"excludeFromRandomization": true,
+		"aiValue": 6338,
+		"fightValue": 6186,
+		"sound": {
+			"attack": "aom/egy/aomEgyMummy_attack.ogg",
+			"shoot": "aom/egy/aomEgyMummy_shoot.ogg",
+			"defend": "aom/egy/aomEgyMummy_defend.ogg",
+			"wince": "aom/egy/aomEgyMummy_wince.ogg",
+			"killed": "aom/egy/aomEgyMummy_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		}
+	},
+	"aomEgyCommander": {
+		"name": {
+			"singular": "Harkhuf",
+			"plural": "Harkhuf"
+		},
+		"faction": "aomEgyptian",
+		"level": 0,
+		"special": true,
+		"cost": {
+			"gold": 550
+		},
+		"speed": 6,
+		"hitPoints": 36,
+		"attack": 6,
+		"defense": 4,
+		"damage": {
+			"min": 8,
+			"max": 12
+		},
+		"shots": 24,
+		"doubleWide": true,
+		"fightValue": 820,
+		"aiValue": 880,
+		"growth": 1,
+		"description": "The Pharaoh's caravan master, a commander who marches with the hero. He rides a heavily loaded camel and shoots from its back, handing out supplies to the archers on the way; in quicksand he can wake the giant serpents that move under the sand.",
+		"graphics": {
+			"animation": "aom/egy/aomEgyCommander/battle.json",
+			"iconLarge": "aom/egy/aomEgyCommander/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyCommander/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 6,
+				"projectile": "aom/egy/missile/egarrowC.json",
+				"offset": {
+					"upperX": 5,
+					"upperY": -105,
+					"middleX": 58,
+					"middleY": -98,
+					"lowerX": 48,
+					"lowerY": -79
+				}
+			}
+		},
+		"sound": {
+			"attack": "aom/egy/aomEgyCamelRider_attack.ogg",
+			"defend": "aom/egy/aomEgyCamelRider_defend.ogg",
+			"wince": "aom/egy/aomEgyCamelRider_wince.ogg",
+			"killed": "aom/egy/aomEgyCamelRider_killed.ogg",
+			"move": "aom/egy/aomEgyCamelRider_move.ogg",
+			"shoot": "aom/egy/aomEgyChariotArcher_shoot.ogg"
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"castsAmount": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"spellpower": {
+				"type": "CREATURE_SPELL_POWER",
+				"val": 100
+			},
+			"canCast": {
+				"type": "SPELLCASTER",
+				"subtype": "precision",
+				"val": 3
+			},
+			"supply": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomEgySupply",
+				"val": 10,
+				"description": "{Caravan Supply}\nEach round refills the\narchers lowest on ammo,\nheals 10%",
+				"icon": "aom/egy/abicons/cmdSupply.png"
+			}
+		}
+	}
+}

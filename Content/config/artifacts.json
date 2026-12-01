@@ -1,0 +1,465 @@
+{
+	"aomEgyRelicScale": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 3000,
+		"text": {
+			"name": "Scale of Apep",
+			"description": "{Scale of Apep}\n\nA token from the Gate of Apep in the Duat, with no power of its own. Offer it at the Villager Monument of an Egyptian town (the artifact is taken) and the kingdom gains for good: Egyptian troops +1 Defense.\nWith all four tokens offered, the Four Gates of the Duat are passed: the two level 5 dwellings (Roc and Scarab) of every Egyptian town +1 growth per week, and heroes of the Egyptian classes learn {Uraeus}.",
+			"event": "Under the shed skin at the Gate of Apep lies a black scale, still cold to the touch. You wrap it up, so that the priests of the Villager Monument will know someone has passed this gate."
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyRelicScale.png",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyRelicScale.png",
+			"map": "aom/egy/artifacts/map/aomEgyRelicScale.json"
+		}
+	},
+	"aomEgyRelicSand": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 3000,
+		"text": {
+			"name": "Heart of the Sandstorm",
+			"description": "{Heart of the Sandstorm}\n\nA token from Set's Sandstorm in the Duat, with no power of its own. Offer it at the Villager Monument of an Egyptian town (the artifact is taken) and the kingdom gains for good: Egyptian troops +1 Speed.\nWith all four tokens offered, the Four Gates of the Duat are passed: the two level 5 dwellings (Roc and Scarab) of every Egyptian town +1 growth per week, and heroes of the Egyptian classes learn {Uraeus}.",
+			"event": "Set's statue holds a glass orb in its palm, the red sand inside whirling without rest. You take it from the statue's hand, and the storm dies down."
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyRelicSand.png",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyRelicSand.png",
+			"map": "aom/egy/artifacts/map/aomEgyRelicSand.json"
+		}
+	},
+	"aomEgyRelicMask": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 3000,
+		"text": {
+			"name": "Mask of Sokar",
+			"description": "{Mask of Sokar}\n\nA token from Sokar's Sandbank in the Duat, with no power of its own. Offer it at the Villager Monument of an Egyptian town (the artifact is taken) and the kingdom gains for good: Egyptian troops +10% ranged damage.\nWith all four tokens offered, the Four Gates of the Duat are passed: the two level 5 dwellings (Roc and Scarab) of every Egyptian town +1 growth per week, and heroes of the Egyptian classes learn {Uraeus}.",
+			"event": "A golden falcon mask rests in a stone niche at the end of the sandbank, the water of the river of the dead glinting in its eyes. You lift it out with both hands."
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyRelicMask.png",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyRelicMask.png",
+			"map": "aom/egy/artifacts/map/aomEgyRelicMask.json"
+		}
+	},
+	"aomEgyRelicFeather": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 3000,
+		"text": {
+			"name": "Feather of Maat",
+			"description": "{Feather of Maat}\n\nA token from the Hall of Judgement in the Duat, with no power of its own. Offer it at the Villager Monument of an Egyptian town (the artifact is taken) and the kingdom gains for good: Egyptian troops +1 Attack.\nWith all four tokens offered, the Four Gates of the Duat are passed: the two level 5 dwellings (Roc and Scarab) of every Egyptian town +1 growth per week, and heroes of the Egyptian classes learn {Uraeus}.",
+			"event": "The scales of the Hall of Judgement come to rest at last, leaving a pure white feather in the pan. You pick it up, and the whispers around you fall silent."
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyRelicFeather.png",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyRelicFeather.png",
+			"map": "aom/egy/artifacts/map/aomEgyRelicFeather.json"
+		}
+	},
+	"aomEgyAnkhOfRa": {
+		"text": {
+			"name": "Ankh of Ra",
+			"description": "{Ankh of Ra}\n\n+2 Spell Power, +2 Knowledge.\n\nPart of the Treasury of the Pharaoh.",
+			"event": "A golden ankh topped with a tiny sun. It is warm in the hand, as if the breath of Ra still clung to it."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "NECK",
+		"class": "MAJOR",
+		"value": 8000,
+		"bonuses": {
+			"power": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "spellpower"
+			},
+			"knowledge": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "knowledge"
+			}
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyAnkhOfRa.png",
+			"map": "aom/egy/artifacts/map/aomEgyAnkhOfRa.json",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyAnkhOfRa.png"
+		}
+	},
+	"aomEgyEyeOfHorus": {
+		"text": {
+			"name": "Eye of Horus",
+			"description": "{Eye of Horus}\n\nYour troops +1 Luck; the hero's sight +2.\n\nPart of the Treasury of the Pharaoh.",
+			"event": "A gold and lapis amulet in the shape of the eye of Horus. The legend says Set tore this eye out and it was healed, and since then it sees everything."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "HEAD",
+		"class": "MAJOR",
+		"value": 7000,
+		"bonuses": {
+			"luck": {
+				"type": "LUCK",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			},
+			"sight": {
+				"type": "SIGHT_RADIUS",
+				"val": 2,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyEyeOfHorus.png",
+			"map": "aom/egy/artifacts/map/aomEgyEyeOfHorus.json",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyEyeOfHorus.png"
+		}
+	},
+	"aomEgySistrumOfBast": {
+		"text": {
+			"name": "Sistrum of Bast",
+			"description": "{Sistrum of Bast}\n\nYour troops +1 Morale.\n\nPart of the Treasury of the Pharaoh.",
+			"event": "A bronze sistrum with a cat crouched on the handle. Shake it and the plates rustle; at the festivals of Bast everyone dances to it."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 5000,
+		"bonuses": {
+			"morale": {
+				"type": "MORALE",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgySistrumOfBast.png",
+			"map": "aom/egy/artifacts/map/aomEgySistrumOfBast.json",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgySistrumOfBast.png"
+		}
+	},
+	"aomEgyCanopicJar": {
+		"text": {
+			"name": "Canopic Jar of Imsety",
+			"description": "{Canopic Jar of Imsety}\n\n+2 Defense; your level 1-2 troops +3 health.\n\nPart of the Treasury of the Pharaoh.",
+			"event": "An alabaster jar with a human-headed lid. Imsety, son of Horus, guards it; it holds the liver of the dead, so that they keep their strength in the afterlife."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MAJOR",
+		"value": 7000,
+		"bonuses": {
+			"defence": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence"
+			},
+			"hp": {
+				"type": "STACK_HEALTH",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"limiters": [
+					{
+						"type": "CREATURE_LEVEL_LIMITER",
+						"minLevel": 1,
+						"maxLevel": 3
+					}
+				]
+			}
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyCanopicJar.png",
+			"map": "aom/egy/artifacts/map/aomEgyCanopicJar.json",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyCanopicJar.png"
+		}
+	},
+	"aomEgyKhopesh": {
+		"text": {
+			"name": "Khopesh of Horus",
+			"description": "{Khopesh of Horus}\n\n+3 Attack; your troops +10% melee damage.\n\nPart of the Treasury of the Pharaoh.",
+			"event": "A bronze sword curved like a sickle, its hilt ending in a falcon head. With it Horus fought Set for eighty years."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "RIGHT_HAND",
+		"class": "MAJOR",
+		"value": 9000,
+		"bonuses": {
+			"attack": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"subtype": "attack"
+			},
+			"melee": {
+				"type": "PERCENTAGE_DAMAGE_BOOST",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeMelee"
+			}
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyKhopesh.png",
+			"map": "aom/egy/artifacts/map/aomEgyKhopesh.json",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyKhopesh.png"
+		}
+	},
+	"aomEgyPtahSceptre": {
+		"text": {
+			"name": "Sceptre of Ptah",
+			"description": "{Sceptre of Ptah}\n\n+3 Defense, +500 gold per day.\n\nPart of the Treasury of the Pharaoh.",
+			"event": "A straight staff crowned with the was, the djed and the ankh. Ptah, god of craftsmen, held it and spoke the world into being."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "LEFT_HAND",
+		"class": "MAJOR",
+		"value": 8000,
+		"bonuses": {
+			"defence": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence"
+			},
+			"gold": {
+				"type": "GENERATE_RESOURCE",
+				"val": 500,
+				"valueType": "BASE_NUMBER",
+				"subtype": "gold"
+			}
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyPtahSceptre.png",
+			"map": "aom/egy/artifacts/map/aomEgyPtahSceptre.json",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyPtahSceptre.png"
+		}
+	},
+	"aomEgySphinxNose": {
+		"text": {
+			"name": "Nose of the Sphinx",
+			"description": "{Nose of the Sphinx}\n\n+1 Defense; your troops take 10% less ranged damage.\n\nPart of the Treasury of the Pharaoh.",
+			"event": "A weathered block of limestone, plainly a giant nose. The Great Sphinx guards the pyramids just as well without it, as if no arrow could pierce it."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "TORSO",
+		"class": "MAJOR",
+		"value": 7000,
+		"bonuses": {
+			"ranged": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeRanged"
+			},
+			"defence": {
+				"type": "PRIMARY_SKILL",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence"
+			}
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgySphinxNose.png",
+			"map": "aom/egy/artifacts/map/aomEgySphinxNose.json",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgySphinxNose.png"
+		}
+	},
+	"aomEgyScarabPendant": {
+		"text": {
+			"name": "Scarab Pendant",
+			"description": "{Scarab Pendant}\n\nYour troops +10% ranged damage.\n\nPart of the Treasury of the Pharaoh.",
+			"event": "A turquoise scarab on a gold chain. The scarab rolls the sun across the sky every day, and the stones of whoever wears it fall as heavy as the sun."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "SHOULDERS",
+		"class": "MAJOR",
+		"value": 7000,
+		"bonuses": {
+			"ranged": {
+				"type": "PERCENTAGE_DAMAGE_BOOST",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeRanged"
+			}
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyScarabPendant.png",
+			"map": "aom/egy/artifacts/map/aomEgyScarabPendant.json",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyScarabPendant.png"
+		}
+	},
+	"aomEgyPharaohTreasury": {
+		"text": {
+			"name": "Treasury of the Pharaoh",
+			"description": "{Treasury of the Pharaoh}\n\n+3 Attack, +6 Defense, +2 Spell Power, +2 Knowledge; your troops +1 Morale, +1 Luck, +10% melee and ranged damage, 10% less ranged damage taken; your level 1-2 troops +3 health; the hero's sight +2; +500 gold per day.\nMajesty of the Pharaoh: Egyptian troops +2 more Attack and Defense.\n\nCombines the Ankh of Ra, Eye of Horus, Sistrum of Bast, Canopic Jar of Imsety, Khopesh of Horus, Sceptre of Ptah, Nose of the Sphinx and Scarab Pendant.\n(The parts are used up in the combination)",
+			"event": "The eight relics form a circle before you, and the sand begins to whirl, sweeping them into a great golden chest. Its lid wears the Pharaoh's headdress, and gold spills over the rim. You have gained the Treasury of the Pharaoh."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "RELIC",
+		"value": 70000,
+		"components": [
+			"aomEgyAnkhOfRa",
+			"aomEgyEyeOfHorus",
+			"aomEgySistrumOfBast",
+			"aomEgyCanopicJar",
+			"aomEgyKhopesh",
+			"aomEgyPtahSceptre",
+			"aomEgySphinxNose",
+			"aomEgyScarabPendant"
+		],
+		"fusedComponents": true,
+		"bonuses": {
+			"AnkhOfRa_power": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "spellpower"
+			},
+			"AnkhOfRa_knowledge": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "knowledge"
+			},
+			"EyeOfHorus_luck": {
+				"type": "LUCK",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			},
+			"EyeOfHorus_sight": {
+				"type": "SIGHT_RADIUS",
+				"val": 2,
+				"valueType": "BASE_NUMBER"
+			},
+			"SistrumOfBast_morale": {
+				"type": "MORALE",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			},
+			"CanopicJar_defence": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence"
+			},
+			"CanopicJar_hp": {
+				"type": "STACK_HEALTH",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"limiters": [
+					{
+						"type": "CREATURE_LEVEL_LIMITER",
+						"minLevel": 1,
+						"maxLevel": 3
+					}
+				]
+			},
+			"Khopesh_attack": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"subtype": "attack"
+			},
+			"Khopesh_melee": {
+				"type": "PERCENTAGE_DAMAGE_BOOST",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeMelee"
+			},
+			"PtahSceptre_defence": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence"
+			},
+			"PtahSceptre_gold": {
+				"type": "GENERATE_RESOURCE",
+				"val": 500,
+				"valueType": "BASE_NUMBER",
+				"subtype": "gold"
+			},
+			"SphinxNose_ranged": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeRanged"
+			},
+			"SphinxNose_defence": {
+				"type": "PRIMARY_SKILL",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence"
+			},
+			"ScarabPendant_ranged": {
+				"type": "PERCENTAGE_DAMAGE_BOOST",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeRanged"
+			},
+			"egyAtk": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "attack",
+				"limiters": [
+					{
+						"type": "FACTION_LIMITER",
+						"faction": "aomEgyptian"
+					}
+				],
+				"stacking": "aomEgyTreasuryAtk"
+			},
+			"egyDef": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence",
+				"limiters": [
+					{
+						"type": "FACTION_LIMITER",
+						"faction": "aomEgyptian"
+					}
+				],
+				"stacking": "aomEgyTreasuryDef"
+			}
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyPharaohTreasury.png",
+			"map": "aom/egy/artifacts/map/aomEgyPharaohTreasury.json",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyPharaohTreasury.png"
+		}
+	}
+}

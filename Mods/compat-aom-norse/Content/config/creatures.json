@@ -1,0 +1,258 @@
+{
+	"aom-norse:aomNorTroll": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTrollCave": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTrollStone": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolf": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolfPack": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolfFenrir": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorValkyrie": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorValkyrieShield": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorValkyrieChooser": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorKraken": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorKrakenAbyss": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorKrakenStorm": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorFafnir": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorFafnirVenom": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorFafnirFlame": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTitan": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTitanYmir": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTitanGap": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorGullinbursti": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorEinheri": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWalkingWoods": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorNidhogg": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolfFire": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolfPackFire": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolfFenrirFire": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorRockGiant": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorFrostGiant": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorMountainGiant": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorFireGiant": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorDraugr": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorBattleBoar": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorJormunElver": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

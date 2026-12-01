@@ -1,0 +1,958 @@
+{
+	"core:creatureBank": {
+		"types": {
+			"aomEgyApepGate": {
+				"name": "Gate of Apep",
+				"aiValue": 14000,
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/egy/map/bank/aomEgyApepGate.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 12000,
+					"zoneLimit": 1,
+					"rarity": 40,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "A gate of black basalt lies half buried in the sand, a petrified serpent coiled around its frame and purple light seeping through the cracks. Every night Apep, the serpent of chaos, waits before this gate to swallow the sun. Will you push it open?",
+				"onVisitedMessage": "Someone has already forced this gate. It is empty inside.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankNarrow",
+				"rewards": [
+					{
+						"message": "The hissing inside stops. But this is only the forecourt of the Gate of Apep; the black scale is not here. In a corner lie some scattered gold and an artifact. A Leviathan, humbled, is willing to follow you.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomEgyLeviathanBoss"
+							},
+							{
+								"amount": 1,
+								"type": "aomEgyLeviathan"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgyLeviathan",
+								"amount": 1
+							}
+						],
+						"artifacts": [
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 1500
+						}
+					},
+					{
+						"message": "The last sea beast sinks into the river of the dead. You pick up the Scale of Apep from the threshold, and some scattered gold in a corner. 2 Leviathans, humbled, are willing to follow you.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomEgyLeviathanBoss"
+							},
+							{
+								"amount": 3,
+								"type": "aomEgyLeviathan"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgyLeviathan",
+								"amount": 2
+							}
+						],
+						"artifacts": [
+							"aomEgyRelicScale"
+						],
+						"resources": {
+							"gold": 500
+						}
+					},
+					{
+						"message": "Apep lies cut into pieces, its head still smoking purple. You strip one of its scales and find an artifact where it lay coiled. 3 Leviathans, humbled, are willing to follow you.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomEgyLeviathanBoss"
+							},
+							{
+								"amount": 5,
+								"type": "aomEgyLeviathan"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgyLeviathan",
+								"amount": 3
+							}
+						],
+						"artifacts": [
+							"aomEgyRelicScale",
+							{
+								"class": "TREASURE"
+							}
+						]
+					},
+					{
+						"message": "The first gate of the Duat falls quiet; tonight the sun barque can pass. You take the Scale of Apep and the artifact it had swallowed. 4 Leviathans, humbled, are willing to follow you.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomEgyLeviathanBoss"
+							},
+							{
+								"amount": 8,
+								"type": "aomEgyLeviathan"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgyLeviathan",
+								"amount": 4
+							}
+						],
+						"artifacts": [
+							"aomEgyRelicScale",
+							{
+								"class": "MINOR"
+							}
+						]
+					}
+				]
+			},
+			"aomEgySetStorm": {
+				"name": "Set's Sandstorm",
+				"aiValue": 10000,
+				"sounds": {
+					"ambient": [
+						"LOOPWIND"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/egy/map/bank/aomEgySetStorm.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 8000,
+					"zoneLimit": 1,
+					"rarity": 40,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "A red sandstone shrine of Set stands in the heart of a sandstorm, the red sand whirling around it and the growl of sphinxes in the wind. Will you walk into the storm?",
+				"onVisitedMessage": "Someone has already forced this gate. It is empty inside.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankNarrow",
+				"rewards": [
+					{
+						"message": "The sphinxes crumble into dust. But this is only the edge of the storm; the orb of red sand is not here. In a corner lie some scattered gold and an artifact. A Sphinx, humbled, is willing to follow you.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomEgySphinxBoss"
+							},
+							{
+								"amount": 3,
+								"type": "aomEgySphinx"
+							},
+							{
+								"amount": 3,
+								"type": "aomEgySphinx"
+							},
+							{
+								"amount": 3,
+								"type": "aomEgySphinx"
+							},
+							{
+								"amount": 3,
+								"type": "aomEgySphinx"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgySphinx",
+								"amount": 1
+							}
+						],
+						"artifacts": [
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 500
+						}
+					},
+					{
+						"message": "The wind eases. You take the Heart of the Sandstorm from the hands of Set's statue, and some scattered gold in a corner. 2 Sphinxes, humbled, are willing to follow you.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomEgySphinxBoss"
+							},
+							{
+								"amount": 7,
+								"type": "aomEgySphinx"
+							},
+							{
+								"amount": 7,
+								"type": "aomEgySphinx"
+							},
+							{
+								"amount": 7,
+								"type": "aomEgySphinx"
+							},
+							{
+								"amount": 7,
+								"type": "aomEgySphinx"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgySphinx",
+								"amount": 2
+							}
+						],
+						"artifacts": [
+							"aomEgyRelicSand"
+						],
+						"resources": {
+							"gold": 4000
+						}
+					},
+					{
+						"message": "The Sandstorm Sphinx falls and the storm stops at once. You take the Heart of the Sandstorm and dig an artifact from beneath the statue, and some scattered gold in a corner. 3 Sphinxes, humbled, are willing to follow you.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomEgySphinxBoss"
+							},
+							{
+								"amount": 12,
+								"type": "aomEgySphinx"
+							},
+							{
+								"amount": 12,
+								"type": "aomEgySphinx"
+							},
+							{
+								"amount": 12,
+								"type": "aomEgySphinx"
+							},
+							{
+								"amount": 12,
+								"type": "aomEgySphinx"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgySphinx",
+								"amount": 3
+							}
+						],
+						"artifacts": [
+							"aomEgyRelicSand",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 6500
+						}
+					},
+					{
+						"message": "For the first time the sky shows around the shrine. You take the Heart of the Sandstorm and the artifact Set hid here, and some scattered gold in a corner. 4 Sphinxes, humbled, are willing to follow you.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomEgySphinxBoss"
+							},
+							{
+								"amount": 16,
+								"type": "aomEgySphinx"
+							},
+							{
+								"amount": 16,
+								"type": "aomEgySphinx"
+							},
+							{
+								"amount": 16,
+								"type": "aomEgySphinx"
+							},
+							{
+								"amount": 16,
+								"type": "aomEgySphinx"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgySphinx",
+								"amount": 4
+							}
+						],
+						"artifacts": [
+							"aomEgyRelicSand",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 7000
+						}
+					}
+				]
+			},
+			"aomEgySokarBank": {
+				"name": "Sokar's Sandbank",
+				"aiValue": 10000,
+				"sounds": {
+					"ambient": [
+						"LOOPHYDR"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/egy/map/bank/aomEgySokarBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 8000,
+					"zoneLimit": 1,
+					"rarity": 40,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "On a sandbank in black water stands a falcon-headed stone shrine of Sokar. Jeweled crocodiles lie among the reeds, their eyes glowing in the dark. Will you wade ashore?",
+				"onVisitedMessage": "Someone has already forced this gate. It is empty inside.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankNarrow",
+				"rewards": [
+					{
+						"message": "The Petsuchoi slide back into the water. But these are only the shallows of the sandbank; Sokar's mask is not here. In a corner lie some scattered gold and an artifact. A Petsuchos, humbled, is willing to follow you.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomEgyPetsuchosBoss"
+							},
+							{
+								"amount": 3,
+								"type": "aomEgyPetsuchos"
+							},
+							{
+								"amount": 3,
+								"type": "aomEgyPetsuchos"
+							},
+							{
+								"amount": 3,
+								"type": "aomEgyPetsuchos"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgyPetsuchos",
+								"amount": 1
+							}
+						],
+						"artifacts": [
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 1000
+						}
+					},
+					{
+						"message": "Only the sound of water is left on the sandbank. You lift the Mask of Sokar from the shrine, and some scattered gold in a corner. 2 Petsuchoi, humbled, are willing to follow you.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomEgyPetsuchosBoss"
+							},
+							{
+								"amount": 8,
+								"type": "aomEgyPetsuchos"
+							},
+							{
+								"amount": 8,
+								"type": "aomEgyPetsuchos"
+							},
+							{
+								"amount": 8,
+								"type": "aomEgyPetsuchos"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgyPetsuchos",
+								"amount": 2
+							}
+						],
+						"artifacts": [
+							"aomEgyRelicMask"
+						],
+						"resources": {
+							"gold": 6000
+						}
+					},
+					{
+						"message": "The Son of Sobek sinks into the river of the dead, the light of its jewels fading. You take the Mask of Sokar and feel an artifact in the mud, and some scattered gold in a corner. 3 Petsuchoi, humbled, are willing to follow you.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomEgyPetsuchosBoss"
+							},
+							{
+								"amount": 13,
+								"type": "aomEgyPetsuchos"
+							},
+							{
+								"amount": 13,
+								"type": "aomEgyPetsuchos"
+							},
+							{
+								"amount": 13,
+								"type": "aomEgyPetsuchos"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgyPetsuchos",
+								"amount": 3
+							}
+						],
+						"artifacts": [
+							"aomEgyRelicMask",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 8500
+						}
+					},
+					{
+						"message": "The sun barque glides past the sandbank without running aground. You take the Mask of Sokar and the artifact buried in the sand, and some scattered gold in a corner. 4 Petsuchoi, humbled, are willing to follow you.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomEgyPetsuchosBoss"
+							},
+							{
+								"amount": 18,
+								"type": "aomEgyPetsuchos"
+							},
+							{
+								"amount": 18,
+								"type": "aomEgyPetsuchos"
+							},
+							{
+								"amount": 18,
+								"type": "aomEgyPetsuchos"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgyPetsuchos",
+								"amount": 4
+							}
+						],
+						"artifacts": [
+							"aomEgyRelicMask",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 10000
+						}
+					}
+				]
+			},
+			"aomEgyJudgementHall": {
+				"name": "Hall of Judgement",
+				"aiValue": 14000,
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/egy/map/bank/aomEgyJudgementHall.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 12000,
+					"zoneLimit": 1,
+					"rarity": 40,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "A small pillared hall, with the golden scales of Maat at its door: a heart on one side, a feather on the other. Inside, one sarcophagus after another stands open. Will you go in and be judged?",
+				"onVisitedMessage": "Someone has already forced this gate. It is empty inside.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankNarrow",
+				"rewards": [
+					{
+						"message": "The mummies lie back in their sarcophagi. But this is only the outer hall of the Hall of Judgement; the Feather of Maat is not here. In a corner lie some scattered gold and an artifact. A Mummy, humbled, is willing to follow you.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomEgyMummyBoss"
+							},
+							{
+								"amount": 3,
+								"type": "aomEgyMummy"
+							},
+							{
+								"amount": 3,
+								"type": "aomEgyMummy"
+							},
+							{
+								"amount": 3,
+								"type": "aomEgyMummy"
+							},
+							{
+								"amount": 3,
+								"type": "aomEgyMummy"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgyMummy",
+								"amount": 1
+							}
+						],
+						"artifacts": [
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 5500
+						}
+					},
+					{
+						"message": "One by one the lids close. You take the Feather of Maat from the pan of the scales, and some scattered gold in a corner. 2 Mummies, humbled, are willing to follow you.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomEgyMummyBoss"
+							},
+							{
+								"amount": 7,
+								"type": "aomEgyMummy"
+							},
+							{
+								"amount": 7,
+								"type": "aomEgyMummy"
+							},
+							{
+								"amount": 7,
+								"type": "aomEgyMummy"
+							},
+							{
+								"amount": 7,
+								"type": "aomEgyMummy"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgyMummy",
+								"amount": 2
+							}
+						],
+						"artifacts": [
+							"aomEgyRelicFeather"
+						],
+						"resources": {
+							"gold": 13500
+						}
+					},
+					{
+						"message": "The Scribe of the Dead lays down his pen; your name has not been struck out. He hands you the Feather of Maat and takes an artifact from a sarcophagus, and there is some scattered gold in a corner. 3 Mummies, humbled, are willing to follow you.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomEgyMummyBoss"
+							},
+							{
+								"amount": 11,
+								"type": "aomEgyMummy"
+							},
+							{
+								"amount": 11,
+								"type": "aomEgyMummy"
+							},
+							{
+								"amount": 11,
+								"type": "aomEgyMummy"
+							},
+							{
+								"amount": 11,
+								"type": "aomEgyMummy"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgyMummy",
+								"amount": 3
+							}
+						],
+						"artifacts": [
+							"aomEgyRelicFeather",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 19500
+						}
+					},
+					{
+						"message": "Only the gentle swing of the scales is heard in the hall. You take the Feather of Maat and the grave goods, and some scattered gold in a corner. 4 Mummies, humbled, are willing to follow you.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomEgyMummyBoss"
+							},
+							{
+								"amount": 16,
+								"type": "aomEgyMummy"
+							},
+							{
+								"amount": 16,
+								"type": "aomEgyMummy"
+							},
+							{
+								"amount": 16,
+								"type": "aomEgyMummy"
+							},
+							{
+								"amount": 16,
+								"type": "aomEgyMummy"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgyMummy",
+								"amount": 4
+							}
+						],
+						"artifacts": [
+							"aomEgyRelicFeather",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 27000
+						}
+					}
+				]
+			},
+			"aomEgyMenagerieBank": {
+				"name": "Set's Menagerie",
+				"aiValue": 9000,
+				"sounds": {
+					"ambient": [
+						"LOOPANIM"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/egy/map/bank/aomEgyMenagerieBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 8000,
+					"zoneLimit": 1,
+					"rarity": 60,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "A wall of red sandstone, with the beast of Set crouching on the gatehouse. Hyenas laugh and hippos snort behind it: this is where Set keeps his sacred beasts. Will you open the pens?",
+				"onVisitedMessage": "The pens are empty; only fodder is left on the ground.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankNarrow",
+				"rewards": [
+					{
+						"message": "The hyenas slink into the corners of the pen with their tails down, and a few follow you out.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"amount": 16,
+								"type": "aomEgyHyenaOfSet"
+							},
+							{
+								"amount": 4,
+								"type": "aomEgyCrocodileOfSet"
+							},
+							{
+								"amount": 16,
+								"type": "aomEgyHyenaOfSet"
+							},
+							{
+								"amount": 4,
+								"type": "aomEgyCrocodileOfSet"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgyHyenaOfSet",
+								"amount": 16
+							}
+						],
+						"resources": {
+							"gold": 1500
+						}
+					},
+					{
+						"message": "The crocodile pool falls still. A few crocodiles crawl ashore and follow you.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"amount": 8,
+								"type": "aomEgyCrocodileOfSet"
+							},
+							{
+								"amount": 5,
+								"type": "aomEgyHippoOfSet"
+							},
+							{
+								"amount": 8,
+								"type": "aomEgyCrocodileOfSet"
+							},
+							{
+								"amount": 5,
+								"type": "aomEgyHippoOfSet"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgyCrocodileOfSet",
+								"amount": 8
+							}
+						],
+						"artifacts": [
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 1000
+						}
+					},
+					{
+						"message": "The hippos and rhinos bow their heads, and a few hippos are willing to follow you. An artifact lies hidden in the fodder beside the pens.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"amount": 8,
+								"type": "aomEgyHippoOfSet"
+							},
+							{
+								"amount": 5,
+								"type": "aomEgyRhinoOfSet"
+							},
+							{
+								"amount": 8,
+								"type": "aomEgyHippoOfSet"
+							},
+							{
+								"amount": 5,
+								"type": "aomEgyRhinoOfSet"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgyHippoOfSet",
+								"amount": 8
+							}
+						],
+						"artifacts": [
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					{
+						"message": "Set's elephants kneel before you. The keeper of the menagerie hands you a scroll sealed with the mark of Set: from now on the beasts called by the Pharaoh's Guards in your army are stronger (hyenas become rhinos, crocodiles become hippos, rhinos and hippos become elephants, and elephants come a quarter more). An artifact is locked in the pen behind the elephants.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"amount": 6,
+								"type": "aomEgyRhinoOfSet"
+							},
+							{
+								"amount": 3,
+								"type": "aomEgyElephantOfSet"
+							},
+							{
+								"amount": 6,
+								"type": "aomEgyRhinoOfSet"
+							},
+							{
+								"amount": 3,
+								"type": "aomEgyElephantOfSet"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomEgyElephantOfSet",
+								"amount": 3
+							}
+						],
+						"bonuses": [
+							{
+								"type": "AOM_EGY_SET_PACT",
+								"val": 1,
+								"duration": "PERMANENT",
+								"hidden": true,
+								"stacking": "aomEgySetPact"
+							}
+						],
+						"artifacts": [
+							{
+								"class": "MAJOR"
+							}
+						]
+					}
+				]
+			}
+		}
+	}
+}
