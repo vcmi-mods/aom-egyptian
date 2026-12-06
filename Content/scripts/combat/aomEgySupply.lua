@@ -2,7 +2,7 @@
 --   At the start of each round, refills the ammunition of the friendly shooter stack with the least ammo left (adds SHOTS like an Ammo Cart, restoring every arrow fired) and restores val% of the stack's HP.
 --   Ammo left = total SHOTS - shots fired; shots fired are tracked by this script itself: at battle start every friendly shooter stack gets a val=0 copy of this trigger, which records AOM_EGY_SHOTS_USED for every shot (including ranged retaliation).
 --   When no shooter has fired yet, it instead heals the shooter stack with the largest proportion of HP lost.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -17,7 +17,7 @@ function Script:onBattleStart(server, battle, unit)
 	for _, u in ipairs(shooters(battle, unit:getSide())) do
 		if not u:hasBonuses({ type = "AOM_EGY_SUPPLY_TRACK" }) then
 			G.add(server, battle, u, { type = "AOM_EGY_SUPPLY_TRACK", val = 1, hidden = true })
-			server:addUnitBonus(battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomEgySupply", val = 0, hidden = true, duration = ENUM.BonusDuration.oneBattle,
+			server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomEgySupply", val = 0, hidden = true, duration = ENUM.BonusDuration.oneBattle,
 				valueType = ENUM.BonusValueType.baseNumber, sourceType = ENUM.BonusSource.other, sourceID = "aomEgySupplyTrack", stacking = "aomEgySupplyTrack" }, false)
 		end
 	end

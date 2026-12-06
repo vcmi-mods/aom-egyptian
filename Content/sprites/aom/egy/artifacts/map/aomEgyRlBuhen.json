@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/egy/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomEgyRlBuhen_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomEgyRlBuhen_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomEgyRlBuhen_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomEgyRlBuhen_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomEgyRlBuhen_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomEgyRlBuhen_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomEgyRlBuhen_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomEgyRlBuhen_7.png"
+		}
+	]
+}

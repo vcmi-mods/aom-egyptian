@@ -1,10 +1,10 @@
 -- Empowerment (faction skill one, S7): at the start of each round, the hero automatically empowers the friendly stacks with the most total HP (excluding war machines and arrow towers): Attack and Defense +a, Speed +s, for 1 round.
--- Attached via: Egyptian class heroes' specialties carry COMBAT_EVENT_TRIGGER aomEgyEmpower (inherited by the whole army) and the hidden AOM_EGY_PHARAOH; skill level read from the hidden AOM_EGY_EMPOWER_LV 1-3:
+-- Attached via: Egyptian class heroes' specialties carry BATTLE_EVENT_TRIGGER aomEgyEmpower (inherited by the whole army) and the hidden AOM_EGY_PHARAOH; skill level read from the hidden AOM_EGY_EMPOWER_LV 1-3:
 --   Skill not learned: every other round (rounds 1, 3, 5...) empowers 1 stack, +1; Basic 1 stack +2; Advanced 1 stack +3, Speed +1; Expert 2 stacks +4, Speed +1.
 --   Pharaoh Monument (AOM_EGY_MON_PHARAOH) and Night of the Eclipse (AOM_EGY_ECLIPSE) each empower 1 more stack; Tactics combo (AOM_EGY_EMP_TACT) 1 more stack in the first round.
 --   Combos: an empowered Pharaoh's Guard gets another +1 Attack and Defense; Leadership (AOM_EGY_EMP_LEAD): empowered stacks get Morale +1.
 -- Resolved only once per round: by this side's lowest-ID living stack (aomEgyLib.leader); the round number is recorded on the hidden AOM_EGY_EMP_ROUND.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

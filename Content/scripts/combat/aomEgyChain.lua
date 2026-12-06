@@ -1,5 +1,5 @@
 -- Chain Lightning (Son of Osiris): after shooting, lightning jumps from the target to another enemy stack within 3 hexes, then jumps once more, halving the damage each jump (val% is the first jump).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

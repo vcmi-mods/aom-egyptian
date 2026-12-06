@@ -125,7 +125,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -221,7 +221,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -323,7 +323,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -420,7 +420,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -517,7 +517,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -661,7 +661,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -763,7 +763,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -860,7 +860,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -986,7 +986,7 @@
 		"specialty": {
 			"bonuses": {
 				"setlord": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgySetLord",
 					"val": 40,
 					"valueType": "BASE_NUMBER",
@@ -1072,7 +1072,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -1169,7 +1169,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -1266,7 +1266,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -1363,7 +1363,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -1463,7 +1463,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -1560,7 +1560,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -1656,7 +1656,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -1763,7 +1763,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -1865,7 +1865,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -1970,7 +1970,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -2075,7 +2075,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -2180,7 +2180,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -2285,7 +2285,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -2390,7 +2390,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -2495,7 +2495,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
@@ -2600,7 +2600,7 @@
 					"hidden": true
 				},
 				"aomEgyEmpower": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyEmpower",
 					"val": 1,
 					"valueType": "BASE_NUMBER",

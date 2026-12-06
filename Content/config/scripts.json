@@ -1,6 +1,6 @@
 {
 	"aomEgyExtra": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyExtra",
 		"patches": [],
 		"priority": 0,
@@ -25,7 +25,7 @@
 		"description": "{Extra Damage}\nAfter attacking, deals\n${val}% of that damage again"
 	},
 	"aomEgySplash": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgySplash",
 		"patches": [],
 		"priority": 0,
@@ -41,7 +41,7 @@
 		"description": "{Splash}\nAfter attacking, other\nenemies next to the target\ntake ${val}% damage"
 	},
 	"aomEgyRite": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyRite",
 		"patches": [],
 		"priority": 0,
@@ -53,7 +53,7 @@
 		"description": "{Rite}\nHeals the most wounded ally\nat the start of each round"
 	},
 	"aomEgyChain": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyChain",
 		"patches": [],
 		"priority": 0,
@@ -69,7 +69,7 @@
 		"description": "{Chain Lightning}\nAfter shooting, lightning\njumps to nearby enemies"
 	},
 	"aomEgyCurse": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyCurse",
 		"patches": [],
 		"priority": 0,
@@ -81,7 +81,7 @@
 		"description": "{Curse of the Mummy}\n${val}% of the living it\nkills rise as Minions"
 	},
 	"aomEgyFear": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyFear",
 		"patches": [],
 		"priority": 0,
@@ -93,7 +93,7 @@
 		"description": "{Camel Fear}\nAdjacent enemy cavalry\n-${val} Attack"
 	},
 	"aomEgySetLord": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgySetLord",
 		"patches": [],
 		"priority": 0,
@@ -109,7 +109,7 @@
 		"description": "{Lord of Beasts}\nRound 1: summons Beasts of\nSet"
 	},
 	"aomEgyRot": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyRot",
 		"patches": [],
 		"priority": 0,
@@ -121,7 +121,7 @@
 		"description": "{Rot}\nLoses ${val}% health at the\nstart of each round"
 	},
 	"aomEgyBeasts": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyBeasts",
 		"patches": [],
 		"priority": 0,
@@ -137,7 +137,7 @@
 		"description": "{Beasts of Set}\nRound 1: summons Beasts of\nSet"
 	},
 	"aomEgyRevive": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyRevive",
 		"patches": [],
 		"priority": 100,
@@ -153,7 +153,7 @@
 		"description": "{Son of Osiris}\nReturns once when destroyed"
 	},
 	"aomEgyRamAI": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyRamAI",
 		"patches": [],
 		"priority": 0,
@@ -252,7 +252,7 @@
 		}
 	},
 	"aomEgyRainLeft": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyRainLeft",
 		"patches": [],
 		"priority": 0,
@@ -271,7 +271,7 @@
 		"description": "{Rain of the Nile}\nRecovers health at the start\nof each round."
 	},
 	"aomEgyBurrow": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyBurrow",
 		"patches": [],
 		"priority": 0,
@@ -287,7 +287,7 @@
 		"description": "{Plague of Serpents}\nBurrows back into the sand\nafter a few rounds."
 	},
 	"aomEgyEmpower": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyEmpower",
 		"patches": [],
 		"priority": 0,
@@ -299,7 +299,7 @@
 		"description": "{Empowerment}\nEach round the hero empowers\nyour strongest troops."
 	},
 	"aomEgyJudge": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyJudge",
 		"patches": [],
 		"priority": 100,
@@ -311,7 +311,7 @@
 		"description": "{Judgement}\nFallen humans are weighed;\nfoes killed by myth units\nrise as Minions."
 	},
 	"aomEgyGodsRegen": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyGodsRegen",
 		"patches": [],
 		"priority": 0,
@@ -323,7 +323,7 @@
 		"description": "{Monument to the Gods}\nRecovers ${val}% health at\nthe start of each round"
 	},
 	"aomEgyPhoenixEgg": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyPhoenixEgg",
 		"patches": [],
 		"priority": 0,
@@ -344,7 +344,7 @@
 		}
 	},
 	"aomEgyAfterlife": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyAfterlife",
 		"patches": [],
 		"priority": 200,
@@ -355,7 +355,7 @@
 		"description": "{Gate of the Afterlife}\nRises where it fell the\nfirst time it is destroyed"
 	},
 	"aomEgySupply": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgySupply",
 		"patches": [],
 		"priority": 0,
@@ -367,7 +367,7 @@
 		"description": "{Caravan Supply}\nEach round refills the\narchers lowest on ammo,\nheals ${val}%"
 	},
 	"aomEgySandSnake": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgySandSnake",
 		"patches": [],
 		"priority": 0,
@@ -379,7 +379,7 @@
 		"description": "{Sand Ambush}{Entangle}\nFirst strike unanswered;\nbitten foes -${val} Speed\nthis round"
 	},
 	"aomEgyRocFx": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomEgyRocFx",
 		"patches": [],
 		"priority": 0,
@@ -393,5 +393,26 @@
 			"additionalProperties": false
 		},
 		"description": "{Roc Strike}\nShows an effect on the\ntarget when attacking"
+	},
+	"aomEgyRelic": {
+		"implements": "battleEvent",
+		"script": "combat/aomEgyRelic",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Relic}\nBattle effects of the\nPlans of the Great Pyramid"
+	},
+	"core:catapult": {
+		"patches": {
+			"append": "spells/aomEgyWallGuard"
+		}
 	}
 }

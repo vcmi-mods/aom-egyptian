@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/egy/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomEgyRlCamel_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomEgyRlCamel_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomEgyRlCamel_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomEgyRlCamel_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomEgyRlCamel_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomEgyRlCamel_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomEgyRlCamel_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomEgyRlCamel_7.png"
+		}
+	]
+}

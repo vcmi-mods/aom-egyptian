@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.2",
+	"version": "0.1.4",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-egyptian",
 	"modType": "Expansion",
@@ -19,6 +19,12 @@
 	"changelog": {
 		"0.1.2": [
 			"First public release"
+		],
+		"0.1.4": [
+			"New: 5 Egyptian relics from Age of Mythology: Retold (Writings of Imhotep, Buhen Stele, Shen Ring of Nekhbet, Golden Camel Statue, Black Lotus), which combine into the Plans of the Great Pyramid; the Buhen Stele keeps enemy siege shots from damaging the walls",
+			"Set's Menagerie and the beasts called by Pharaoh's Guards: new Gazelles, Baboons and Giraffes of Set (on grassland the guards now call gazelles instead of hyenas)",
+			"Adventure map town images redrawn without the round island base",
+			"Updated for the current VCMI 1.8 development builds (December 2026): battle scripts and bonuses use the renamed battle event API (BATTLE_EVENT_TRIGGER, battleEvent); please update VCMI"
 		]
 	},
 	"depends": [

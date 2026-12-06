@@ -1,7 +1,7 @@
 -- Quicksand Serpent (commander summon, S11, Yu 2026-11-30):
 --   {Sand Ambush} its first attack gets no retaliation (BLOCKS_RETALIATION for the whole battle on entry, removed after the action of the first attack ends, recorded as AOM_EGY_AMBUSH_USED);
 --   {Constrict} enemies bitten by it that survive get Speed -val this round (default 2).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

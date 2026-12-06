@@ -1,4 +1,4 @@
--- Judgement (faction skill two, S7): attached like Empowerment (COMBAT_EVENT_TRIGGER aomEgyJudge in the skill, inherited by the whole army); the level is read from the hidden AOM_EGY_JUDGE_LV 1-3.
+-- Judgement (faction skill two, S7): attached like Empowerment (BATTLE_EVENT_TRIGGER aomEgyJudge in the skill, inherited by the whole army); the level is read from the hidden AOM_EGY_JUDGE_LV 1-3.
 --   Weighing of the heart: when a friendly level 1 or 2 stack (human units and their consecrated forms, excluding summoned units and clones) is wiped out, its heart is weighed once, success chance 20% / 35% / 50% (Soldier Monument AOM_EGY_MON_SOLDIER another +10%, grail Gate of Eternity AOM_EGY_GRAIL another +25%; level 2 units another +5%);
 --     If it passes, it returns as Mummies at the start of the next round (summoned, leave after battle), count = half the original stack's total HP ÷ Mummy HP, no minimum (HP short of one unit is kept and added to the next stack's);
 --     First Aid combo (AOM_EGY_JUDGE_AID) 25% more; Empowerment combo (Empowerment learned, AOM_EGY_EMPOWER_LV): the returning stack is empowered that round (at the Empowerment level).
@@ -6,7 +6,7 @@
 --   Minions: enemy living units killed by friendly myth units (AOM_EGY_MYTH) have a 10% / 15% / 20% chance that one third of the killed HP becomes Minions (Necromancy combo AOM_EGY_JUDGE_NECRO another +50%);
 --     summoned when this stack's action ends, and merged into the Minion stack already on the field (as with Curse of the Mummy).
 -- Pending Mummies are recorded on this side's lowest-ID living stack (hidden AOM_EGY_JUDGE_HP, storing HP).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 local function boost(u)      -- Chance added by Insight (0 without Insight installed)

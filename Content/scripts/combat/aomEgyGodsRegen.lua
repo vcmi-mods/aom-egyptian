@@ -1,6 +1,6 @@
 -- Monument to the Gods (S8): at the start of each round, units carrying this trigger restore val% of the stack's maximum HP (default 5%; can resurrect dead individuals; arrow towers excluded).
 -- The whole army carries it, each applying its own; the battle log line is reported once by this side's representative (the stack with the lowest ID).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

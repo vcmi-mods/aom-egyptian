@@ -14,7 +14,7 @@
 - War machine: the Siege Tower, sold at the Siege Works for 900 gold, which rams gates, walls and towers in sieges
 - Out-of-town units with their map dwellings: Mercenary Camp and Caravanserai
 - The Four Gates of the Duat (Gate of Apep, Hall of Judgement, Set's Sandstorm, Sokar's Sandbank) and Set's Menagerie: offer the four tokens at the Villager Monument for kingdom-wide bonuses, and with all four Egyptian heroes learn the Uraeus
-- Artifacts: the Treasury of the Pharaoh set (8 components and 1 combination artifact) and the four tokens
+- Artifacts: the Treasury of the Pharaoh set (8 components and 1 combination artifact), the four tokens, and 5 Egyptian relics that combine into the Plans of the Great Pyramid
 - Tavern rumors
 
 Submods (optional, enabled by default):

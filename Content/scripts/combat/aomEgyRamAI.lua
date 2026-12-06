@@ -1,7 +1,7 @@
 -- Wall-breaking AI (Scarab, Siege Tower; adapted from the Aztec Otomi version): modeled on the Norse portable ram's combat/aomNorRamAI.lua. The engine's battle AI cannot find a path to the enemy while the walls are intact,
 -- so it keeps waiting and defending and never reaches the wall; therefore in a siege, on the attacking side, when not controlled by a human, at the start of each round it moves for the AI toward the nearest wall position it can ram (at most as many steps as its speed);
 -- once at the wall, the AI casts the wall breaker itself on its turn (in the AI's simulation the spell is converted into damage to enemies, see spells/aomEgyRam.lua). The player's own units are unaffected.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Ram = require("spells/aomEgyRam")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

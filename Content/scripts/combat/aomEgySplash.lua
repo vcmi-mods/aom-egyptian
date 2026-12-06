@@ -1,6 +1,6 @@
 -- Splash: after each active attack, other enemy stacks adjacent to the main target (not hit by this strike) take val% of this strike's damage.
 -- Ra-Horus's sun disc (log 3), War Elephant's trample (log 4).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

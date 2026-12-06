@@ -1294,7 +1294,7 @@
 				"val": 5
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyExtra",
 				"val": 30,
 				"description": "{Pounce}\nFirst attack in each battle\ndeals +30% damage",
@@ -1499,7 +1499,7 @@
 				"val": 8
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyExtra",
 				"val": 30,
 				"description": "{Pounce}\nFirst attack in each battle\ndeals +30% damage",
@@ -1703,7 +1703,7 @@
 				"val": 5
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyExtra",
 				"val": 30,
 				"description": "{Pounce}\nFirst attack in each battle\ndeals +30% damage",
@@ -1913,7 +1913,7 @@
 				"icon": "aom/egy/abicons/poison.png"
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyExtra",
 				"val": 50,
 				"description": "{Venom Tail}\nEvery third attack stings:\n+50% damage and Venom",
@@ -2133,7 +2133,7 @@
 				]
 			},
 			"b2_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyExtra",
 				"val": 50,
 				"description": "{Venom Tail}\nEvery third attack stings:\n+50% damage and Venom",
@@ -2348,7 +2348,7 @@
 				"val": 1
 			},
 			"b2_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyExtra",
 				"val": 50,
 				"description": "{Venom Tail}\nEvery third attack stings:\n+50% damage and Venom",
@@ -2569,7 +2569,7 @@
 				"hidden": true
 			},
 			"rocFx": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyRocFx",
 				"val": 1,
 				"hidden": true,
@@ -2787,7 +2787,7 @@
 				"hidden": true
 			},
 			"rocFx": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyRocFx",
 				"val": 1,
 				"hidden": true,
@@ -3000,7 +3000,7 @@
 				"hidden": true
 			},
 			"rocFx": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyRocFx",
 				"val": 1,
 				"hidden": true,
@@ -3210,7 +3210,7 @@
 				"hidden": true
 			},
 			"b3_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"val": 1,
 				"subtype": "aomEgyRamAI",
 				"hidden": true
@@ -3428,7 +3428,7 @@
 				"hidden": true
 			},
 			"b4_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"val": 1,
 				"subtype": "aomEgyRamAI",
 				"hidden": true
@@ -3644,7 +3644,7 @@
 				"hidden": true
 			},
 			"b4_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"val": 1,
 				"subtype": "aomEgyRamAI",
 				"hidden": true
@@ -4433,7 +4433,7 @@
 				"val": 0
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgySplash",
 				"val": 30,
 				"description": "{Sun Disk}\nAfter attacking, enemies\nnext to the target take 30%\nsplash",
@@ -4665,7 +4665,7 @@
 				"val": 0
 			},
 			"sunDisk": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgySplash",
 				"val": 30,
 				"description": "{Sun Disk}\nAfter attacking, enemies\nnext to the target take 30%\nsplash",
@@ -4919,7 +4919,7 @@
 				"val": 0
 			},
 			"sunDisk": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgySplash",
 				"val": 30,
 				"description": "{Sun Disk}\nAfter attacking, enemies\nnext to the target take 30%\nsplash",
@@ -5508,7 +5508,7 @@
 				"subtype": "SHOOTER"
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyFear",
 				"val": 2,
 				"description": "{Camel Fear}\nHorses fear camels: adjacent\nenemy cavalry -2 attack",
@@ -5895,7 +5895,7 @@
 				"val": 0
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyRot",
 				"val": 10,
 				"description": "{Rot}\nLoses 10% of current health\nat the start of each round",
@@ -6988,7 +6988,7 @@
 				"val": 0
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyCurse",
 				"val": 20,
 				"description": "{Curse of the Mummy}\n20% of the living it kills\nrise as Minions",
@@ -7227,7 +7227,7 @@
 				"val": 5
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgySplash",
 				"val": 30,
 				"description": "{Trample}\nAfter attacking, enemies\nnext to the target take 30%\nsplash",
@@ -7615,7 +7615,7 @@
 				"subtype": "fire"
 			},
 			"b2_rebirth": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "rebirth",
 				"val": 50,
 				"description": "{Rebirth}\nRises once when destroyed,\nat half its number",
@@ -7833,6 +7833,546 @@
 					40,
 					45,
 					50
+				]
+			}
+		]
+	},
+	"aomEgyBaboonOfSet": {
+		"name": {
+			"singular": "Baboon of Set",
+			"plural": "Baboons of Set"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 1,
+		"cost": {
+			"gold": 85
+		},
+		"speed": 6,
+		"hitPoints": 11,
+		"attack": 5,
+		"defense": 4,
+		"damage": {
+			"min": 2,
+			"max": 4
+		},
+		"doubleWide": false,
+		"growth": 14,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {},
+		"graphics": {
+			"animation": "aom/egy/aomEgyBaboonOfSet/battle.json",
+			"map": "aom/egy/aomEgyBaboonOfSet/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyBaboonOfSet/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyBaboonOfSet/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyBaboonOfSet/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyBaboonOfSet/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 118,
+		"fightValue": 118,
+		"sound": {
+			"attack": "aom/egy/aomEgyBaboonOfSet_attack.ogg",
+			"defend": "aom/egy/aomEgyBaboonOfSet_defend.ogg",
+			"wince": "aom/egy/aomEgyBaboonOfSet_wince.ogg",
+			"killed": "aom/egy/aomEgyBaboonOfSet_killed.ogg",
+			"move": "aom/egy/aomEgyBaboonOfSet_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyGazelleOfSet": {
+		"name": {
+			"singular": "Gazelle of Set",
+			"plural": "Gazelles of Set"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 2,
+		"cost": {
+			"gold": 180
+		},
+		"speed": 11,
+		"hitPoints": 16,
+		"attack": 7,
+		"defense": 4,
+		"damage": {
+			"min": 2,
+			"max": 5
+		},
+		"doubleWide": false,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {},
+		"graphics": {
+			"animation": "aom/egy/aomEgyGazelleOfSet/battle.json",
+			"map": "aom/egy/aomEgyGazelleOfSet/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyGazelleOfSet/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyGazelleOfSet/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyGazelleOfSet/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyGazelleOfSet/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 255,
+		"fightValue": 232,
+		"sound": {
+			"attack": "aom/egy/aomEgyGazelleOfSet_attack.ogg",
+			"defend": "aom/egy/aomEgyGazelleOfSet_defend.ogg",
+			"wince": "aom/egy/aomEgyGazelleOfSet_wince.ogg",
+			"killed": "aom/egy/aomEgyGazelleOfSet_killed.ogg",
+			"move": "aom/egy/aomEgyGazelleOfSet_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomEgyGiraffeOfSet": {
+		"name": {
+			"singular": "Giraffe of Set",
+			"plural": "Giraffes of Set"
+		},
+		"description": "",
+		"faction": "neutral",
+		"level": 3,
+		"cost": {
+			"gold": 300
+		},
+		"speed": 7,
+		"hitPoints": 52,
+		"attack": 9,
+		"defense": 9,
+		"damage": {
+			"min": 4,
+			"max": 7
+		},
+		"doubleWide": true,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {},
+		"graphics": {
+			"animation": "aom/egy/aomEgyGiraffeOfSet/battle.json",
+			"map": "aom/egy/aomEgyGiraffeOfSet/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/egy/aomEgyGiraffeOfSet/map/atkR.png",
+			"mapAttackFromLeft": "aom/egy/aomEgyGiraffeOfSet/map/atkL.png",
+			"iconLarge": "aom/egy/aomEgyGiraffeOfSet/iconLarge.png",
+			"iconSmall": "aom/egy/aomEgyGiraffeOfSet/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 470,
+		"fightValue": 390,
+		"sound": {
+			"attack": "aom/egy/aomEgyGiraffeOfSet_attack.ogg",
+			"defend": "aom/egy/aomEgyGiraffeOfSet_defend.ogg",
+			"wince": "aom/egy/aomEgyGiraffeOfSet_wince.ogg",
+			"killed": "aom/egy/aomEgyGiraffeOfSet_killed.ogg",
+			"move": "aom/egy/aomEgyGiraffeOfSet_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
 				]
 			}
 		]
@@ -8279,7 +8819,7 @@
 				"icon": "aom/egy/abicons/godKing.png"
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyBeasts",
 				"val": 50,
 				"description": "{Beasts of Set}\nRound 1: summons Beasts of\nSet by battlefield terrain",
@@ -8354,7 +8894,7 @@
 				]
 			},
 			"b7_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyRevive",
 				"val": 50,
 				"description": "{Son of Osiris}\nWith the Pharaoh Monument,\nreturns once when destroyed",
@@ -8587,7 +9127,7 @@
 				"type": "SHOOTER"
 			},
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyRite",
 				"val": 4,
 				"description": "{Rite}\nEach round heals the most\nwounded ally, 4 per priest",
@@ -8820,7 +9360,7 @@
 				"type": "SHOOTER"
 			},
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyChain",
 				"val": 50,
 				"description": "{Chain Lightning}\nAfter shooting, lightning\nhits two more enemies,\nweakening",
@@ -8959,7 +9499,7 @@
 				"hidden": true
 			},
 			"b7_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"val": 1,
 				"subtype": "aomEgyRamAI",
 				"hidden": true
@@ -9475,7 +10015,7 @@
 				"val": 0
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyCurse",
 				"val": 20,
 				"description": "{Curse of the Mummy}\n20% of the living it kills\nrise as Minions",
@@ -9635,7 +10175,7 @@
 				"val": 3
 			},
 			"supply": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgySupply",
 				"val": 10,
 				"description": "{Caravan Supply}\nEach round refills the\narchers lowest on ammo,\nheals 10%",

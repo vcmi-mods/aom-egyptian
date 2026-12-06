@@ -791,14 +791,14 @@
 					"rarity": 60,
 					"mapLimit": 4
 				},
-				"onGuardedMessage": "A wall of red sandstone, with the beast of Set crouching on the gatehouse. Hyenas laugh and hippos snort behind it: this is where Set keeps his sacred beasts. Will you open the pens?",
+				"onGuardedMessage": "A wall of red sandstone, with the beast of Set crouching on the gatehouse. Hyenas laugh, baboons shriek and hippos snort behind it: this is where Set keeps his sacred beasts. Will you open the pens?",
 				"onVisitedMessage": "The pens are empty; only fodder is left on the ground.",
 				"visitMode": "once",
 				"selectMode": "selectFirst",
 				"guardsLayout": "creatureBankNarrow",
 				"rewards": [
 					{
-						"message": "The hyenas slink into the corners of the pen with their tails down, and a few follow you out.",
+						"message": "The hyenas and baboons slink into the corners of the pen with their tails down, and a few hyenas follow you out.",
 						"appearChance": {
 							"min": 0,
 							"max": 30
@@ -813,8 +813,8 @@
 								"type": "aomEgyCrocodileOfSet"
 							},
 							{
-								"amount": 16,
-								"type": "aomEgyHyenaOfSet"
+								"amount": 17,
+								"type": "aomEgyBaboonOfSet"
 							},
 							{
 								"amount": 4,
@@ -832,7 +832,7 @@
 						}
 					},
 					{
-						"message": "The crocodile pool falls still. A few crocodiles crawl ashore and follow you.",
+						"message": "The crocodile pool falls still and the gazelles stop bolting. A few crocodiles crawl ashore and follow you.",
 						"appearChance": {
 							"min": 30,
 							"max": 60
@@ -847,8 +847,8 @@
 								"type": "aomEgyHippoOfSet"
 							},
 							{
-								"amount": 8,
-								"type": "aomEgyCrocodileOfSet"
+								"amount": 16,
+								"type": "aomEgyGazelleOfSet"
 							},
 							{
 								"amount": 5,
@@ -871,7 +871,7 @@
 						}
 					},
 					{
-						"message": "The hippos and rhinos bow their heads, and a few hippos are willing to follow you. An artifact lies hidden in the fodder beside the pens.",
+						"message": "The hippos, rhinos and giraffes bow their heads, and a few hippos are willing to follow you. An artifact lies hidden in the fodder beside the pens.",
 						"appearChance": {
 							"min": 60,
 							"max": 90
@@ -886,8 +886,8 @@
 								"type": "aomEgyRhinoOfSet"
 							},
 							{
-								"amount": 8,
-								"type": "aomEgyHippoOfSet"
+								"amount": 14,
+								"type": "aomEgyGiraffeOfSet"
 							},
 							{
 								"amount": 5,
@@ -907,7 +907,7 @@
 						]
 					},
 					{
-						"message": "Set's elephants kneel before you. The keeper of the menagerie hands you a scroll sealed with the mark of Set: from now on the beasts called by the Pharaoh's Guards in your army are stronger (hyenas become rhinos, crocodiles become hippos, rhinos and hippos become elephants, and elephants come a quarter more). An artifact is locked in the pen behind the elephants.",
+						"message": "Set's elephants kneel before you. The keeper of the menagerie hands you a scroll sealed with the mark of Set: from now on the beasts called by the Pharaoh's Guards in your army are stronger (hyenas and gazelles become rhinos, crocodiles become hippos, rhinos and hippos become elephants, and elephants come a quarter more). An artifact is locked in the pen behind the elephants.",
 						"appearChance": {
 							"min": 90,
 							"max": 100

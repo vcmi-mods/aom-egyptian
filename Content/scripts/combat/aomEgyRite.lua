@@ -1,7 +1,7 @@
 -- Rite (Temple Priest): at the start of each round, heals the most injured (most HP lost) friendly living stack on the field by val HP per Priest (can resurrect dead individuals, up to the original count).
 -- Priest Monument (AOM_EGY_MON_PRIEST, S8): healing +50%.
 -- The original Priest heals at range and need not be adjacent to the ally; it does nothing when no friendly stack is injured.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

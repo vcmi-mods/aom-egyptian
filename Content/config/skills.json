@@ -151,7 +151,7 @@
 					"val": 0
 				},
 				"judge": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomEgyJudge",
 					"val": 1,
 					"valueType": "BASE_NUMBER",

@@ -1,6 +1,6 @@
 -- Camel Fear (Camel Rider): horses fear camels. At the start of each round and after each move of the Camel Riders, adjacent enemy cavalry (kad mounted marker KAD_MOUNTED) get Attack -val until the next round.
 -- No effect without kad-mechanics (the engine does not know KAD_MOUNTED). Written like the Greek adjacency bonus aomGreAura.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

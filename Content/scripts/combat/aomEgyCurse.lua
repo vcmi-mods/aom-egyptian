@@ -1,5 +1,5 @@
 -- Curse of the Mummy: enemy living units killed by Mummies (not summoned, undead or mechanical): val% of the dead HP becomes Minions joining this side (summoned, gone after battle; merged into the stack already summoned on the field).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

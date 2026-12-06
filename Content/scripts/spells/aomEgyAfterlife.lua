@@ -51,7 +51,7 @@ function Script:apply(mechanics, server, target)
 				valueType = ENUM.BonusValueType.baseNumber }, false)
 			server:addUnitBonus(battle, u, { type = MARK, val = pct, hidden = true, duration = ENUM.BonusDuration.oneBattle, sourceType = ENUM.BonusSource.other,
 				valueType = ENUM.BonusValueType.baseNumber, stacking = "aomEgyAfterlifeMark" }, false)
-			server:addUnitBonus(battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomEgyAfterlife", val = 1, hidden = true, duration = ENUM.BonusDuration.oneBattle,
+			server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomEgyAfterlife", val = 1, hidden = true, duration = ENUM.BonusDuration.oneBattle,
 				sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, stacking = "aomEgyAfterlife" }, false)
 			n = n + 1
 		end
