@@ -1,19 +1,19 @@
 -- Beasts of Set (Pharaoh's Guard): at the start of round 1, summons a stack of Beasts of Set (summoned, gone after battle).
 --   The kind depends on the battlefield terrain (hidden marker AOM_EGY_TERRAIN, attached to the Pharaoh's Guard with terrain limiters: 1 waterside/swamp, 2 grass/dirt/snow, none = desert, rough etc.)
---   and the number of friendly Pharaoh's Guards (at least big switches to the big beast): waterside Crocodile / Hippo; grass Hyena / Rhino; desert Hyena / Elephant.
+--   and the number of own Pharaoh's Guards (at 'big' or more only the large beast): water - crocodile / hippo; grass - gazelle / rhino; desert - hyena / elephant.
 --   Count = total HP of friendly Pharaoh's Guards × val% ÷ beast HP (at least 1); if the leading hero's patron god is Set (AOM_EGY_GOD_SET), another +50%.
 --   Both the small and the big beast are computed, and the one with the higher value (aiValue × count) is taken (S16 audit: the gap at exactly big units).
---   Set's Pact (AOM_EGY_SET_PACT on the hero): value +25% and one tier up (Hyena → Rhino, Crocodile → Hippo, Rhino and Hippo → Elephant), count converted by value; Elephants don't go up further, count +25% instead.
+--   'Pact of Set' (AOM_EGY_SET_PACT on the hero): value +25% and one step up (hyena and gazelle -> rhino, crocodile -> hippo, rhino and hippo -> elephant), the count is converted by value; elephants do not go up, count +25%.
 --   Several Pharaoh's Guard stacks on one side summon only once (by the lowest-ID stack).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
 local P = "aom-egyptian:"
-local SMALL = { [1] = "aomEgyCrocodileOfSet", [2] = "aomEgyHyenaOfSet", [0] = "aomEgyHyenaOfSet" }
+local SMALL = { [1] = "aomEgyCrocodileOfSet", [2] = "aomEgyGazelleOfSet", [0] = "aomEgyHyenaOfSet" }
 local BIG = { [1] = "aomEgyHippoOfSet", [2] = "aomEgyRhinoOfSet", [0] = "aomEgyElephantOfSet" }
-local UP = { aomEgyHyenaOfSet = "aomEgyRhinoOfSet", aomEgyCrocodileOfSet = "aomEgyHippoOfSet", aomEgyRhinoOfSet = "aomEgyElephantOfSet", aomEgyHippoOfSet = "aomEgyElephantOfSet" }
+local UP = { aomEgyHyenaOfSet = "aomEgyRhinoOfSet", aomEgyGazelleOfSet = "aomEgyRhinoOfSet", aomEgyCrocodileOfSet = "aomEgyHippoOfSet", aomEgyRhinoOfSet = "aomEgyElephantOfSet", aomEgyHippoOfSet = "aomEgyElephantOfSet" }
 local DONE = "AOM_EGY_BEASTS_DONE"
 function Script:onRoundStart(server, battle, unit)
 	if not unit:isAlive() or unit:isGhost() or unit:hasBonuses({ type = DONE }) then return end

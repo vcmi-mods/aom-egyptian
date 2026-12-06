@@ -461,5 +461,217 @@
 			"map": "aom/egy/artifacts/map/aomEgyPharaohTreasury.json",
 			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyPharaohTreasury.png"
 		}
+	},
+	"aomEgyRlImhotep": {
+		"text": {
+			"name": "Writings of Imhotep",
+			"description": "{Writings of Imhotep}\n\n+2 ore per day.\n\nPart of the Plans of the Great Pyramid.",
+			"event": "A papyrus full of a builder's reckonings. Imhotep raised the first step pyramid for King Djoser, and later ages worshipped him as a god of building and healing."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MAJOR",
+		"value": 6000,
+		"bonuses": {
+			"ore": {
+				"type": "GENERATE_RESOURCE",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "ore"
+			}
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyRlImhotep.png",
+			"map": "aom/egy/artifacts/map/aomEgyRlImhotep.json",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyRlImhotep.png"
+		}
+	},
+	"aomEgyRlBuhen": {
+		"text": {
+			"name": "Buhen Stele",
+			"description": "{Buhen Stele}\n\nWhen defending a town, enemy siege shots can not damage the walls or the gate in the first 2 rounds.\n\nPart of the Plans of the Great Pyramid.",
+			"event": "A sandstone stele carved with a plan of the fortress of Buhen by the Second Cataract. Its walls, moat and towers held off Nubia for centuries."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"guard": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomEgyRelic",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomEgyRelic_buhen",
+				"addInfo": {
+					"mode": "buhen"
+				}
+			}
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyRlBuhen.png",
+			"map": "aom/egy/artifacts/map/aomEgyRlBuhen.json",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyRlBuhen.png"
+		}
+	},
+	"aomEgyRlNekhbet": {
+		"text": {
+			"name": "Shen Ring of Nekhbet",
+			"description": "{Shen Ring of Nekhbet}\n\nYour troops +2 health.\n\nPart of the Plans of the Great Pyramid.",
+			"event": "The golden ring of eternity held in the talons of the vulture goddess Nekhbet. She guarded Upper Egypt and spread her wings over the pharaoh."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "NECK",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"hp": {
+				"type": "STACK_HEALTH",
+				"val": 2,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyRlNekhbet.png",
+			"map": "aom/egy/artifacts/map/aomEgyRlNekhbet.json",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyRlNekhbet.png"
+		}
+	},
+	"aomEgyRlCamel": {
+		"text": {
+			"name": "Golden Camel Statue",
+			"description": "{Golden Camel Statue}\n\nNo movement penalty on sand; +200 land movement.\n\nPart of the Plans of the Great Pyramid.",
+			"event": "A camel cast in gold, with the star-map of the caravan roads on its hump. Camels like this carried the remains of Osiris across the desert."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"sand": {
+				"type": "NO_TERRAIN_PENALTY",
+				"subtype": "sand",
+				"propagator": "HERO"
+			},
+			"move": {
+				"type": "MOVEMENT",
+				"val": 200,
+				"valueType": "ADDITIVE_VALUE",
+				"subtype": "heroMovementLand"
+			}
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyRlCamel.png",
+			"map": "aom/egy/artifacts/map/aomEgyRlCamel.json",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyRlCamel.png"
+		}
+	},
+	"aomEgyRlBlackLotus": {
+		"text": {
+			"name": "Black Lotus",
+			"description": "{Black Lotus}\n\n+1 mercury per day.\n\nPart of the Plans of the Great Pyramid.",
+			"event": "A lotus with glossy black petals that blooms only in the mud left by the Nile flood. Priests distilled their potions from its sap."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 5000,
+		"bonuses": {
+			"mercury": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "mercury"
+			}
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyRlBlackLotus.png",
+			"map": "aom/egy/artifacts/map/aomEgyRlBlackLotus.json",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyRlBlackLotus.png"
+		}
+	},
+	"aomEgyRlPyramidPlans": {
+		"text": {
+			"name": "Plans of the Great Pyramid",
+			"description": "{Plans of the Great Pyramid}\n\n+2 ore per day. When defending a town, enemy siege shots can not damage the walls or the gate in the first 2 rounds. Your troops +2 health. No movement penalty on sand; +200 land movement. +1 mercury per day.\nThe measure of the pyramid: another +500 gold per day.\n\nCombined from Writings of Imhotep, Buhen Stele, Shen Ring of Nekhbet, Golden Camel Statue, Black Lotus.\n(The parts are used up when combined.)",
+			"event": "The five relics of the builders join into one long scroll: every stone of the Great Pyramid of Giza is drawn on it, together with the plumb line and the measuring cord."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "RELIC",
+		"value": 32000,
+		"bonuses": {
+			"Imhotep_ore": {
+				"type": "GENERATE_RESOURCE",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"subtype": "ore"
+			},
+			"Buhen_guard": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomEgyRelic",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomEgyRelic_buhen",
+				"addInfo": {
+					"mode": "buhen"
+				}
+			},
+			"Nekhbet_hp": {
+				"type": "STACK_HEALTH",
+				"val": 2,
+				"valueType": "BASE_NUMBER"
+			},
+			"Camel_sand": {
+				"type": "NO_TERRAIN_PENALTY",
+				"subtype": "sand",
+				"propagator": "HERO"
+			},
+			"Camel_move": {
+				"type": "MOVEMENT",
+				"val": 200,
+				"valueType": "ADDITIVE_VALUE",
+				"subtype": "heroMovementLand"
+			},
+			"BlackLotus_mercury": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "mercury"
+			},
+			"gold": {
+				"type": "GENERATE_RESOURCE",
+				"val": 500,
+				"valueType": "BASE_NUMBER",
+				"subtype": "gold"
+			}
+		},
+		"graphics": {
+			"image": "aom/egy/artifacts/backpack/aomEgyRlPyramidPlans.png",
+			"map": "aom/egy/artifacts/map/aomEgyRlPyramidPlans.json",
+			"scenarioBonus": "aom/egy/artifacts/bonus/aomEgyRlPyramidPlans.png"
+		},
+		"components": [
+			"aomEgyRlImhotep",
+			"aomEgyRlBuhen",
+			"aomEgyRlNekhbet",
+			"aomEgyRlCamel",
+			"aomEgyRlBlackLotus"
+		],
+		"fusedComponents": true
 	}
 }

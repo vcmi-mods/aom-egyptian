@@ -259,5 +259,14 @@
 	"AOM_EGY_PROSPER": {
 		"hidden": true,
 		"creatureNature": false
+	},
+	"AOM_EGY_WALLGUARD": {
+		"hidden": true,
+		"creatureNature": false,
+		"description": "{Wall Guard}\nEnemy siege shots can not damage the walls",
+		"valueDescriptions": {
+			"100001": "The Buhen Stele guards the walls: the siege shot of %s does nothing.",
+			"100002": "Buhen Stele: for %d rounds the enemy can not damage the walls or the gate."
+		}
 	}
 }

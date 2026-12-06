@@ -34,9 +34,9 @@ function Script:apply(mechanics, server, target)
 			server:healUnit(battle, u, val, ENUM.HealLevel.heal, ENUM.HealPower.permanent)
 			list[#list + 1] = { unit = u }
 			if Sac.real(server) and left > 0 then
-				local old = u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomEgyRainLeft" end)
+				local old = u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomEgyRainLeft" end)
 				if old:size() > 0 then server:removeUnitBonuses(battle, u, old) end
-				server:addUnitBonus(battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomEgyRainLeft", val = val, hidden = true, stacking = "aomEgyRainLeft",
+				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomEgyRainLeft", val = val, hidden = true, stacking = "aomEgyRainLeft",
 					sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle, addInfo = { left = left, val = val } }, false)
 			end
 		end

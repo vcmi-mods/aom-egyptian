@@ -1,7 +1,7 @@
 -- Phoenix egg of the Temple of the Benu (S8): the egg the hero collected at the temple (ONE_BATTLE trigger on the hero, inherited by the whole army) hatches at the start of round val (default 3),
 -- summoning a stack of Phoenixes (summoned, leave after battle), count = hero level ÷ 5, at least 1 (hero level read from AOM_EGY_EGG_LV).
 -- The round count is recorded on every stack (AOM_EGY_EGG_ROUND); only this side's representative (the lowest-ID stack) hatches it once, after which the whole army records AOM_EGY_EGG_DONE.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

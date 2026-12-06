@@ -1,6 +1,6 @@
 -- Roc attack effects (decided in S3, S5 was visuals only, added by Yu 2026-11-30): the Roc beats its wings and casts; after a melee hit an effect appears on the target, damage unchanged.
 --   Roc fx 1 falling boulders, Sandstorm Roc fx 2 hot sandstorm, Oracle Roc fx 3 djinn fire (addInfo.fx). Not on retaliation.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

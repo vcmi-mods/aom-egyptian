@@ -1,7 +1,7 @@
 -- Gate of the Afterlife (grail spell, S11): when cast, each friendly stack (except summoned units, clones, war machines and arrow towers) gets this trigger and the hidden marker AOM_EGY_AFTERLIFE (val = revive percentage).
 --   The first time in this battle the whole stack dies, it is revived in place, count = the stack's count at battle start × val% (at least 1); revived units stay in the army (permanent revival).
 --   After reviving, Attack and Defense +2 until the end of battle; each stack revives only once (AOM_EGY_AFTERLIFE_USED). If it dies again, Judgement and Son of Osiris apply as usual.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

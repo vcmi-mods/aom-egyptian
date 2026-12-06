@@ -1,5 +1,5 @@
 -- Decay (Minions): at the start of each round, lose val% of current HP (at least 1).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

@@ -3,7 +3,7 @@
 --   every = n: adds it on every n-th active attack (the venom tail of the three Scorpion Man forms: the third attack is the stinger)
 --   spell: when adding it, also casts this spell on the living targets hit (venom tail: strong poison aomEgyVenom, losing twice as much per round as normal poison, with twice the cap)
 --   log: battle log line (1 pounce, 2 venom tail)
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

@@ -2,7 +2,7 @@
 -- Judgement Expert (AOM_EGY_JUDGE_LV 3): if the revived stack dies again, it can revive once more (AOM_EGY_REVIVED counts the times).
 -- Grail Gate of Eternity (AOM_EGY_GRAIL, S8): unlimited revivals.
 -- Requires the Pharaoh Monument built in town (AOM_EGY_MON_PHARAOH on the hero or the unit). No revival if the count is short of one (S16 audit: no minimum). The revived stack is summoned and leaves after battle.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -36,7 +36,7 @@ function Script:onActionFinished(server, battle, unit, other)
 	if u then
 		G.anim(server, battle, { u }, G.FX.osiris, true)
 		G.add(server, battle, u, { type = "AOM_EGY_REVIVED", val = p.again + 1, hidden = true })
-		if p.again == 0 or p.grail then G.add(server, battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomEgyRevive", val = self.val or 50, hidden = true, stacking = "aomEgyRevive" }) end
+		if p.again == 0 or p.grail then G.add(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomEgyRevive", val = self.val or 50, hidden = true, stacking = "aomEgyRevive" }) end
 	end
 	server:refreshBattleUnits(battle)
 	G.log(server, battle, 10, { c:getNameTextID(p.count) }, { p.count })

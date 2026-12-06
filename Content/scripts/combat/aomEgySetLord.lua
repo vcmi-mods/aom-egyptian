@@ -1,7 +1,7 @@
 -- Lord of Beasts (Set's specialty): at the start of round 1, summons a stack of Beasts of Set (summoned, gone after battle). The hero's bonus passes to the whole army; the lowest-ID stack of this side summons once.
 --   The kind depends on the battlefield terrain (AOM_EGY_TERRAIN_HERO, same values as the Pharaoh's Guard's AOM_EGY_TERRAIN): waterside Crocodile, grass Hyena, everything else (desert, rough etc.) Hyena; from hero level 10 the big beasts (Hippo, Rhino, Elephant).
 --   Count = hero level (AOM_EGY_HEROLV) × val HP ÷ beast HP (at least 1); with Set's Pact (AOM_EGY_SET_PACT) the beast goes up one tier.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
