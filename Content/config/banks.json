@@ -907,7 +907,7 @@
 						]
 					},
 					{
-						"message": "Set's elephants kneel before you. The keeper of the menagerie hands you a scroll sealed with the mark of Set: from now on the beasts called by the Pharaoh's Guards in your army are stronger (hyenas and gazelles become rhinos, crocodiles become hippos, rhinos and hippos become elephants, and elephants come a quarter more). An artifact is locked in the pen behind the elephants.",
+						"message": "Set's elephants kneel before you. The keeper of the menagerie hands you a scroll sealed with the mark of Set: from now on the beasts called by the Pharaoh's Guards in your army are stronger (hyenas, gazelles, baboons and giraffes become rhinos, crocodiles become hippos, rhinos and hippos become elephants, and elephants come a quarter more). An artifact is locked in the pen behind the elephants.",
 						"appearChance": {
 							"min": 90,
 							"max": 100

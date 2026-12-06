@@ -8869,7 +8869,7 @@
 			},
 			"b5_aom_egy_terrain": {
 				"type": "AOM_EGY_TERRAIN",
-				"val": 2,
+				"val": 3,
 				"hidden": true,
 				"limiters": [
 					{
@@ -8882,13 +8882,52 @@
 			},
 			"b6_aom_egy_terrain": {
 				"type": "AOM_EGY_TERRAIN",
-				"val": 2,
+				"val": 3,
 				"hidden": true,
 				"limiters": [
 					{
 						"type": "CREATURE_TERRAIN_LIMITER",
 						"parameters": [
 							"snow"
+						]
+					}
+				]
+			},
+			"b8_aom_egy_terrain": {
+				"type": "AOM_EGY_TERRAIN",
+				"val": 4,
+				"hidden": true,
+				"limiters": [
+					{
+						"type": "CREATURE_TERRAIN_LIMITER",
+						"parameters": [
+							"rough"
+						]
+					}
+				]
+			},
+			"b9_aom_egy_terrain": {
+				"type": "AOM_EGY_TERRAIN",
+				"val": 4,
+				"hidden": true,
+				"limiters": [
+					{
+						"type": "CREATURE_TERRAIN_LIMITER",
+						"parameters": [
+							"subterra"
+						]
+					}
+				]
+			},
+			"b10_aom_egy_terrain": {
+				"type": "AOM_EGY_TERRAIN",
+				"val": 4,
+				"hidden": true,
+				"limiters": [
+					{
+						"type": "CREATURE_TERRAIN_LIMITER",
+						"parameters": [
+							"lava"
 						]
 					}
 				]

@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.4",
+	"version": "0.1.5",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-egyptian",
 	"modType": "Expansion",
@@ -25,6 +25,10 @@
 			"Set's Menagerie and the beasts called by Pharaoh's Guards: new Gazelles, Baboons and Giraffes of Set (on grassland the guards now call gazelles instead of hyenas)",
 			"Adventure map town images redrawn without the round island base",
 			"Updated for the current VCMI 1.8 development builds (December 2026): battle scripts and bonuses use the renamed battle event API (BATTLE_EVENT_TRIGGER, battleEvent); please update VCMI"
+		],
+		"0.1.5": [
+			"All eight Beasts of Set can now be summoned: Pharaoh's Guards and Set's Lord of Beasts call giraffes (or rhinos) on dirt and snow and baboons (or elephants) on rough, subterranean and lava battlefields; on grassland Lord of Beasts now calls gazelles",
+			"The Pact of Set also turns baboons and giraffes into rhinos"
 		]
 	},
 	"depends": [
