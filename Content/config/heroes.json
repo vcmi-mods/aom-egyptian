@@ -947,7 +947,7 @@
 			"specialty": {
 				"name": "Lord of Beasts",
 				"tooltip": "Lord of Beasts",
-				"description": "Round 1: summons Beasts of Set - crocodiles by the water, hyenas elsewhere; from hero level 10 hippos, rhinos or elephants instead. Their number grows with hero level.\n\n{Affinity}: Set's god powers are stronger, see each spell."
+				"description": "Round 1: summons Beasts of Set by battlefield terrain - crocodiles by the water and in swamps, gazelles on grass, giraffes on dirt and snow, baboons on rough, subterranean and lava, hyenas elsewhere; from hero level 10 big beasts instead (hippos by the water and in swamps, rhinos on grass, dirt and snow, elephants elsewhere). Their number grows with hero level.\n\n{Affinity}: Set's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1034,7 +1034,7 @@
 				},
 				"terr3": {
 					"type": "AOM_EGY_TERRAIN_HERO",
-					"val": 2,
+					"val": 3,
 					"valueType": "BASE_NUMBER",
 					"limiters": [
 						{
@@ -1045,12 +1045,45 @@
 				},
 				"terr4": {
 					"type": "AOM_EGY_TERRAIN_HERO",
-					"val": 2,
+					"val": 3,
 					"valueType": "BASE_NUMBER",
 					"limiters": [
 						{
 							"type": "CREATURE_TERRAIN_LIMITER",
 							"terrain": "snow"
+						}
+					]
+				},
+				"terr5": {
+					"type": "AOM_EGY_TERRAIN_HERO",
+					"val": 4,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TERRAIN_LIMITER",
+							"terrain": "rough"
+						}
+					]
+				},
+				"terr6": {
+					"type": "AOM_EGY_TERRAIN_HERO",
+					"val": 4,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TERRAIN_LIMITER",
+							"terrain": "subterra"
+						}
+					]
+				},
+				"terr7": {
+					"type": "AOM_EGY_TERRAIN_HERO",
+					"val": 4,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TERRAIN_LIMITER",
+							"terrain": "lava"
 						}
 					]
 				},

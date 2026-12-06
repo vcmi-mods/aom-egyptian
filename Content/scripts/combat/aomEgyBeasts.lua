@@ -1,9 +1,9 @@
 -- Beasts of Set (Pharaoh's Guard): at the start of round 1, summons a stack of Beasts of Set (summoned, gone after battle).
---   The kind depends on the battlefield terrain (hidden marker AOM_EGY_TERRAIN, attached to the Pharaoh's Guard with terrain limiters: 1 waterside/swamp, 2 grass/dirt/snow, none = desert, rough etc.)
---   and the number of own Pharaoh's Guards (at 'big' or more only the large beast): water - crocodile / hippo; grass - gazelle / rhino; desert - hyena / elephant.
+--   The kind depends on the battlefield terrain (hidden marker AOM_EGY_TERRAIN, put on the Pharaoh's Guards with terrain limiters: 1 water and swamp, 2 grass, 3 dirt and snow, 4 rough, subterranean and lava, none = desert and other terrains)
+--   and on the number of Pharaoh's Guards on this side (big beasts from big guards up): water Crocodile / Hippo; grass Gazelle / Rhino; dirt and snow Giraffe / Rhino; rough, subterranean and lava Baboon / Elephant; desert etc. Hyena / Elephant.
 --   Count = total HP of friendly Pharaoh's Guards × val% ÷ beast HP (at least 1); if the leading hero's patron god is Set (AOM_EGY_GOD_SET), another +50%.
 --   Both the small and the big beast are computed, and the one with the higher value (aiValue × count) is taken (S16 audit: the gap at exactly big units).
---   'Pact of Set' (AOM_EGY_SET_PACT on the hero): value +25% and one step up (hyena and gazelle -> rhino, crocodile -> hippo, rhino and hippo -> elephant), the count is converted by value; elephants do not go up, count +25%.
+--   Set's Pact (AOM_EGY_SET_PACT on the hero): value +25% and one tier up (Hyena, Gazelle, Baboon and Giraffe → Rhino, Crocodile → Hippo, Rhino and Hippo → Elephant), count converted by value; Elephants don't go up further, count +25% instead.
 --   Several Pharaoh's Guard stacks on one side summon only once (by the lowest-ID stack).
 local Base = require("battleEvent/battleEvent")
 local G = require("aom-egyptian:combat/aomEgyLib")
@@ -11,9 +11,9 @@ local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
 local P = "aom-egyptian:"
-local SMALL = { [1] = "aomEgyCrocodileOfSet", [2] = "aomEgyGazelleOfSet", [0] = "aomEgyHyenaOfSet" }
-local BIG = { [1] = "aomEgyHippoOfSet", [2] = "aomEgyRhinoOfSet", [0] = "aomEgyElephantOfSet" }
-local UP = { aomEgyHyenaOfSet = "aomEgyRhinoOfSet", aomEgyGazelleOfSet = "aomEgyRhinoOfSet", aomEgyCrocodileOfSet = "aomEgyHippoOfSet", aomEgyRhinoOfSet = "aomEgyElephantOfSet", aomEgyHippoOfSet = "aomEgyElephantOfSet" }
+local SMALL = { [1] = "aomEgyCrocodileOfSet", [2] = "aomEgyGazelleOfSet", [3] = "aomEgyGiraffeOfSet", [4] = "aomEgyBaboonOfSet", [0] = "aomEgyHyenaOfSet" }
+local BIG = { [1] = "aomEgyHippoOfSet", [2] = "aomEgyRhinoOfSet", [3] = "aomEgyRhinoOfSet", [4] = "aomEgyElephantOfSet", [0] = "aomEgyElephantOfSet" }
+local UP = { aomEgyHyenaOfSet = "aomEgyRhinoOfSet", aomEgyGazelleOfSet = "aomEgyRhinoOfSet", aomEgyBaboonOfSet = "aomEgyRhinoOfSet", aomEgyGiraffeOfSet = "aomEgyRhinoOfSet", aomEgyCrocodileOfSet = "aomEgyHippoOfSet", aomEgyRhinoOfSet = "aomEgyElephantOfSet", aomEgyHippoOfSet = "aomEgyElephantOfSet" }
 local DONE = "AOM_EGY_BEASTS_DONE"
 function Script:onRoundStart(server, battle, unit)
 	if not unit:isAlive() or unit:isGhost() or unit:hasBonuses({ type = DONE }) then return end
@@ -23,7 +23,7 @@ function Script:onRoundStart(server, battle, unit)
 	local n, hp = 0, 0
 	for _, u in ipairs(guards) do n = n + u:getCount(); hp = hp + u:getAvailableHealth(); G.add(server, battle, u, { type = DONE, val = 1, hidden = true }) end
 	local terr = unit:getBonusesValue({ type = "AOM_EGY_TERRAIN" })      -- The Pharaoh's Guard's own is AOM_EGY_TERRAIN; what Set heroes pass to the whole army is AOM_EGY_TERRAIN_HERO (bonuses of the same type add up, and out of range no beast is found)
-	if terr ~= 1 and terr ~= 2 then terr = 0 end
+	if SMALL[terr] == nil then terr = 0 end
 	local pct = (self.val or 50) * (unit:hasBonuses({ type = "AOM_EGY_GOD_SET" }) and 1.5 or 1)
 	local c, count, best = nil, 0, -1
 	for _, id in ipairs({ SMALL[terr], BIG[terr] }) do
