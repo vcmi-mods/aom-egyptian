@@ -2,6 +2,7 @@
 	"core:boat": {
 		"types": {
 			"boatAomEgyptian": {
+				"name": "Kebenit",
 				"actualAnimation": "aom/egy/boat/aomEgyBoat.def",
 				"overlayAnimation": "ABM01_.def",
 				"flagAnimations": [

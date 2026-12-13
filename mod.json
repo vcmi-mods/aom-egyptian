@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.5",
+	"version": "0.1.6",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-egyptian",
 	"modType": "Expansion",
@@ -29,6 +29,11 @@
 		"0.1.5": [
 			"All eight Beasts of Set can now be summoned: Pharaoh's Guards and Set's Lord of Beasts call giraffes (or rhinos) on dirt and snow and baboons (or elephants) on rough, subterranean and lava battlefields; on grassland Lord of Beasts now calls gazelles",
 			"The Pact of Set also turns baboons and giraffes into rhinos"
+		],
+		"0.1.6": [
+			"Adventure map images of the Avenger, Ra-Horus and Scarab lines (all three forms each) redrawn",
+			"New compatibility submod for the Shenzhou town",
+			"The Egyptian ship is now called the Kebenit"
 		]
 	},
 	"depends": [

@@ -554,6 +554,7 @@
 	"heroClass.aom-egyptian.aomEgyIsisClass.name": "尼罗女祭司",
 	"heroClass.aom-egyptian.aomEgyRaClass.name": "太阳法老",
 	"heroClass.aom-egyptian.aomEgySetClass.name": "荒漠驯兽师",
+	"mapObject.aom-egyptian.boat.boatAomEgyptian.name": "凯本尼特船",
 	"mapObject.aom-egyptian.creatureBank.aomEgyApepGate.name": "阿佩普之门",
 	"mapObject.aom-egyptian.creatureBank.aomEgyApepGate.onGuarded": "黑色玄武岩的门半埋在沙里，一条石化的巨蛇盘着门框，门缝里透出紫光。混沌巨蛇阿佩普每晚都在这道门前等着吞下太阳。你要推门进去吗？",
 	"mapObject.aom-egyptian.creatureBank.aomEgyApepGate.onVisited": "这道门已经有人闯过了，里面空空荡荡。",
