@@ -1,0 +1,298 @@
+{
+	"aom-shenzhou:aomChiBaihu": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiwen": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiwenFire": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiwenRidge": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiyouBoss": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiyouTitan": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiFei": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiFeiDrought": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiFeiPlague": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiHundun": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiPixiu": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiPixiuWealth": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiPixiuWing": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiQilin": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiQilinAuspice": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiQilinFlame": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiQinglong": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiQiongqi": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTaotie": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTaowu": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiXingtian": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiXuanwu": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYazi": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYaziBlade": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYaziGlare": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYinglong": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYinglongRain": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYinglongThunder": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiZhuque": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueQinglong": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueBaihu": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueZhuque": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueXuanwu": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueQiongqi": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueTaowu": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTruePaoxiao": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueDijiang": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}
