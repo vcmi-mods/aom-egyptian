@@ -1,0 +1,267 @@
+// Egyptian: Takamagahara myth units also count as myth units.
+{
+	"aom-takamagahara:aomJapAsura": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapAsuraBlaze": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapAsuraThree": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapHonengyo": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapJorogumo": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapJorogumoLady": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKamaitachi": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKamaitachiGale": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKamaitachiTrio": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKappa": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKitsune": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKuroBozu": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKyubi": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapMagumo": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOni": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOnmoraki": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOrochi": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOrochiKoshi": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOrochiMurakumo": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapRaiju": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShinigami": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShinigamiRevenant": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShinigamiVengeful": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShutenDoji": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapSojobo": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapTengu": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapTsuchigumo": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapUmiNyudo": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapUmibozu": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapWanyudo": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapWretch": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapYamata": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapYukiOnna": {
+		"abilities": {
+			"aomEgyMyth": {
+				"type": "aom-egyptian:AOM_EGY_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

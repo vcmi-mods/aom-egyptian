@@ -36,7 +36,7 @@ function Script:apply(mechanics, server, target)
 			if Sac.real(server) and left > 0 then
 				local old = u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomEgyRainLeft" end)
 				if old:size() > 0 then server:removeUnitBonuses(battle, u, old) end
-				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomEgyRainLeft", val = val, hidden = true, stacking = "aomEgyRainLeft",
+				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-egyptian:aomEgyRainLeft", val = val, hidden = true, stacking = "aomEgyRainLeft",
 					sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle, addInfo = { left = left, val = val } }, false)
 			end
 		end

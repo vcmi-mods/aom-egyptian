@@ -1,0 +1,5 @@
+// aom-egyptian's own spell-targeting cursors (no other mod needed): the engine merges the config/cursors.json of every mod
+{
+	"aomEgyCursorBless" : { "pivotX" : 16, "pivotY" : 16, "animation" : "aom/egy/cursors/aomEgyCursorBless", "frame" : 0 },
+	"aomEgyCursorStrike" : { "pivotX" : 16, "pivotY" : 31, "animation" : "aom/egy/cursors/aomEgyCursorStrike", "frame" : 0 }
+}

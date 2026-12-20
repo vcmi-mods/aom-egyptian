@@ -38,21 +38,34 @@
 				"targetModifier": {
 					"smart": true
 				},
-				"description": "{Venom}\n\nThe Scorpion Man's sting: -20% maximum health each round, at most -60%.",
+				"description": "{Venom}\n\nThe Scorpion Man's sting: -20% maximum health at once and another -20% each round, at most -60%. Health returns when it ends. Does not stack with other poisons that lower maximum health; only the strongest applies.",
 				"battleEffects": {
 					"poisoning": {
 						"type": "timed",
 						"bonus": {
 							"poison": {
-								"val": 60,
+								"val": 30,
 								"type": "POISON",
 								"valueType": "AT_LEAST",
 								"duration": "N_TURNS"
+							},
+							"worsen": {
+								"type": "BATTLE_EVENT_TRIGGER",
+								"subtype": "aom-egyptian:kadPoisonTick",
+								"val": 60,
+								"duration": "N_TURNS",
+								"hidden": true,
+								"addInfo": {
+									"spell": "aom-egyptian:aomEgyVenom",
+									"step": 20,
+									"stacking": "kadPoisonHealth"
+								}
 							},
 							"stackHealth": {
 								"val": -20,
 								"type": "STACK_HEALTH",
 								"valueType": "PERCENT_TO_ALL",
+								"stacking": "kadPoisonHealth",
 								"duration": "N_TURNS"
 							}
 						}

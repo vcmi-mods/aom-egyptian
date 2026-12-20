@@ -36,7 +36,7 @@ function Script:onActionFinished(server, battle, unit, other)
 	if u then
 		G.anim(server, battle, { u }, G.FX.osiris, true)
 		G.add(server, battle, u, { type = "AOM_EGY_REVIVED", val = p.again + 1, hidden = true })
-		if p.again == 0 or p.grail then G.add(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomEgyRevive", val = self.val or 50, hidden = true, stacking = "aomEgyRevive" }) end
+		if p.again == 0 or p.grail then G.add(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-egyptian:aomEgyRevive", val = self.val or 50, hidden = true, stacking = "aomEgyRevive" }) end
 	end
 	server:refreshBattleUnits(battle)
 	G.log(server, battle, 10, { c:getNameTextID(p.count) }, { p.count })

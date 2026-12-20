@@ -40,7 +40,7 @@ local function burrow(self, mechanics, server, id)
 		and not u:hasBonuses({ type = "AOM_EGY_BURROW" }) end)) do      -- Only for units newly summoned this time (those already on the field keep their own round count)
 		local old = u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomEgyBurrow" end)
 		if old:size() > 0 then server:removeUnitBonuses(battle, u, old) end
-		server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomEgyBurrow", val = 1, hidden = true, stacking = "aomEgyBurrow",
+		server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-egyptian:aomEgyBurrow", val = 1, hidden = true, stacking = "aomEgyBurrow",
 			sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle, addInfo = { left = left } }, false)
 		local mark = u:getBonuses({ type = "AOM_EGY_BURROW" }); if mark:size() > 0 then server:removeUnitBonuses(battle, u, mark) end
 		server:addUnitBonus(battle, u, { type = "AOM_EGY_BURROW", val = left, sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber,

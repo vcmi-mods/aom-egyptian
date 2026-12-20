@@ -300,7 +300,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": true
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 4370, "rarity" : 40 }
 			},
 			"aomEgyDwellCaravan": {
 				"name": "Caravanserai",
@@ -340,7 +341,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": true
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 9557, "rarity" : 40 }
 			}
 		}
 	}
