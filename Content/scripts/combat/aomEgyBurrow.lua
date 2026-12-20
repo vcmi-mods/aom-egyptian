@@ -12,7 +12,7 @@ function Script:onRoundStart(server, battle, unit)
 	if mine:size() > 0 then server:removeUnitBonuses(battle, unit, mine) end
 	G.drop(server, battle, unit, "AOM_EGY_BURROW")
 	if left > 0 then
-		G.add(server, battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomEgyBurrow", val = 1, hidden = true, stacking = "aomEgyBurrow", addInfo = { left = left } })
+		G.add(server, battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-egyptian:aomEgyBurrow", val = 1, hidden = true, stacking = "aomEgyBurrow", addInfo = { left = left } })
 		G.add(server, battle, unit, { type = "AOM_EGY_BURROW", val = left })
 		return
 	end

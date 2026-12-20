@@ -20,7 +20,7 @@
 Submods (optional, enabled by default):
 
 - **Egypt Wiki Page** (埃及百科): adds a glossary page to the in-game wiki explaining Empowerment, Judgement, the monuments, god powers and the Four Gates of the Duat.
-- **Compatibility with Atlantis, Norse, Aztec and Greek** (four submods): load only when [Age of Mythology: Atlantis](https://github.com/vcmi-mods/aom-atlantean), [Norse](https://github.com/vcmi-mods/aom-norse), [Aztec](https://github.com/vcmi-mods/aom-aztec) or [Greek](https://github.com/vcmi-mods/aom-greek) is enabled, and make their myth units count as myth units for the Egyptian abilities.
+- **Compatibility with Atlantis, Norse, Aztec, Greek, Shenzhou and Takamagahara** (six submods): load only when [Age of Mythology: Atlantis](https://github.com/vcmi-mods/aom-atlantean), [Norse](https://github.com/vcmi-mods/aom-norse), [Aztec](https://github.com/vcmi-mods/aom-aztec), [Greek](https://github.com/vcmi-mods/aom-greek), [Shenzhou](https://github.com/vcmi-mods/aom-shenzhou) or [Takamagahara](https://github.com/vcmi-mods/aom-takamagahara) is enabled, and make their myth units count as myth units for the Egyptian abilities.
 
 Languages: English (base) and Chinese. Players using any other game language get English.
 

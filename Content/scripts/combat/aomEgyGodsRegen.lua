@@ -12,7 +12,8 @@ function Script:onRoundStart(server, battle, unit)
 	local lost = unit:getBaseAmount() * unit:getMaxHealth() - unit:getAvailableHealth()
 	if lost <= 0 then return end
 	local hp = math.min(lost, math.max(1, math.floor(unit:getBaseAmount() * unit:getMaxHealth() * pct / 100)))
-	server:healUnit(battle, unit, hp, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent)
-	G.anim(server, battle, { unit }, G.FX.heal, true); server:refreshBattleUnits(battle)
+	-- 2026-12-13 (QA14): play the animation only if something was actually restored; refresh only in the real battle
+	if (server:healUnit(battle, unit, hp, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent) or 0) <= 0 then return end
+	G.anim(server, battle, { unit }, G.FX.heal, true); if G.real(server) then server:refreshBattleUnits(battle) end
 end
 return Script

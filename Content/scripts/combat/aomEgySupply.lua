@@ -17,7 +17,7 @@ function Script:onBattleStart(server, battle, unit)
 	for _, u in ipairs(shooters(battle, unit:getSide())) do
 		if not u:hasBonuses({ type = "AOM_EGY_SUPPLY_TRACK" }) then
 			G.add(server, battle, u, { type = "AOM_EGY_SUPPLY_TRACK", val = 1, hidden = true })
-			server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomEgySupply", val = 0, hidden = true, duration = ENUM.BonusDuration.oneBattle,
+			server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-egyptian:aomEgySupply", val = 0, hidden = true, duration = ENUM.BonusDuration.oneBattle,
 				valueType = ENUM.BonusValueType.baseNumber, sourceType = ENUM.BonusSource.other, sourceID = "aomEgySupplyTrack", stacking = "aomEgySupplyTrack" }, false)
 		end
 	end

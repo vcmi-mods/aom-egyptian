@@ -48,7 +48,7 @@ function Script:onRoundStart(server, battle, unit)
 		done[#done + 1] = list[i]
 		G.log(server, battle, 16, { G.name(list[i]) }, { v })
 	end
-	if #done > 0 then G.anim(server, battle, done, "aom/egy/fx/stEmpower.json", true); server:refreshBattleUnits(battle) end
+	if #done > 0 then G.anim(server, battle, done, "aom/egy/fx/stEmpower.json", true); if G.real(server) then server:refreshBattleUnits(battle) end end      -- 2026-12-13 (QA14): refresh only in the real battle
 end
 -- Round 1: at the start of round 1 the engine only fires onBattleStart; onRoundStart fires from round 2 on, so this also runs once when the battle starts.
 Script.onBattleStart = Script.onRoundStart

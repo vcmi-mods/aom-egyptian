@@ -414,5 +414,45 @@
 		"patches": {
 			"append": "spells/aomEgyWallGuard"
 		}
+	},
+	"kadPoisonTick": {
+		"implements": "battleEvent",
+		"script": "combat/kadPoisonTick",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"spell": {
+					"type": "string"
+				},
+				"step": {
+					"type": "number"
+				},
+				"level": {
+					"type": "number"
+				},
+				"stacking": {
+					"type": "string"
+				},
+				"icon": {
+					"type": "string"
+				},
+				"start": {
+					"type": "number"
+				},
+				"now": {
+					"type": "number"
+				},
+				"grow": {
+					"type": "number"
+				},
+				"clamp": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
 	}
 }

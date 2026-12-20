@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.6",
+	"version": "0.1.7",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-egyptian",
 	"modType": "Expansion",
@@ -34,6 +34,14 @@
 			"Adventure map images of the Avenger, Ra-Horus and Scarab lines (all three forms each) redrawn",
 			"New compatibility submod for the Shenzhou town",
 			"The Egyptian ship is now called the Kebenit"
+		],
+		"0.1.7": [
+			"New optional compatibility submod: Takamagahara myth units count as myth units for the Egyptian abilities (loads only when Takamagahara is enabled)",
+			"Venom now really worsens each round: -20% maximum health at once and another -20% each round, at most -60%, restored when it ends; poisons that lower maximum health do not stack, only the strongest applies",
+			"Own spell-targeting cursors for god powers (no other mod needed)",
+			"Outside dwellings can now appear as random dwellings on random maps",
+			"Battle scripts: damage, healing and counters now use the amounts actually dealt or restored; nothing is shown or logged while the AI simulates; shooters without ammo count as melee units",
+			"The town hall background is a palette image again (fixes a blue strip in the lower left corner)"
 		]
 	},
 	"depends": [
