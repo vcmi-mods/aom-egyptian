@@ -412,7 +412,7 @@
 	"creatures.aom-egyptian.aomEgyWarElephant.name.singular": "战象",
 	"creatures.aom-egyptian.aomEgyWarTurtle.name.plural": "战龟",
 	"creatures.aom-egyptian.aomEgyWarTurtle.name.singular": "战龟",
-	"faction.aom-egyptian.aomEgyptian.description": "{埃及}\n种族阵营： 中立，守序\n种族地形： 沙丘\n所在地： 恩洛斯大陆-尼罗河\n埃及人沿着尼罗河建起城池，敬奉拉、伊西斯和赛特三位主神。长矛兵和投石手守着河岸，阿努拜、魔蝎人、巨鸟和圣甲虫从沙漠深处应召而来；五座纪念碑一座比一座高，老兵在士兵纪念碑前受封成法老卫队和神庙祭司。吉萨大金字塔建成之日，永生之门向埃及的英雄们敞开。",
+	"faction.aom-egyptian.aomEgyptian.description": "{埃及}\n种族阵营： 中立，守序\n种族地形： 沙地（启用沙丘地形时为沙丘）\n所在地： 恩洛斯大陆-尼罗河\n埃及人沿着尼罗河建起城池，敬奉拉、伊西斯和赛特三位主神。长矛兵和投石手守着河岸，阿努拜、魔蝎人、巨鸟和圣甲虫从沙漠深处应召而来；五座纪念碑一座比一座高，老兵在士兵纪念碑前受封成法老卫队和神庙祭司。吉萨大金字塔建成之日，永生之门向埃及的英雄们敞开。",
 	"faction.aom-egyptian.aomEgyptian.name": "埃及",
 	"faction.aom-egyptian.aomEgyptian.randomName.0": "孟菲斯",
 	"faction.aom-egyptian.aomEgyptian.randomName.1": "瓦塞特",

@@ -1,0 +1,21 @@
+{
+	"language": "english",
+	"name": "Egyptian: Dunes native terrain",
+	"description": "The native terrain of Egypt is Dunes instead of Sand. Loads only when the Dunes terrain of Pavilion is enabled.",
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"new-pavilion.dunes-terrain"
+	],
+	"factions": [
+		"config/faction.json"
+	],
+	"chinese": {
+		"name": "埃及：沙丘本土地形",
+		"description": "埃及的本土地形由沙地改为沙丘。沙堡（new-pavilion）的沙丘地形启用时才加载。"
+	},
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}

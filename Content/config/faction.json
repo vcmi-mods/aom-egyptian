@@ -1,10 +1,10 @@
 {
 	"aomEgyptian": {
 		"name": "Egypt",
-		"description": "{Egypt}\nAlignment: Neutral, Lawful\nNative terrain: Dunes\nLocation: Enroth - the Nile\nThe Egyptians build their towns along the Nile and worship three patron gods: Ra, Isis and Set. Spearmen and Slingers guard the riverbanks, while Anubites, Scorpion Men, Rocs and Scarabs answer the call from the deep desert. Five monuments rise one above another, and veterans are ennobled before the Soldier Monument as Pharaoh's Guards and Temple Priests. On the day the Great Pyramid of Giza is finished, the Gate of Eternity opens to the heroes of Egypt.",
+		"description": "{Egypt}\nAlignment: Neutral, Lawful\nNative terrain: Sand (Dunes if enabled)\nLocation: Enroth - the Nile\nThe Egyptians build their towns along the Nile and worship three patron gods: Ra, Isis and Set. Spearmen and Slingers guard the riverbanks, while Anubites, Scorpion Men, Rocs and Scarabs answer the call from the deep desert. Five monuments rise one above another, and veterans are ennobled before the Soldier Monument as Pharaoh's Guards and Temple Priests. On the day the Great Pyramid of Giza is finished, the Gate of Eternity opens to the heroes of Egypt.",
 		"alignment": "neutral",
 		"nativeTerrain": [
-			"dunes"
+			"sand"
 		],
 		"boat": "boatAomEgyptian",
 		"creatureBackground": {
