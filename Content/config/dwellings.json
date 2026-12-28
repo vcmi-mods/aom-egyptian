@@ -1,4 +1,88 @@
 {
+	// Dwellings with several creatures belong here, so that every one of them can be recruited; the entries of the same name under Common only serve old saves
+	"core:creatureGeneratorSpecial": {
+		"types": {
+			"aomEgyDwellCaravan": {
+				"name": "Caravanserai",
+				"creatures": [
+					[
+						"aomEgyCamelRider"
+					],
+					[
+						"aomEgyChariotArcher"
+					],
+					[
+						"aomEgyWarElephant"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-egyptian/aomEgyDwellCaravan",
+				"sounds": {
+					"ambient": [
+						"LOOPHORS"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/egy/map/aomEgyDwellCaravan.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 9557, "rarity" : 40 }
+			},
+			"aomEgyDwellMercenary": {
+				"name": "Mercenary Camp",
+				"creatures": [
+					[
+						"aomEgyMercCavalry"
+					],
+					[
+						"aomEgyMercenary"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-egyptian/aomEgyDwellMercenary",
+				"sounds": {
+					"ambient": [
+						"LOOPMERC"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/egy/map/aomEgyDwellMercenary.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 4370, "rarity" : 40 }
+			}
+		}
+	},
 	"core:creatureGeneratorCommon": {
 		"types": {
 			"aomEgyDwell1": {
@@ -300,8 +384,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": false,
-				"rmg" : { "value" : 4370, "rarity" : 40 }
+				"bannedForRandomDwelling": true,
+				"rmg": {"value": 999999999, "rarity": 1}
 			},
 			"aomEgyDwellCaravan": {
 				"name": "Caravanserai",
@@ -341,8 +425,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": false,
-				"rmg" : { "value" : 9557, "rarity" : 40 }
+				"bannedForRandomDwelling": true,
+				"rmg": {"value": 999999999, "rarity": 1}
 			}
 		}
 	}
