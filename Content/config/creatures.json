@@ -1297,7 +1297,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyExtra",
 				"val": 30,
-				"description": "{Pounce}\nFirst attack in each battle\ndeals +30% damage",
+				"description": "{Pounce}\nThe first attack in each battle deals 30% extra damage.",
 				"icon": "aom/egy/abicons/pounce.png",
 				"addInfo": {
 					"once": true,
@@ -1502,7 +1502,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyExtra",
 				"val": 30,
-				"description": "{Pounce}\nFirst attack in each battle\ndeals +30% damage",
+				"description": "{Pounce}\nThe first attack in each battle deals 30% extra damage.",
 				"icon": "aom/egy/abicons/pounce.png",
 				"addInfo": {
 					"once": true,
@@ -1706,7 +1706,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyExtra",
 				"val": 30,
-				"description": "{Pounce}\nFirst attack in each battle\ndeals +30% damage",
+				"description": "{Pounce}\nThe first attack in each battle deals 30% extra damage.",
 				"icon": "aom/egy/abicons/pounce.png",
 				"addInfo": {
 					"once": true,
@@ -1909,14 +1909,14 @@
 				"addInfo": [
 					0
 				],
-				"description": "{Poison}\n30% chance to poison the\ntarget after attacking",
+				"description": "{Poison}\nHas a 30% chance to poison the target after attacking.",
 				"icon": "aom/egy/abicons/poison.png"
 			},
 			"b1_combat_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyExtra",
 				"val": 50,
-				"description": "{Venom Tail}\nEvery third attack stings:\n+50% damage and Venom",
+				"description": "{Venom Tail}\nEvery third attack deals 50% extra damage and poisons the target with Venom.",
 				"icon": "aom/egy/abicons/sting.png",
 				"addInfo": {
 					"every": 3,
@@ -2121,7 +2121,7 @@
 				"addInfo": [
 					0
 				],
-				"description": "{Poison}\n50% chance to poison the\ntarget after attacking",
+				"description": "{Poison}\nHas a 50% chance to poison the target after attacking.",
 				"icon": "aom/egy/abicons/poison.png"
 			},
 			"b1_spell_after_attack": {
@@ -2136,7 +2136,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyExtra",
 				"val": 50,
-				"description": "{Venom Tail}\nEvery third attack stings:\n+50% damage and Venom",
+				"description": "{Venom Tail}\nEvery third attack deals 50% extra damage and poisons the target with Venom.",
 				"icon": "aom/egy/abicons/sting.png",
 				"addInfo": {
 					"every": 3,
@@ -2340,7 +2340,7 @@
 				"addInfo": [
 					0
 				],
-				"description": "{Poison}\n30% chance to poison the\ntarget after attacking",
+				"description": "{Poison}\nHas a 30% chance to poison the target after attacking.",
 				"icon": "aom/egy/abicons/poison.png"
 			},
 			"b1_additional_retaliation": {
@@ -2351,7 +2351,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyExtra",
 				"val": 50,
-				"description": "{Venom Tail}\nEvery third attack stings:\n+50% damage and Venom",
+				"description": "{Venom Tail}\nEvery third attack deals 50% extra damage and poisons the target with Venom.",
 				"icon": "aom/egy/abicons/sting.png",
 				"addInfo": {
 					"every": 3,
@@ -2555,7 +2555,7 @@
 				"type": "SPELLCASTER",
 				"val": 3,
 				"subtype": "aomEgyCarry",
-				"description": "{Carry}\nTwice per battle: fetches an\nally and casts Air Shield",
+				"description": "{Carry}\nTwice per battle, fetches an ally and casts Air Shield on it.",
 				"icon": "aom/egy/abicons/carry.png"
 			},
 			"b1_casts": {
@@ -2773,7 +2773,7 @@
 				"type": "SPELLCASTER",
 				"val": 3,
 				"subtype": "aomEgyCarry",
-				"description": "{Carry}\nTwice per battle: fetches an\nally and casts Air Shield",
+				"description": "{Carry}\nTwice per battle, fetches an ally and casts Air Shield on it.",
 				"icon": "aom/egy/abicons/carry.png"
 			},
 			"b2_casts": {
@@ -2986,7 +2986,7 @@
 				"type": "SPELLCASTER",
 				"val": 3,
 				"subtype": "aomEgyCarryShield",
-				"description": "{Carry}\nTwice per battle: fetches an\nally and casts Air Shield",
+				"description": "{Carry}\nTwice per battle, fetches an ally and casts Air Shield on it.",
 				"icon": "aom/egy/abicons/carry.png"
 			},
 			"b1_casts": {
@@ -3195,7 +3195,7 @@
 			"b0_aom_egy_ram": {
 				"type": "AOM_EGY_RAM",
 				"val": 150,
-				"description": "{Wall Breaker}\nIn sieges, next to the walls\nrams gate, walls and towers",
+				"description": "{Wall Breaker}\nIn sieges, next to the walls rams gate, walls and towers.",
 				"icon": "aom/egy/abicons/ram.png"
 			},
 			"b1_spellcaster": {
@@ -3413,7 +3413,7 @@
 			"b1_aom_egy_ram": {
 				"type": "AOM_EGY_RAM",
 				"val": 150,
-				"description": "{Wall Breaker}\nIn sieges, next to the walls\nrams gate, walls and towers",
+				"description": "{Wall Breaker}\nIn sieges, next to the walls rams gate, walls and towers.",
 				"icon": "aom/egy/abicons/ram.png"
 			},
 			"b2_spellcaster": {
@@ -3629,7 +3629,7 @@
 			"b1_aom_egy_ram": {
 				"type": "AOM_EGY_RAM",
 				"val": 150,
-				"description": "{Wall Breaker}\nIn sieges, next to the walls\nrams gate, walls and towers",
+				"description": "{Wall Breaker}\nIn sieges, next to the walls rams gate, walls and towers.",
 				"icon": "aom/egy/abicons/ram.png"
 			},
 			"b2_spellcaster": {
@@ -4436,7 +4436,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgySplash",
 				"val": 30,
-				"description": "{Sun Disk}\nAfter attacking, enemies\nnext to the target take 30%\nsplash",
+				"description": "{Sun Disk}\nAfter attacking, enemies next to the target take 30% splash.",
 				"icon": "aom/egy/abicons/sunDisk.png",
 				"addInfo": {
 					"log": 3
@@ -4609,7 +4609,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -4668,7 +4668,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgySplash",
 				"val": 30,
-				"description": "{Sun Disk}\nAfter attacking, enemies\nnext to the target take 30%\nsplash",
+				"description": "{Sun Disk}\nAfter attacking, enemies next to the target take 30% splash.",
 				"icon": "aom/egy/abicons/sunDisk.png",
 				"addInfo": {
 					"log": 3
@@ -4922,7 +4922,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgySplash",
 				"val": 30,
-				"description": "{Sun Disk}\nAfter attacking, enemies\nnext to the target take 30%\nsplash",
+				"description": "{Sun Disk}\nAfter attacking, enemies next to the target take 30% splash.",
 				"icon": "aom/egy/abicons/sunDisk.png",
 				"addInfo": {
 					"log": 3
@@ -5094,7 +5094,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -5511,7 +5511,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyFear",
 				"val": 2,
-				"description": "{Camel Fear}\nHorses fear camels: adjacent\nenemy cavalry -2 attack",
+				"description": "{Camel Fear}\nReduces the Attack of adjacent enemy cavalry by 2.",
 				"icon": "aom/egy/abicons/camel.png"
 			},
 			"skeletonTarget": {
@@ -5898,7 +5898,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyRot",
 				"val": 10,
-				"description": "{Rot}\nLoses 10% of current health\nat the start of each round",
+				"description": "{Rot}\nLoses 10% of current health at the start of each round.",
 				"icon": "aom/egy/abicons/rot.png"
 			},
 			"b2_aom_egy_myth": {
@@ -6991,7 +6991,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyCurse",
 				"val": 20,
-				"description": "{Curse of the Mummy}\n20% of the living it kills\nrise as Minions",
+				"description": "{Curse of the Mummy}\n20% of the living it kills rise as Minions.",
 				"icon": "aom/egy/abicons/curse.png"
 			},
 			"b2_aom_egy_myth": {
@@ -7230,7 +7230,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgySplash",
 				"val": 30,
-				"description": "{Trample}\nAfter attacking, enemies\nnext to the target take 30%\nsplash",
+				"description": "{Trample}\nAfter attacking, enemies next to the target take 30% splash.",
 				"icon": "aom/egy/abicons/trample.png",
 				"addInfo": {
 					"log": 4
@@ -7618,7 +7618,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "rebirth",
 				"val": 50,
-				"description": "{Rebirth}\nRises once when destroyed,\nat half its number",
+				"description": "{Rebirth}\nRises once when destroyed, at half its number.",
 				"icon": "aom/egy/abicons/rebirth.png"
 			},
 			"b3_aom_egy_myth": {
@@ -8765,7 +8765,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -8815,14 +8815,14 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_EGY_MYTH",
-				"description": "{God-King}\n+50% damage to myth units",
+				"description": "{God-King}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/egy/abicons/godKing.png"
 			},
 			"b1_combat_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyBeasts",
 				"val": 50,
-				"description": "{Beasts of Set}\nRound 1: summons Beasts of\nSet by battlefield terrain",
+				"description": "{Beasts of Set}\nSummons Beasts of Set in the first round. The kind depends on the terrain.",
 				"icon": "aom/egy/abicons/setBeasts.png",
 				"addInfo": {
 					"big": 20
@@ -8936,7 +8936,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyRevive",
 				"val": 50,
-				"description": "{Son of Osiris}\nWith the Pharaoh Monument,\nreturns once when destroyed",
+				"description": "{Son of Osiris}\nWith the Pharaoh Monument, returns once when destroyed.",
 				"icon": "aom/egy/abicons/osiris.png"
 			}
 		},
@@ -9169,7 +9169,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyRite",
 				"val": 4,
-				"description": "{Rite}\nEach round heals the most\nwounded ally, 4 per priest",
+				"description": "{Rite}\nEach round heals the most wounded ally, 4 per priest.",
 				"icon": "aom/egy/abicons/rite.png"
 			}
 		},
@@ -9402,7 +9402,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyChain",
 				"val": 50,
-				"description": "{Chain Lightning}\nAfter shooting, lightning\nhits two more enemies,\nweakening",
+				"description": "{Chain Lightning}\nAfter shooting, lightning hits two more enemies, weakening.",
 				"icon": "aom/egy/abicons/chain.png",
 				"addInfo": {
 					"jumps": 2
@@ -9412,7 +9412,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "AOM_EGY_MYTH",
-				"description": "{God-King}\n+50% damage to myth units",
+				"description": "{God-King}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/egy/abicons/godKing.png"
 			}
 		},
@@ -9510,20 +9510,20 @@
 			"b2_additional_attack": {
 				"type": "ADDITIONAL_ATTACK",
 				"val": 1,
-				"description": "{Double Shot}\nShoots twice",
+				"description": "{Double Shot}\nThis unit can shoot twice.",
 				"icon": "aom/egy/abicons/twoArrows.png"
 			},
 			"b3_hates_trait": {
 				"type": "HATES_TRAIT",
 				"val": 100,
 				"subtype": "SIEGE_WEAPON",
-				"description": "{Siege Breaker}\n+100% damage to war machines",
+				"description": "{Siege Breaker}\nDeals 100% extra damage to war machines.",
 				"icon": "aom/egy/abicons/antiSiege.png"
 			},
 			"b4_aom_egy_ram": {
 				"type": "AOM_EGY_RAM",
 				"val": 150,
-				"description": "{Wall Breaker}\nIn sieges, next to the walls\nrams gate, walls and towers",
+				"description": "{Wall Breaker}\nIn sieges, next to the walls rams gate, walls and towers.",
 				"icon": "aom/egy/abicons/ram.png"
 			},
 			"b5_spellcaster": {
@@ -9808,7 +9808,7 @@
 			"boss_apep": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 30,
-				"description": "{Sun Devourer}\nIgnores 30% of the target's\ndefense",
+				"description": "{Sun Devourer}\nWhen attacking, ignores 30% of the defender's Defense skill.",
 				"icon": "aom/egy/abicons/bossScale.png"
 			},
 			"skeletonTarget": {
@@ -9886,7 +9886,7 @@
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"val": 50,
 				"subtype": "damageTypeRanged",
-				"description": "{Eye of the Storm}\nTakes half ranged damage",
+				"description": "{Eye of the Storm}\nTakes half ranged damage.",
 				"icon": "aom/egy/abicons/bossSand.png"
 			}
 		},
@@ -9961,7 +9961,7 @@
 			"boss_sobek": {
 				"type": "HP_REGENERATION",
 				"val": 100,
-				"description": "{Lord of the Nile}\nRegenerates 100 health each\nround",
+				"description": "{Lord of the Nile}\nRegenerates 100 health every round.",
 				"icon": "aom/egy/abicons/bossMask.png"
 			}
 		},
@@ -10057,7 +10057,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgyCurse",
 				"val": 20,
-				"description": "{Curse of the Mummy}\n20% of the living it kills\nrise as Minions",
+				"description": "{Curse of the Mummy}\n20% of the living it kills rise as Minions.",
 				"icon": "aom/egy/abicons/curse.png"
 			},
 			"b2_aom_egy_myth": {
@@ -10070,7 +10070,7 @@
 				"val": 25,
 				"addInfo": 3,
 				"subtype": "curse",
-				"description": "{Scales of the Heart}\n25% chance to cast expert\nCurse after attacking",
+				"description": "{Scales of the Heart}\nHas a 25% chance to cast expert Curse after attacking.",
 				"icon": "aom/egy/abicons/bossFeather.png"
 			}
 		},
@@ -10217,7 +10217,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomEgySupply",
 				"val": 10,
-				"description": "{Caravan Supply}\nEach round refills the\narchers lowest on ammo,\nheals 10%",
+				"description": "{Caravan Supply}\nEach round fills up the archers with the fewest shots and heals 10%.",
 				"icon": "aom/egy/abicons/cmdSupply.png"
 			}
 		}

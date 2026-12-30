@@ -22,7 +22,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Extra Damage}\nAfter attacking, deals\n${val}% of that damage again"
+		"description": "{Extra Damage}\nAfter attacking, deals ${val}% of that damage again."
 	},
 	"aomEgySplash": {
 		"implements": "battleEvent",
@@ -38,7 +38,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Splash}\nAfter attacking, other\nenemies next to the target\ntake ${val}% damage"
+		"description": "{Splash}\nAfter attacking, other enemies next to the target take ${val}% damage."
 	},
 	"aomEgyRite": {
 		"implements": "battleEvent",
@@ -50,7 +50,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Rite}\nHeals the most wounded ally\nat the start of each round"
+		"description": "{Rite}\nHeals the most wounded ally at the start of each round."
 	},
 	"aomEgyChain": {
 		"implements": "battleEvent",
@@ -66,7 +66,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Chain Lightning}\nAfter shooting, lightning\njumps to nearby enemies"
+		"description": "{Chain Lightning}\nAfter shooting, lightning jumps to nearby enemies."
 	},
 	"aomEgyCurse": {
 		"implements": "battleEvent",
@@ -78,7 +78,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Curse of the Mummy}\n${val}% of the living it\nkills rise as Minions"
+		"description": "{Curse of the Mummy}\n${val}% of the living it kills rise as Minions."
 	},
 	"aomEgyFear": {
 		"implements": "battleEvent",
@@ -90,7 +90,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Camel Fear}\nAdjacent enemy cavalry\n-${val} Attack"
+		"description": "{Camel Fear}\nReduces the Attack of adjacent enemy cavalry by ${val}."
 	},
 	"aomEgySetLord": {
 		"implements": "battleEvent",
@@ -106,7 +106,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Lord of Beasts}\nRound 1: summons Beasts of\nSet"
+		"description": "{Lord of Beasts}\nSummons a stack of Beasts of Set in the first round."
 	},
 	"aomEgyRot": {
 		"implements": "battleEvent",
@@ -118,7 +118,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Rot}\nLoses ${val}% health at the\nstart of each round"
+		"description": "{Rot}\nLoses ${val}% health at the start of each round."
 	},
 	"aomEgyBeasts": {
 		"implements": "battleEvent",
@@ -134,7 +134,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Beasts of Set}\nRound 1: summons Beasts of\nSet"
+		"description": "{Beasts of Set}\nSummons a stack of Beasts of Set in the first round."
 	},
 	"aomEgyRevive": {
 		"implements": "battleEvent",
@@ -150,7 +150,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Son of Osiris}\nReturns once when destroyed"
+		"description": "{Son of Osiris}\nReturns once when destroyed."
 	},
 	"aomEgyRamAI": {
 		"implements": "battleEvent",
@@ -162,7 +162,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Wall Breaker (AI)}\nAI troops walk to the walls\nin sieges and ram them"
+		"description": "{Wall Breaker (AI)}\nAI troops walk to the walls in sieges and ram them."
 	},
 	"aomEgyRam": {
 		"implements": "spellEffect",
@@ -174,7 +174,7 @@
 			"properties": {},
 			"additionalProperties": true
 		},
-		"description": "{Wall Breaker}\nIn sieges rams the gate,\nwalls, towers or keep beside\nit"
+		"description": "{Wall Breaker}\nIn sieges rams the gate, walls, towers or keep beside it."
 	},
 	"aomEgyCarry": {
 		"implements": "spellEffect",
@@ -186,7 +186,7 @@
 			"properties": {},
 			"additionalProperties": true
 		},
-		"description": "{Carry}\nBrings an allied stack to\nthe caster"
+		"description": "{Carry}\nBrings an allied stack to the caster."
 	},
 	"aomEgyDamage": {
 		"implements": "spellEffect",
@@ -268,7 +268,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Rain of the Nile}\nRecovers health at the start\nof each round."
+		"description": "{Rain of the Nile}\nRecovers health at the start of each round."
 	},
 	"aomEgyBurrow": {
 		"implements": "battleEvent",
@@ -284,7 +284,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Plague of Serpents}\nBurrows back into the sand\nafter a few rounds."
+		"description": "{Plague of Serpents}\nBurrows back into the sand after a few rounds."
 	},
 	"aomEgyEmpower": {
 		"implements": "battleEvent",
@@ -296,7 +296,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Empowerment}\nEach round the hero empowers\nyour strongest troops."
+		"description": "{Empowerment}\nEach round the hero empowers your strongest troops."
 	},
 	"aomEgyJudge": {
 		"implements": "battleEvent",
@@ -308,7 +308,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Judgement}\nFallen humans are weighed;\nfoes killed by myth units\nrise as Minions."
+		"description": "{Judgement}\nFallen humans are weighed. Enemies killed by myth units rise as Minions."
 	},
 	"aomEgyGodsRegen": {
 		"implements": "battleEvent",
@@ -320,7 +320,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Monument to the Gods}\nRecovers ${val}% health at\nthe start of each round"
+		"description": "{Monument to the Gods}\nRecovers ${val}% health at the start of each round."
 	},
 	"aomEgyPhoenixEgg": {
 		"implements": "battleEvent",
@@ -332,7 +332,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Phoenix Egg}\nHatches into Phoenixes in\nround ${val}"
+		"description": "{Phoenix Egg}\nHatches into Phoenixes in round ${val}."
 	},
 	"aomEgyAfterlifeGate": {
 		"implements": "spellEffect",
@@ -352,7 +352,7 @@
 			"type": "object",
 			"additionalProperties": true
 		},
-		"description": "{Gate of the Afterlife}\nRises where it fell the\nfirst time it is destroyed"
+		"description": "{Gate of the Afterlife}\nRises where it fell the first time it is destroyed."
 	},
 	"aomEgySupply": {
 		"implements": "battleEvent",
@@ -364,7 +364,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Caravan Supply}\nEach round refills the\narchers lowest on ammo,\nheals ${val}%"
+		"description": "{Caravan Supply}\nEach round refills the archers lowest on ammo, heals ${val}%."
 	},
 	"aomEgySandSnake": {
 		"implements": "battleEvent",
@@ -392,7 +392,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Roc Strike}\nShows an effect on the\ntarget when attacking"
+		"description": "{Roc Strike}\nShows an effect on the target when attacking."
 	},
 	"aomEgyRelic": {
 		"implements": "battleEvent",
@@ -408,7 +408,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Relic}\nBattle effects of the\nPlans of the Great Pyramid"
+		"description": "{Relic}\nBattle effects of the Plans of the Great Pyramid."
 	},
 	"core:catapult": {
 		"patches": {

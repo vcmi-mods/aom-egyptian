@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.11",
+	"version": "0.1.12",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-egyptian",
 	"modType": "Expansion",
@@ -58,6 +58,9 @@
 		"0.1.11": [
 			"Cleaner hit and death animations for the town's creatures",
 			"The wiki page matches the current rules, in English and Chinese"
+		],
+		"0.1.12": [
+			"Creature abilities, hero specialties and skills are described in the style of the original game: short full sentences instead of notes and symbols. No rules or numbers changed"
 		]
 	},
 	"creatures": [

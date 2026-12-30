@@ -9,7 +9,7 @@
 			"specialty": {
 				"name": "Lord of the Sun",
 				"tooltip": "Lord of the Sun",
-				"description": "Camel Riders, Chariot Archers, War Elephants, Scarabs and Ra-Horus (with upgrades) +20% health.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
+				"description": "Increases the health of Camel Riders, Chariot Archers, War Elephants, Scarabs and Ra-Horus (with upgrades) by 20%.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -165,7 +165,7 @@
 			"specialty": {
 				"name": "Siege Towers",
 				"tooltip": "Creature bonus: Siege Towers",
-				"description": "Increases the Attack and Defense of Siege Towers by 5% for every 3 levels, and their Speed by 1.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
+				"description": "Increases the Speed of Siege Towers by 1, and their Attack and Defense skills by 5% for every 3 levels attained.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -266,7 +266,7 @@
 			"specialty": {
 				"name": "Rocs",
 				"tooltip": "Creature bonus: Rocs",
-				"description": "Increases the Attack and Defense of Rocs and their upgrades by 20% for every 5 levels, and their Speed by 1.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
+				"description": "Increases the Speed of Rocs and their upgrades by 1, and their Attack and Defense skills by 20% for every 5 levels attained.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -363,7 +363,7 @@
 			"specialty": {
 				"name": "Avengers",
 				"tooltip": "Creature bonus: Avengers",
-				"description": "Increases the Attack and Defense of Avengers and their upgrades by 20% for every 6 levels, and their Speed by 1.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
+				"description": "Increases the Speed of Avengers and their upgrades by 1, and their Attack and Defense skills by 20% for every 6 levels attained.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -460,7 +460,7 @@
 			"specialty": {
 				"name": "Spearmen",
 				"tooltip": "Creature bonus: Spearmen",
-				"description": "Increases the Attack and Defense of Spearmen (and the ennobled Pharaoh's Guards) and their upgrades by 20% for every level, and their Speed by 1.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
+				"description": "Increases the Speed of Spearmen (and the ennobled Pharaoh's Guards) and their upgrades by 1, and their Attack and Defense skills by 20% for every level attained.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -701,7 +701,7 @@
 			"specialty": {
 				"name": "+350 Gold",
 				"tooltip": "Resource: +350 gold per day",
-				"description": "Provides 350 extra gold per day.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
+				"description": "Adds 350 gold to the kingdom each day.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -803,7 +803,7 @@
 			"specialty": {
 				"name": "Slingers",
 				"tooltip": "Creature bonus: Slingers",
-				"description": "Increases the Attack and Defense of Slingers (and the ennobled Temple Priests) and their upgrades by 20% for every 2 levels, and their Speed by 1.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
+				"description": "Increases the Speed of Slingers (and the ennobled Temple Priests) and their upgrades by 1, and their Attack and Defense skills by 20% for every 2 levels attained.\n\n{Affinity}: Ra's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -991,7 +991,7 @@
 					"val": 40,
 					"valueType": "BASE_NUMBER",
 					"icon": "aom/egy/abicons/setLord.png",
-					"description": "{Lord of Beasts}\nRound 1: summons Beasts of Set"
+					"description": "{Lord of Beasts}\nSummons a stack of Beasts of Set in the first round."
 				},
 				"herolv": {
 					"type": "AOM_EGY_HEROLV",
@@ -1145,7 +1145,7 @@
 			"specialty": {
 				"name": "Anubites",
 				"tooltip": "Creature bonus: Anubites",
-				"description": "Increases the Attack and Defense of Anubites and their upgrades by 20% for every 3 levels, and their Speed by 1.\n\n{Affinity}: Set's god powers are stronger, see each spell."
+				"description": "Increases the Speed of Anubites and their upgrades by 1, and their Attack and Defense skills by 20% for every 3 levels attained.\n\n{Affinity}: Set's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1242,7 +1242,7 @@
 			"specialty": {
 				"name": "Scarabs",
 				"tooltip": "Creature bonus: Scarabs",
-				"description": "Increases the Attack and Defense of Scarabs and their upgrades by 20% for every 5 levels, and their Speed by 1.\n\n{Affinity}: Set's god powers are stronger, see each spell."
+				"description": "Increases the Speed of Scarabs and their upgrades by 1, and their Attack and Defense skills by 20% for every 5 levels attained.\n\n{Affinity}: Set's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1339,7 +1339,7 @@
 			"specialty": {
 				"name": "Chain Lightning Master",
 				"tooltip": "Chain Lightning Master",
-				"description": "Chain Lightning grows with hero level, more so on lower-level creatures.\n\n{Affinity}: Set's god powers are stronger, see each spell."
+				"description": "Casts Chain Lightning with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\n{Affinity}: Set's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1633,7 +1633,7 @@
 			"specialty": {
 				"name": "Farsight",
 				"tooltip": "Sight grows with level",
-				"description": "Sight grows with hero level (+6 at level 20).\n\n{Affinity}: Set's god powers are stronger, see each spell."
+				"description": "Increases scouting radius with hero level (+6 at level 20).\n\n{Affinity}: Set's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1946,7 +1946,7 @@
 			"specialty": {
 				"name": "Scorpion Men",
 				"tooltip": "Creature bonus: Scorpion Men",
-				"description": "Increases the Attack and Defense of Scorpion Men and their upgrades by 20% for every 4 levels, and their Speed by 1.\n\n{Affinity}: Isis's god powers are stronger, see each spell."
+				"description": "Increases the Speed of Scorpion Men and their upgrades by 1, and their Attack and Defense skills by 20% for every 4 levels attained.\n\n{Affinity}: Isis's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2261,7 +2261,7 @@
 			"specialty": {
 				"name": "Prayer Master",
 				"tooltip": "Prayer Master",
-				"description": "Prayer grows with hero level, more so on lower-level creatures.\n\n{Affinity}: Isis's god powers are stronger, see each spell."
+				"description": "Casts Prayer with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\n{Affinity}: Isis's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2576,7 +2576,7 @@
 			"specialty": {
 				"name": "Cure Master",
 				"tooltip": "Cure Master",
-				"description": "Cure grows with hero level, more so on lower-level creatures.\n\n{Affinity}: Isis's god powers are stronger, see each spell."
+				"description": "Casts Cure with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\n{Affinity}: Isis's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
