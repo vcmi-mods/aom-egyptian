@@ -1736,7 +1736,7 @@
 							"type": "SPECIAL_UPGRADE",
 							"addInfo": "aomEgyPharaoh",
 							"propagator": "TOWN_AND_VISITOR",
-							"description": "{Ennoble}\nEnnoble veterans in the\nupgrade window",
+							"description": "{Ennoble}\nVeterans can be ennobled in the upgrade window.",
 							"limiters": [
 								[
 									"allOf",
@@ -1757,7 +1757,7 @@
 							"type": "SPECIAL_UPGRADE",
 							"addInfo": "aomEgyPriest",
 							"propagator": "TOWN_AND_VISITOR",
-							"description": "{Ennoble}\nEnnoble veterans in the\nupgrade window",
+							"description": "{Ennoble}\nVeterans can be ennobled in the upgrade window.",
 							"limiters": [
 								[
 									"allOf",
