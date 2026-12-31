@@ -21,9 +21,10 @@
 - Artifacts: the Treasury of the Pharaoh set (8 components and 1 combination artifact), the four tokens, and 5 Egyptian relics that combine into the Plans of the Great Pyramid
 - Tavern rumors
 
-Submods (optional, enabled by default):
+Submods (optional, enabled by default unless noted):
 
 - **Egypt Wiki Page** (埃及百科): adds a glossary page to the in-game wiki explaining Empowerment, Judgement, the monuments, god powers and the Four Gates of the Duat.
+- **Stack Experience** (兵种经验, off by default): turns on stack experience for the whole game, so that veterans can be ennobled at the Soldier Monument. Creatures of the original game get rank bonuses only with Stack Experience of [In The Wake of Gods](https://github.com/vcmi-mods/wake-of-gods).
 - **Compatibility with Atlantis, Norse, Aztec, Greek, Shenzhou and Takamagahara** (six submods): load only when [Age of Mythology: Atlantis](https://github.com/vcmi-mods/aom-atlantean), [Norse](https://github.com/vcmi-mods/aom-norse), [Aztec](https://github.com/vcmi-mods/aom-aztec), [Greek](https://github.com/vcmi-mods/aom-greek), [Shenzhou](https://github.com/vcmi-mods/aom-shenzhou) or [Takamagahara](https://github.com/vcmi-mods/aom-takamagahara) is enabled, and make their myth units count as myth units for the Egyptian abilities.
 - **Dunes native terrain**: loads only when the Dunes terrain of [Pavilion](https://github.com/vcmi-mods/new-pavilion) is enabled, and changes the native terrain of Egypt from Sand to Dunes.
 

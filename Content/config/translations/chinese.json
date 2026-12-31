@@ -173,7 +173,7 @@
 	"building.aom-egyptian.aomEgyptian.horde1Upgr.name": "法罗斯灯塔",
 	"building.aom-egyptian.aomEgyptian.horde2.bonus.0": "{受封}\n可在城里的升级窗口受封。",
 	"building.aom-egyptian.aomEgyptian.horde2.bonus.1": "{受封}\n可在城里的升级窗口受封。",
-	"building.aom-egyptian.aomEgyptian.horde2.description": "古典时代的纪念碑，要先建村民纪念碑。\n受封：英雄在城里时，可在升级窗口把兵种经验达到5级的长矛兵一线受封成法老卫队、投石手一线受封成神庙祭司，费用为两者造价之差的两倍。\n人类兵（长矛兵、投石手两线和受封形态）攻击、防御+1；来世审判的称心没学技能也有10%（学了再+10%）。\n纪念碑的战斗效果对埃及的部队、或埃及英雄带的部队生效，多座城只算一份。",
+	"building.aom-egyptian.aomEgyptian.horde2.description": "古典时代的纪念碑，要先建村民纪念碑。\n受封：英雄在城里时，可在升级窗口把兵种经验达到5级的长矛兵一线受封成法老卫队、投石手一线受封成神庙祭司，费用为两者造价之差的两倍。需要兵种经验，VCMI 默认是关的：在启动器里启用本 mod 的“兵种经验”子 mod。\n人类兵（长矛兵、投石手两线和受封形态）攻击、防御+1；来世审判的称心没学技能也有10%（学了再+10%）。\n纪念碑的战斗效果对埃及的部队、或埃及英雄带的部队生效，多座城只算一份。",
 	"building.aom-egyptian.aomEgyptian.horde2.name": "士兵纪念碑",
 	"building.aom-egyptian.aomEgyptian.horde2Upgr.description": "英雄时代的纪念碑，要先建士兵纪念碑。\n来访英雄魔法值回满，当天魔法值恢复+2（每天来一次）。\n神庙祭司的祭仪治疗+50%。\n纪念碑的战斗效果对埃及的部队、或埃及英雄带的部队生效，多座城只算一份。",
 	"building.aom-egyptian.aomEgyptian.horde2Upgr.name": "祭司纪念碑",
