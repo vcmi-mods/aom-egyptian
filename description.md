@@ -37,6 +37,7 @@ The Egyptian town of **Age of Mythology: Retold**, carried by five monuments.
 ## Optional submods
 
 - **Wiki page**: explains the mechanics in the in-game wiki.
+- **Stack Experience** (off by default): turns on stack experience for the whole game. Without it veterans cannot be ennobled at the Soldier Monument. Creatures of the original game get rank bonuses only with In The Wake of Gods.
 - **Compatibility** with Atlantis, Norse, Aztec, Greek, Shenzhou and Takamagahara: loads by itself when that mod is enabled, so their myth units count as myth units here too.
 
 ## Requirements
@@ -90,6 +91,7 @@ The wall-ramming script is adapted from the batteringRam mod by **Karyoplasma**.
 ## 可选子模组
 
 - **百科**：在游戏内百科里讲解本城机制。
+- **兵种经验**（默认关闭）：为整局游戏开启兵种经验。士兵纪念碑的受封要开了才能用。原版的兵要另装 In The Wake of Gods 才有等级加成。
 - **兼容**大西洲、北欧、阿兹特克、希腊、神州、高天原：对方启用时自动加载，让它们的神话兵在本城的能力里也算神话单位。
 
 ## 需求

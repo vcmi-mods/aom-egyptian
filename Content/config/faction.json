@@ -1730,7 +1730,7 @@
 							"dwellingLvl1"
 						]
 					],
-					"description": "A monument of the Classical Age; needs the Villager Monument.\nEnnoble: with a hero in town, Spearman-line stacks with stack experience rank 5 can be ennobled into Pharaoh's Guards and Slinger-line stacks into Temple Priests in the upgrade window, paying twice the difference in cost.\nHuman troops (the Spearman and Slinger lines and their ennobled forms) +1 Attack and Defense; the Weighing of the Heart passes 10% of the time even without Judgement (+10% more with it).\nMonument battle effects apply to Egyptian troops or troops led by an Egyptian hero, counted once however many towns.",
+					"description": "A monument of the Classical Age; needs the Villager Monument.\nEnnoble: with a hero in town, Spearman-line stacks with stack experience rank 5 can be ennobled into Pharaoh's Guards and Slinger-line stacks into Temple Priests in the upgrade window, paying twice the difference in cost. Needs stack experience, which is off by default: turn on this mod's Stack Experience submod in the launcher.\nHuman troops (the Spearman and Slinger lines and their ennobled forms) +1 Attack and Defense; the Weighing of the Heart passes 10% of the time even without Judgement (+10% more with it).\nMonument battle effects apply to Egyptian troops or troops led by an Egyptian hero, counted once however many towns.",
 					"bonuses": [
 						{
 							"type": "SPECIAL_UPGRADE",
